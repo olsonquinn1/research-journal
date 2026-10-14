@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2000-01-15",
+  "date": "2000-01-15",
+  "timezone": "America/New_York",
+  "synthetic": true,
+  "status": "provisional",
+  "last_updated": "2000-01-15T17:00:00-05:00",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "Synthetic illustration: the fictional example favors small, reviewable steps. This is not a description of any real person.",
+    "source_ids": [
+      "synthetic:source-1"
+    ]
+  },
+  "project_tags": [
+    "synthetic-demo"
+  ],
+  "sources": [
+    {
+      "id": "synthetic:source-1",
+      "chat_title": "SYNTHETIC FIXTURE \u2014 no real conversation",
+      "chat_id": "synthetic-chat-1",
+      "message_id": "synthetic-message-1",
+      "url": "https://example.invalid/synthetic-chat-1#synthetic-message-1",
+      "locator_limitation": "All locators are synthetic placeholders; never cite as user history."
+    }
+  ],
+  "activities": [
+    {
+      "id": "synthetic:activity-1",
+      "text": "SYNTHETIC: consider a sample sorting exercise.",
+      "occurred_at": "2000-01-15T10:00:00-05:00",
+      "project_tags": [
+        "synthetic-demo"
+      ],
+      "source_ids": [
+        "synthetic:source-1"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Synthetic illustration only; no real action authorized.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "decisions": [],
+  "outcomes": [],
+  "open_threads": [
+    {
+      "id": "synthetic:thread-1",
+      "text": "SYNTHETIC: choose sample inputs before doing the exercise.",
+      "occurred_at": "2000-01-15T10:00:00-05:00",
+      "project_tags": [
+        "synthetic-demo"
+      ],
+      "source_ids": [
+        "synthetic:source-1"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Synthetic illustration only; no real action authorized.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "Synthetic fixture only; no real chats discovered or reviewed.",
+    "limitations": [
+      "No real conversation coverage.",
+      "No execution, deployment, or completed work is evidenced."
+    ],
+    "complete_chat_coverage_claimed": false
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2000-01-15T17:00:00-05:00",
+      "summary": "Create explicitly synthetic format example.",
+      "changed_ids": [
+        "journal:2000-01-15",
+        "synthetic:source-1",
+        "synthetic:activity-1",
+        "synthetic:thread-1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,735 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Daily research journal v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "date",
+    "timezone",
+    "synthetic",
+    "status",
+    "last_updated",
+    "revision",
+    "work_style",
+    "project_tags",
+    "sources",
+    "activities",
+    "decisions",
+    "outcomes",
+    "open_threads",
+    "coverage",
+    "revisions"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9._:-]*$"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "timezone": {
+      "const": "America/New_York",
+      "type": "string"
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "provisional",
+        "complete"
+      ]
+    },
+    "last_updated": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "work_style": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "description",
+        "source_ids"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "enum": [
+            "interpretation"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._:-]*$"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "project_tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9._:-]*$"
+      },
+      "uniqueItems": true
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "chat_title",
+          "chat_id",
+          "message_id",
+          "url",
+          "locator_limitation"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._:-]*$"
+          },
+          "chat_title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "chat_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "message_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "uri"
+          },
+          "locator_limitation": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          }
+        }
+      },
+      "minItems": 0
+    },
+    "activities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "text",
+          "occurred_at",
+          "project_tags",
+          "source_ids",
+          "evidence_class",
+          "verification_note",
+          "stage",
+          "authority",
+          "related_ids",
+          "timestamp_limitation"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._:-]*$"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "occurred_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "project_tags": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9._:-]*$"
+            },
+            "uniqueItems": true
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9._:-]*$"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "evidence_class": {
+            "type": "string",
+            "enum": [
+              "user_statement",
+              "operator_reported_outcome",
+              "independently_verified"
+            ]
+          },
+          "verification_note": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "stage": {
+            "type": "string",
+            "enum": [
+              "proposal",
+              "execution",
+              "deployment",
+              "observation"
+            ]
+          },
+          "authority": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "scope",
+              "source_ids"
+            ],
+            "properties": {
+              "status": {
+                "type": "string",
+                "enum": [
+                  "not_requested",
+                  "requested",
+                  "explicitly_authorized",
+                  "denied",
+                  "unknown",
+                  "not_applicable"
+                ]
+              },
+              "scope": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9._:-]*$"
+                },
+                "uniqueItems": true
+              }
+            }
+          },
+          "related_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9._:-]*$"
+            },
+            "uniqueItems": true
+          },
+          "timestamp_limitation": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          }
+        }
+      },
+      "minItems": 0
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "text",
+          "occurred_at",
+          "project_tags",
+          "source_ids",
+          "evidence_class",
+          "verification_note",
+          "stage",
+          "authority",
+          "related_ids",
+          "timestamp_limitation"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._:-]*$"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "occurred_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "project_tags": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9._:-]*$"
+            },
+            "uniqueItems": true
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9._:-]*$"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "evidence_class": {
+            "type": "string",
+            "enum": [
+              "user_statement",
+              "operator_reported_outcome",
+              "independently_verified"
+            ]
+          },
+          "verification_note": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "stage": {
+            "type": "string",
+            "enum": [
+              "proposal",
+              "execution",
+              "deployment",
+              "observation"
+            ]
+          },
+          "authority": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "scope",
+              "source_ids"
+            ],
+            "properties": {
+              "status": {
+                "type": "string",
+                "enum": [
+                  "not_requested",
+                  "requested",
+                  "explicitly_authorized",
+                  "denied",
+                  "unknown",
+                  "not_applicable"
+                ]
+              },
+              "scope": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9._:-]*$"
+                },
+                "uniqueItems": true
+              }
+            }
+          },
+          "related_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9._:-]*$"
+            },
+            "uniqueItems": true
+          },
+          "timestamp_limitation": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          }
+        }
+      },
+      "minItems": 0
+    },
+    "outcomes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "text",
+          "occurred_at",
+          "project_tags",
+          "source_ids",
+          "evidence_class",
+          "verification_note",
+          "stage",
+          "authority",
+          "related_ids",
+          "timestamp_limitation"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._:-]*$"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "occurred_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "project_tags": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9._:-]*$"
+            },
+            "uniqueItems": true
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9._:-]*$"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "evidence_class": {
+            "type": "string",
+            "enum": [
+              "user_statement",
+              "operator_reported_outcome",
+              "independently_verified"
+            ]
+          },
+          "verification_note": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "stage": {
+            "type": "string",
+            "enum": [
+              "proposal",
+              "execution",
+              "deployment",
+              "observation"
+            ]
+          },
+          "authority": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "scope",
+              "source_ids"
+            ],
+            "properties": {
+              "status": {
+                "type": "string",
+                "enum": [
+                  "not_requested",
+                  "requested",
+                  "explicitly_authorized",
+                  "denied",
+                  "unknown",
+                  "not_applicable"
+                ]
+              },
+              "scope": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9._:-]*$"
+                },
+                "uniqueItems": true
+              }
+            }
+          },
+          "related_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9._:-]*$"
+            },
+            "uniqueItems": true
+          },
+          "timestamp_limitation": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          }
+        }
+      },
+      "minItems": 0
+    },
+    "open_threads": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "text",
+          "occurred_at",
+          "project_tags",
+          "source_ids",
+          "evidence_class",
+          "verification_note",
+          "stage",
+          "authority",
+          "related_ids",
+          "timestamp_limitation"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._:-]*$"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "occurred_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "project_tags": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9._:-]*$"
+            },
+            "uniqueItems": true
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9._:-]*$"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "evidence_class": {
+            "type": "string",
+            "enum": [
+              "user_statement",
+              "operator_reported_outcome",
+              "independently_verified"
+            ]
+          },
+          "verification_note": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "stage": {
+            "type": "string",
+            "enum": [
+              "proposal",
+              "execution",
+              "deployment",
+              "observation"
+            ]
+          },
+          "authority": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "scope",
+              "source_ids"
+            ],
+            "properties": {
+              "status": {
+                "type": "string",
+                "enum": [
+                  "not_requested",
+                  "requested",
+                  "explicitly_authorized",
+                  "denied",
+                  "unknown",
+                  "not_applicable"
+                ]
+              },
+              "scope": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9._:-]*$"
+                },
+                "uniqueItems": true
+              }
+            }
+          },
+          "related_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9._:-]*$"
+            },
+            "uniqueItems": true
+          },
+          "timestamp_limitation": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          }
+        }
+      },
+      "minItems": 0
+    },
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "discovery_method",
+        "scope",
+        "limitations",
+        "complete_chat_coverage_claimed"
+      ],
+      "properties": {
+        "discovery_method": {
+          "type": "string",
+          "enum": [
+            "operator_supplied_only"
+          ]
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "complete_chat_coverage_claimed": {
+          "const": false,
+          "type": "boolean"
+        }
+      }
+    },
+    "revisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "number",
+          "updated_at",
+          "summary",
+          "changed_ids"
+        ],
+        "properties": {
+          "number": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "changed_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9._:-]*$"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          }
+        }
+      },
+      "minItems": 1
+    }
+  }
+}

@@ -1,0 +1,447 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-10-14",
+  "date": "2026-10-14",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-10-14T16:58:00Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "Exploration, preservation planning and choosing useful interfaces/tools. Visible questions span sensor choices, historical-cache recovery, a portable home-lab frontend and a lightweight research journal. This describes the observed work rather than mood or total effort.",
+    "source_ids": [
+      "source:c83dea05-7e22-4199-83d2-838291cda175",
+      "source:b5992201-4792-4902-b81e-a71c90138e4d",
+      "source:bbb2115d-daeb-4adb-9292-0fa38269a052",
+      "source:sentinel_710319f5202c8191a775f172d06fed73"
+    ]
+  },
+  "project_tags": [
+    "sensors",
+    "cache-preservation",
+    "portable-frontend",
+    "research-journal"
+  ],
+  "sources": [
+    {
+      "id": "source:c83dea05-7e22-4199-83d2-838291cda175",
+      "chat_title": "Find Cheap Sensor Modules",
+      "chat_id": "6acd3d96-ca7c-83e8-8b0a-57e5ff1bb442",
+      "message_id": "c83dea05-7e22-4199-83d2-838291cda175",
+      "url": "https://chatgpt.com/c/6acd3d96-ca7c-83e8-8b0a-57e5ff1bb442?messageId=c83dea05-7e22-4199-83d2-838291cda175",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:cabd1a0b-7b12-533f-a38d-83d795e8fee1",
+      "chat_title": "Find Cheap Sensor Modules",
+      "chat_id": "6acd3d96-ca7c-83e8-8b0a-57e5ff1bb442",
+      "message_id": "cabd1a0b-7b12-533f-a38d-83d795e8fee1",
+      "url": "https://chatgpt.com/c/6acd3d96-ca7c-83e8-8b0a-57e5ff1bb442?messageId=cabd1a0b-7b12-533f-a38d-83d795e8fee1",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:b5992201-4792-4902-b81e-a71c90138e4d",
+      "chat_title": "Drive Cataloguing Plan",
+      "chat_id": "6acc254e-097c-83ea-b7bf-bd8f7f372dbf",
+      "message_id": "b5992201-4792-4902-b81e-a71c90138e4d",
+      "url": "https://chatgpt.com/c/6acc254e-097c-83ea-b7bf-bd8f7f372dbf?messageId=b5992201-4792-4902-b81e-a71c90138e4d",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:90a7e301-884b-443e-b1c0-f09d43946a88",
+      "chat_title": "Drive Cataloguing Plan",
+      "chat_id": "6acc254e-097c-83ea-b7bf-bd8f7f372dbf",
+      "message_id": "90a7e301-884b-443e-b1c0-f09d43946a88",
+      "url": "https://chatgpt.com/c/6acc254e-097c-83ea-b7bf-bd8f7f372dbf?messageId=90a7e301-884b-443e-b1c0-f09d43946a88",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:3d97e6d9-2ed7-5610-b1be-be793d98817a",
+      "chat_title": "Drive Cataloguing Plan",
+      "chat_id": "6acc254e-097c-83ea-b7bf-bd8f7f372dbf",
+      "message_id": "3d97e6d9-2ed7-5610-b1be-be793d98817a",
+      "url": "https://chatgpt.com/c/6acc254e-097c-83ea-b7bf-bd8f7f372dbf?messageId=3d97e6d9-2ed7-5610-b1be-be793d98817a",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:bbb2115d-daeb-4adb-9292-0fa38269a052",
+      "chat_title": "Portable 2in1 Options",
+      "chat_id": "6acf8762-fc50-83ea-8b7a-cb64194b803f",
+      "message_id": "bbb2115d-daeb-4adb-9292-0fa38269a052",
+      "url": "https://chatgpt.com/c/6acf8762-fc50-83ea-8b7a-cb64194b803f?messageId=bbb2115d-daeb-4adb-9292-0fa38269a052",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:bbb219f9-832e-492b-a66d-de706af09753",
+      "chat_title": "Portable 2in1 Options",
+      "chat_id": "6acf8762-fc50-83ea-8b7a-cb64194b803f",
+      "message_id": "bbb219f9-832e-492b-a66d-de706af09753",
+      "url": "https://chatgpt.com/c/6acf8762-fc50-83ea-8b7a-cb64194b803f?messageId=bbb219f9-832e-492b-a66d-de706af09753",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:sentinel_710319f5202c8191a775f172d06fed73",
+      "chat_title": "Conversation with dot",
+      "chat_id": null,
+      "message_id": "Sentinel_710319f5202c8191a775f172d06fed73",
+      "url": null,
+      "locator_limitation": "Direct conversation supplied by operator; no verified conversation ID or permalink available."
+    },
+    {
+      "id": "source:sentinel_1a05d32909d881919b366ed39af1f1ee",
+      "chat_title": "Conversation with dot",
+      "chat_id": null,
+      "message_id": "Sentinel_1a05d32909d881919b366ed39af1f1ee",
+      "url": null,
+      "locator_limitation": "Direct conversation supplied by operator; no verified conversation ID or permalink available."
+    },
+    {
+      "id": "source:sentinel_7dc6e668e32881918f15f955ac344bf2",
+      "chat_title": "Conversation with dot",
+      "chat_id": null,
+      "message_id": "Sentinel_7dc6e668e32881918f15f955ac344bf2",
+      "url": null,
+      "locator_limitation": "Direct conversation supplied by operator; no verified conversation ID or permalink available."
+    }
+  ],
+  "activities": [
+    {
+      "id": "claim:sensor-research-20261014",
+      "text": "At 00:36 EDT, Quinn asked which wishlist and research-seed items were worth buying.",
+      "occurred_at": "2026-10-14T04:36:44.078Z",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "sensors"
+      ],
+      "source_ids": [
+        "source:c83dea05-7e22-4199-83d2-838291cda175"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Research question or observation only; does not authorize execution or deployment.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:cache-research-20261014",
+      "text": "At 02:46–02:47 EDT, Quinn asked whether historical Photoshop/After Effects caches could preserve artifacts from lost work and how their internal structure could be understood.",
+      "occurred_at": "2026-10-14T06:46:05.929Z",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "cache-preservation"
+      ],
+      "source_ids": [
+        "source:b5992201-4792-4902-b81e-a71c90138e4d",
+        "source:90a7e301-884b-443e-b1c0-f09d43946a88"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Research question or observation only; does not authorize execution or deployment.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:cache-structure-20261014",
+      "text": "Follow-up question about understanding internal cache structure.",
+      "occurred_at": "2026-10-14T06:47:17.456Z",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "cache-preservation"
+      ],
+      "source_ids": [
+        "source:90a7e301-884b-443e-b1c0-f09d43946a88"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Research question or observation only; does not authorize execution or deployment.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:portable-frontend-20261014",
+      "text": "At 09:47–09:50 EDT, Quinn explored a porch-use home-lab frontend with a large stylus touchscreen and physical keyboard, balancing tablet and development use.",
+      "occurred_at": "2026-10-14T13:47:35.520Z",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "portable-frontend"
+      ],
+      "source_ids": [
+        "source:bbb2115d-daeb-4adb-9292-0fa38269a052",
+        "source:bbb219f9-832e-492b-a66d-de706af09753"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Research question or observation only; does not authorize execution or deployment.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:portable-options-20261014",
+      "text": "Quinn requested specific models, refurbished options and all-in pricing within $500–$1,000.",
+      "occurred_at": "2026-10-14T13:50:18.810Z",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "portable-frontend"
+      ],
+      "source_ids": [
+        "source:bbb219f9-832e-492b-a66d-de706af09753"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Research question or observation only; does not authorize execution or deployment.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:journal-request-20261014",
+      "text": "Quinn requested a silently maintained daily research journal for later querying and visualization.",
+      "occurred_at": null,
+      "timestamp_limitation": "Assigned to October 14 by the supplied reviewed entry; exact event timestamp was not supplied.",
+      "project_tags": [
+        "research-journal"
+      ],
+      "source_ids": [
+        "source:sentinel_710319f5202c8191a775f172d06fed73"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Research question or observation only; does not authorize execution or deployment.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:journal-github-proposal-20261014",
+      "text": "Quinn suggested a private GitHub repository queryable like a database and visualizable on the control panel.",
+      "occurred_at": null,
+      "timestamp_limitation": "Assigned to October 14 by the supplied reviewed entry; exact event timestamp was not supplied.",
+      "project_tags": [
+        "research-journal"
+      ],
+      "source_ids": [
+        "source:sentinel_1a05d32909d881919b366ed39af1f1ee"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Proposal only; no execution, purchase, recovery or deployment authorization established.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:sensor-proposal-20261014",
+      "text": "The supplied entry reports assistant recommendations for force/current sensing and tracking radar, and a warning that the saved ESP32 listing may be a baseboard without the MCU. These are proposals, not purchases.",
+      "occurred_at": "2026-10-14T04:39:27.365Z",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "sensors"
+      ],
+      "source_ids": [
+        "source:cabd1a0b-7b12-533f-a38d-83d795e8fee1"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Proposal only; no execution, purchase, recovery or deployment authorization established.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:cache-proposal-20261014",
+      "text": "The supplied entry reports an assistant proposal to inspect format signatures and representative samples, preserve originals, and use copies for recovery attempts. No recovery completed.",
+      "occurred_at": "2026-10-14T06:47:24.939Z",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "cache-preservation"
+      ],
+      "source_ids": [
+        "source:3d97e6d9-2ed7-5610-b1be-be793d98817a"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Proposal only; no execution, purchase, recovery or deployment authorization established.",
+        "source_ids": []
+      },
+      "related_ids": []
+    }
+  ],
+  "decisions": [
+    {
+      "id": "claim:journal-approval-20261014",
+      "text": "Quinn approved creation of the private research-journal repository for the requested ongoing silent daily journal workflow. Repository creation and panel integration are not established by this entry.",
+      "occurred_at": null,
+      "timestamp_limitation": "Assigned to October 14 by the supplied reviewed entry; exact event timestamp was not supplied.",
+      "project_tags": [
+        "research-journal"
+      ],
+      "source_ids": [
+        "source:sentinel_710319f5202c8191a775f172d06fed73",
+        "source:sentinel_1a05d32909d881919b366ed39af1f1ee",
+        "source:sentinel_7dc6e668e32881918f15f955ac344bf2"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "explicitly_authorized",
+        "scope": "Create the private olsonquinn1/research-journal repository and maintain the requested silent daily research log using existing authorized access. No HomeLab edits, deployment, new credentials or automatic corpus acquisition.",
+        "source_ids": [
+          "source:sentinel_710319f5202c8191a775f172d06fed73",
+          "source:sentinel_1a05d32909d881919b366ed39af1f1ee",
+          "source:sentinel_7dc6e668e32881918f15f955ac344bf2"
+        ]
+      },
+      "related_ids": []
+    }
+  ],
+  "outcomes": [],
+  "open_threads": [
+    {
+      "id": "claim:cache-artifacts-open",
+      "text": "What useful artifacts, if any, survive in the historical caches?",
+      "occurred_at": null,
+      "timestamp_limitation": "Assigned to October 14 by the supplied reviewed entry; exact event timestamp was not supplied.",
+      "project_tags": [
+        "cache-preservation"
+      ],
+      "source_ids": [
+        "source:b5992201-4792-4902-b81e-a71c90138e4d",
+        "source:90a7e301-884b-443e-b1c0-f09d43946a88"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Research question or observation only; does not authorize execution or deployment.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:sensor-purchase-open",
+      "text": "Which sensor options, if any, should become an actual purchase?",
+      "occurred_at": null,
+      "timestamp_limitation": "Assigned to October 14 by the supplied reviewed entry; exact event timestamp was not supplied.",
+      "project_tags": [
+        "sensors"
+      ],
+      "source_ids": [
+        "source:c83dea05-7e22-4199-83d2-838291cda175"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Research question or observation only; does not authorize execution or deployment.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:portable-purchase-open",
+      "text": "Which portable-device options, if any, should become an actual purchase?",
+      "occurred_at": null,
+      "timestamp_limitation": "Assigned to October 14 by the supplied reviewed entry; exact event timestamp was not supplied.",
+      "project_tags": [
+        "portable-frontend"
+      ],
+      "source_ids": [
+        "source:bbb2115d-daeb-4adb-9292-0fa38269a052",
+        "source:bbb219f9-832e-492b-a66d-de706af09753"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Research question or observation only; does not authorize execution or deployment.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:journal-interface-open",
+      "text": "How should the journal later be queried and visualized?",
+      "occurred_at": null,
+      "timestamp_limitation": "Assigned to October 14 by the supplied reviewed entry; exact event timestamp was not supplied.",
+      "project_tags": [
+        "research-journal"
+      ],
+      "source_ids": [
+        "source:sentinel_710319f5202c8191a775f172d06fed73",
+        "source:sentinel_1a05d32909d881919b366ed39af1f1ee",
+        "source:sentinel_7dc6e668e32881918f15f955ac344bf2"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Research question or observation only; does not authorize execution or deployment.",
+        "source_ids": []
+      },
+      "related_ids": []
+    }
+  ],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "Reviewed operator-supplied entry, provisional through approximately 12:58 EDT on October 14. Three named research chats and the direct journal discussion are included.",
+    "limitations": [
+      "Conversation discovery is partial; additional updated chats may be added later. This is not an exhaustive account-wide activity inventory.",
+      "Some portable-device assistant response bodies were omitted in direct contextual retrieval; no selected device, purchase or price-monitoring commitment is established.",
+      "The direct journal discussion has exact supplied message IDs but no verified permalink or event timestamps.",
+      "Background assistant checks are excluded from Quinn’s activity.",
+      "No sensor purchase or chosen basket is established; prices were not rechecked for this journal.",
+      "Historical cache contents were explicitly uninspected; recoverability and affected work remain unknown. No recovery completed.",
+      "The supplying operator reports that source text, roles and timestamps were read directly for the three named chats. This scaffold task did not independently retrieve those chats. No host runtime, test suite, recovery process or deployment was independently checked by the supplied entry.",
+      "Correction: the inventory frontend implementation report at 2026-10-14 03:57 UTC belongs to October 13 at 23:57 EDT. It is prior-day context, not today’s implementation output.",
+      "Repository creation outcome and panel integration are not established by this entry."
+    ],
+    "complete_chat_coverage_claimed": false
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-10-14T16:58:00Z",
+      "summary": "Initial reviewed operator-supplied entry mapped into the journal schema; preserve source locators, limits and prior-day correction. Timestamp reflects supplied entry cutoff.",
+      "changed_ids": [
+        "journal:2026-10-14"
+      ]
+    }
+  ]
+}

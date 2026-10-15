@@ -5,23 +5,29 @@
   "timezone": "America/New_York",
   "synthetic": false,
   "status": "provisional",
-  "last_updated": "2026-10-14T16:58:00Z",
-  "revision": 1,
+  "last_updated": "2026-10-15T12:10:16Z",
+  "revision": 2,
   "work_style": {
     "label": "interpretation",
-    "description": "Exploration, preservation planning and choosing useful interfaces/tools. Visible questions span sensor choices, historical-cache recovery, a portable home-lab frontend and a lightweight research journal. This describes the observed work rather than mood or total effort.",
+    "description": "Interpretation: intensive iterative modeling/prototyping alongside exploratory hardware/tool selection and preservation planning. The reviewed questions move from mechanical computation models toward richer state and physics, while comparing practical tools and preservation approaches; this is not a claim about mood or total effort.",
     "source_ids": [
       "source:c83dea05-7e22-4199-83d2-838291cda175",
       "source:b5992201-4792-4902-b81e-a71c90138e4d",
       "source:bbb2115d-daeb-4adb-9292-0fa38269a052",
-      "source:sentinel_710319f5202c8191a775f172d06fed73"
+      "source:sentinel_710319f5202c8191a775f172d06fed73",
+      "source:servo-arm-review-20261014",
+      "source:ccc6f966-9c9e-4132-9810-f9b54edbf83f",
+      "source:ice-pi-user-review-20261014"
     ]
   },
   "project_tags": [
     "sensors",
     "cache-preservation",
     "portable-frontend",
-    "research-journal"
+    "research-journal",
+    "mechanical-computation",
+    "audio-computation",
+    "authorship-research"
   ],
   "sources": [
     {
@@ -103,6 +109,134 @@
       "message_id": "Sentinel_7dc6e668e32881918f15f955ac344bf2",
       "url": null,
       "locator_limitation": "Direct conversation supplied by operator; no verified conversation ID or permalink available."
+    },
+    {
+      "id": "source:servo-arm-review-20261014",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": null,
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "locator_limitation": "Parent supplied a reviewed user-activity arc for this conversation; exact user message IDs for the earlier stages were not supplied."
+    },
+    {
+      "id": "source:ccc6f966-9c9e-4132-9810-f9b54edbf83f",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "ccc6f966-9c9e-4132-9810-f9b54edbf83f",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=ccc6f966-9c9e-4132-9810-f9b54edbf83f",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:dd1143fa-e8f3-4e9f-b4ae-97aa2b3a65c3",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "dd1143fa-e8f3-4e9f-b4ae-97aa2b3a65c3",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=dd1143fa-e8f3-4e9f-b4ae-97aa2b3a65c3",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:78699915-f6aa-4771-ae43-ba97473e50fe",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "78699915-f6aa-4771-ae43-ba97473e50fe",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=78699915-f6aa-4771-ae43-ba97473e50fe",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:eb202178-3998-48d7-9db5-10707dda1414",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "eb202178-3998-48d7-9db5-10707dda1414",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=eb202178-3998-48d7-9db5-10707dda1414",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:54e26004-4611-427a-9e0d-a0ffc133a8d4",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "54e26004-4611-427a-9e0d-a0ffc133a8d4",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=54e26004-4611-427a-9e0d-a0ffc133a8d4",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:31c7b37f-c815-4e1c-9d67-6bab67724f97",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "31c7b37f-c815-4e1c-9d67-6bab67724f97",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=31c7b37f-c815-4e1c-9d67-6bab67724f97",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:718b3a33-34b8-4091-a641-59f10a480d0d",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "718b3a33-34b8-4091-a641-59f10a480d0d",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=718b3a33-34b8-4091-a641-59f10a480d0d",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:374707b2-a1a2-491c-972c-fa050b5b9818",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "374707b2-a1a2-491c-972c-fa050b5b9818",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=374707b2-a1a2-491c-972c-fa050b5b9818",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:ab00b4be-d293-4bc1-8e9c-eec91915a283",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "ab00b4be-d293-4bc1-8e9c-eec91915a283",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=ab00b4be-d293-4bc1-8e9c-eec91915a283",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:f6650b94-f89f-49aa-9293-cc76094655b4",
+      "chat_title": "Portable 2in1 Options",
+      "chat_id": "6acf8762-fc50-83ea-8b7a-cb64194b803f",
+      "message_id": "f6650b94-f89f-49aa-9293-cc76094655b4",
+      "url": "https://chatgpt.com/c/6acf8762-fc50-83ea-8b7a-cb64194b803f?messageId=f6650b94-f89f-49aa-9293-cc76094655b4",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:ice-pi-user-review-20261014",
+      "chat_title": "ICE Pi Choice",
+      "chat_id": "6acfbc5f-a8f8-83ea-9f3e-aeee98a564ec",
+      "message_id": null,
+      "url": "https://chatgpt.com/c/6acfbc5f-a8f8-83ea-9f3e-aeee98a564ec",
+      "locator_limitation": "Reviewed user discussion supplied by parent; exact user message IDs were not supplied."
+    },
+    {
+      "id": "source:a3b7432c-daa8-4e47-8df0-dfa446d3d650",
+      "chat_title": "ICE Pi Choice",
+      "chat_id": "6acfbc5f-a8f8-83ea-9f3e-aeee98a564ec",
+      "message_id": "a3b7432c-daa8-4e47-8df0-dfa446d3d650",
+      "url": "https://chatgpt.com/c/6acfbc5f-a8f8-83ea-9f3e-aeee98a564ec?messageId=a3b7432c-daa8-4e47-8df0-dfa446d3d650",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:reddit-user-review-20261014",
+      "chat_title": "Investigate Reddit Post",
+      "chat_id": "6acff8bb-f308-83ea-9ec4-622b02c13544",
+      "message_id": null,
+      "url": "https://chatgpt.com/c/6acff8bb-f308-83ea-9ec4-622b02c13544",
+      "locator_limitation": "Reviewed user discussion supplied by parent; exact user message IDs were not supplied."
+    },
+    {
+      "id": "source:e379b229-a3d6-5bb6-bacf-134e05d97ce1",
+      "chat_title": "Investigate Reddit Post",
+      "chat_id": "6acff8bb-f308-83ea-9ec4-622b02c13544",
+      "message_id": "e379b229-a3d6-5bb6-bacf-134e05d97ce1",
+      "url": "https://chatgpt.com/c/6acff8bb-f308-83ea-9ec4-622b02c13544?messageId=e379b229-a3d6-5bb6-bacf-134e05d97ce1",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:journal-publication-0d633604",
+      "chat_title": "Research journal publication (GitHub commit evidence)",
+      "chat_id": null,
+      "message_id": null,
+      "url": "https://github.com/olsonquinn1/research-journal/commit/0d6336047bb05d095a80b662c96ab53479937676",
+      "locator_limitation": "Repository evidence, not a chat message; no chat or message ID applies."
     }
   ],
   "activities": [
@@ -296,12 +430,140 @@
         "source_ids": []
       },
       "related_ids": []
+    },
+    {
+      "id": "claim:servo-arm-research-20261014",
+      "text": "Quinn iteratively explored a deterministic tightrope simulation, crossings generalized into a single-channel lattice, RGB/displacement symbolic interpretations, tuned mechanical couplings with a coherent clock for cellular automata, a three-cell 1D neighborhood then Conway Life, and spacetime/branching.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed source places this activity within October 14 America/New_York; exact timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:servo-arm-review-20261014"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Research discussion only; no purchase, experiment or deployment authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:servo-arm-dag-request-20261014",
+      "text": "At 18:49 EDT, Quinn requested a typed physics DAG and gas model.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed source places this activity within October 14 America/New_York; exact timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:ccc6f966-9c9e-4132-9810-f9b54edbf83f"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Requested a typed physics DAG and gas model; no hardware execution or deployment authority inferred.",
+        "source_ids": [
+          "source:ccc6f966-9c9e-4132-9810-f9b54edbf83f"
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:portable-shortlist-20261014",
+      "text": "In the 09:47–09:51 EDT discussion, the assistant historically shortlisted refurbished Intel Surface Pro 9/Pro 10 if accessories fit the all-in budget, ThinkPad X12 Gen 2 and Yoga 7. These were recommendations only; no selection or purchase was established.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed source places this activity within October 14 America/New_York; exact timestamp was not supplied.",
+      "project_tags": [
+        "portable-frontend"
+      ],
+      "source_ids": [
+        "source:f6650b94-f89f-49aa-9293-cc76094655b4"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical recommendations only; no purchase authorized by this claim.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:ice-pi-audio-research-20261014",
+      "text": "Between 13:31 and 18:00 EDT, Quinn explored FPGA/passive-buzzer individualized chorus ideas, then a substantial audio workload and the cheapest path using existing hardware.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed source places this activity within October 14 America/New_York; exact timestamp was not supplied.",
+      "project_tags": [
+        "audio-computation"
+      ],
+      "source_ids": [
+        "source:ice-pi-user-review-20261014"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Research discussion only; no purchase, experiment or deployment authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:ice-pi-path-proposal-20261014",
+      "text": "The assistant recommended a software acoustic lattice, then fixed-point synthesis before conditional FPGA spending, with time-multiplexed processing. No implementation or procurement was established.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed source places this activity within October 14 America/New_York; exact timestamp was not supplied.",
+      "project_tags": [
+        "audio-computation"
+      ],
+      "source_ids": [
+        "source:a3b7432c-daa8-4e47-8df0-dfa446d3d650"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Proposal only; no procurement, hardware experiment or deployment authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:reddit-authorship-research-20261014",
+      "text": "At 17:49–17:52 EDT, Quinn asked about the interestingness and possible AI authorship of a Reddit post, then pasted the blocked post for analysis.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed source places this activity within October 14 America/New_York; exact timestamp was not supplied.",
+      "project_tags": [
+        "authorship-research"
+      ],
+      "source_ids": [
+        "source:reddit-user-review-20261014"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Research discussion only; no purchase, experiment or deployment authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": []
     }
   ],
   "decisions": [
     {
       "id": "claim:journal-approval-20261014",
-      "text": "Quinn approved creation of the private research-journal repository for the requested ongoing silent daily journal workflow. Repository creation and panel integration are not established by this entry.",
+      "text": "Quinn approved creation of the private research-journal repository for the requested ongoing silent daily journal workflow. Repository publication is recorded separately; panel integration is not established.",
       "occurred_at": null,
       "timestamp_limitation": "Assigned to October 14 by the supplied reviewed entry; exact event timestamp was not supplied.",
       "project_tags": [
@@ -327,7 +589,125 @@
       "related_ids": []
     }
   ],
-  "outcomes": [],
+  "outcomes": [
+    {
+      "id": "claim:servo-arm-milestones-20261014",
+      "text": "Assistant-reported deliveries: Tightrope at 09:50 EDT; v2 at 11:07 and v3 at 12:55; v4 at 14:22 as hybrid conventional Life/mechanics; v5 at 15:50 as a powered resonator/latch Rule 90 model with the rule table used as target/checker rather than updater; v6 at 16:37 as calibrated resonance Conway with four continuous values per cell. These delivery reports were reviewed, not independently executed.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed source places this activity within October 14 America/New_York; exact timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:dd1143fa-e8f3-4e9f-b4ae-97aa2b3a65c3",
+        "source:78699915-f6aa-4771-ae43-ba97473e50fe",
+        "source:eb202178-3998-48d7-9db5-10707dda1414",
+        "source:54e26004-4611-427a-9e0d-a0ffc133a8d4",
+        "source:31c7b37f-c815-4e1c-9d67-6bab67724f97",
+        "source:718b3a33-34b8-4091-a641-59f10a480d0d"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "unknown",
+        "scope": "Reported assistant implementation; this journal does not independently establish execution authority or deployment.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:servo-arm-v7-20261014",
+      "text": "At 18:00 EDT the assistant reported v7: history/checkpoint branches, worlds and a rule scout; 30 instrument, 26 physics and 92 browser checks were reported. CPU fallback was reported tested; WebGL2 remained untested. No independent rerun or deployment verification.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed source places this activity within October 14 America/New_York; exact timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:374707b2-a1a2-491c-972c-fa050b5b9818"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "unknown",
+        "scope": "Reported assistant implementation; no separate hardware or deployment authority established.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:servo-arm-v8-20261014",
+      "text": "At 19:27 EDT the assistant reported v8: a typed finite-catalog CPU DAG with conservative isothermal porous-gas transport and cell-transfer receipts; 142 runtime and 125 browser checks were reported. This was not CUDA or momentum gas. No independent rerun or deployment verification.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed source places this activity within October 14 America/New_York; exact timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:ccc6f966-9c9e-4132-9810-f9b54edbf83f",
+        "source:ab00b4be-d293-4bc1-8e9c-eec91915a283"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "requested",
+        "scope": "User requested a typed physics DAG and gas model; this report does not establish hardware execution or deployment.",
+        "source_ids": [
+          "source:ccc6f966-9c9e-4132-9810-f9b54edbf83f"
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:reddit-analysis-report-20261014",
+      "text": "The assistant reported Claude coauthor commits and engineered scoring. Autonomous Reddit posting remained unverified; these findings are reported analysis, not independently verified authorship or autonomous behavior.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed source places this activity within October 14 America/New_York; exact timestamp was not supplied.",
+      "project_tags": [
+        "authorship-research"
+      ],
+      "source_ids": [
+        "source:e379b229-a3d6-5bb6-bacf-134e05d97ce1"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Research discussion only; no purchase, experiment or deployment authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:journal-publication-20261014",
+      "text": "The approved private research journal starter and provisional October 14 entry were published to olsonquinn1/research-journal in commit 0d6336047bb05d095a80b662c96ab53479937676, preserving the initialized README. This establishes repository publication, not control-panel integration or deployment.",
+      "occurred_at": "2026-10-14T17:27:51Z",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "research-journal"
+      ],
+      "source_ids": [
+        "source:journal-publication-0d633604"
+      ],
+      "evidence_class": "independently_verified",
+      "verification_note": "Authorized GitHub connector reads verified the commit timestamp, main branch head and private repository visibility. The initial publication run also compared all 10 published file blobs with local Git hashes. This does not verify any other project runtime.",
+      "stage": "execution",
+      "authority": {
+        "status": "explicitly_authorized",
+        "scope": "Approved private journal publication and ongoing maintenance only; no HomeLab edits or deployment.",
+        "source_ids": [
+          "source:sentinel_710319f5202c8191a775f172d06fed73",
+          "source:sentinel_1a05d32909d881919b366ed39af1f1ee",
+          "source:sentinel_7dc6e668e32881918f15f955ac344bf2"
+        ]
+      },
+      "related_ids": []
+    }
+  ],
   "open_threads": [
     {
       "id": "claim:cache-artifacts-open",
@@ -416,21 +796,67 @@
         "source_ids": []
       },
       "related_ids": []
+    },
+    {
+      "id": "claim:servo-arm-verification-open-20261014",
+      "text": "Independent execution of the reported models and checks, WebGL2 behavior, and any hardware realization remain unverified by this journal.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed source places this activity within October 14 America/New_York; exact timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:374707b2-a1a2-491c-972c-fa050b5b9818",
+        "source:ab00b4be-d293-4bc1-8e9c-eec91915a283"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Research discussion only; no purchase, experiment or deployment authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:audio-path-open-20261014",
+      "text": "The software acoustic-lattice/fixed-point path remains a recommendation; implementation and any FPGA procurement are not established.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed source places this activity within October 14 America/New_York; exact timestamp was not supplied.",
+      "project_tags": [
+        "audio-computation"
+      ],
+      "source_ids": [
+        "source:a3b7432c-daa8-4e47-8df0-dfa446d3d650"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Research discussion only; no purchase, experiment or deployment authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": []
     }
   ],
   "coverage": {
     "discovery_method": "operator_supplied_only",
-    "scope": "Reviewed operator-supplied entry, provisional through approximately 12:58 EDT on October 14. Three named research chats and the direct journal discussion are included.",
+    "scope": "Reconciliation for completed October 14, 2026 America/New_York: 2026-10-14T04:00:00Z inclusive through 2026-10-15T04:00:00Z exclusive. Six research conversations plus the direct journal setup discussion were established in the supplied contextual review. Coverage remains partial, not an account-wide inventory.",
     "limitations": [
-      "Conversation discovery is partial; additional updated chats may be added later. This is not an exhaustive account-wide activity inventory.",
-      "Some portable-device assistant response bodies were omitted in direct contextual retrieval; no selected device, purchase or price-monitoring commitment is established.",
-      "The direct journal discussion has exact supplied message IDs but no verified permalink or event timestamps.",
-      "Background assistant checks are excluded from Quinn’s activity.",
+      "Phrase-based conversation discovery was not exhaustive; no additional in-scope chat was established by this review. Some content was omitted, and later evidence may revise this record.",
+      "Portable and ICE Pi direct reads omitted assistant content; the supplying review recovered the cited assistant responses through search. The recommendations are historical reports, not independently rechecked current buying advice. No purchase or procurement is established.",
+      "The direct journal discussion has supplied exact message IDs but no verified permalink or event timestamps. Several newly reviewed user arcs have conversation-level links only; missing message IDs are explicitly marked.",
+      "New research timestamps were supplied at minute/range granularity. They are preserved in narrative text; exact occurred_at timestamps remain null rather than inventing seconds.",
+      "Background assistant checks, unrelated security/personal material and notifications are excluded from Quinn’s activity.",
       "No sensor purchase or chosen basket is established; prices were not rechecked for this journal.",
       "Historical cache contents were explicitly uninspected; recoverability and affected work remain unknown. No recovery completed.",
-      "The supplying operator reports that source text, roles and timestamps were read directly for the three named chats. This scaffold task did not independently retrieve those chats. No host runtime, test suite, recovery process or deployment was independently checked by the supplied entry.",
-      "Correction: the inventory frontend implementation report at 2026-10-14 03:57 UTC belongs to October 13 at 23:57 EDT. It is prior-day context, not today’s implementation output.",
-      "Repository creation outcome and panel integration are not established by this entry."
+      "Design Servo Arm version deliveries and test counts are assistant-reported outcomes, not independent execution, hardware validation or deployment evidence. v7 WebGL2 remained untested; v8 was finite-catalog CPU porous/isothermal gas rather than CUDA or momentum gas.",
+      "Reddit analysis reports do not establish autonomous Reddit posting or independently verified AI authorship.",
+      "The parent supplied contextual source review for six research conversations. This reconciliation did not bulk-download or independently rerun their artifacts. Independent verification here is confined to research-journal repository publication and private visibility.",
+      "Correction preserved: the inventory frontend implementation/108-test report at 2026-10-14 03:57 UTC belongs to October 13 at 23:57 EDT. It is prior-day context, not October 14 implementation output.",
+      "Journal repository publication is verified; control-panel integration is not established."
     ],
     "complete_chat_coverage_claimed": false
   },
@@ -441,6 +867,44 @@
       "summary": "Initial reviewed operator-supplied entry mapped into the journal schema; preserve source locators, limits and prior-day correction. Timestamp reflects supplied entry cutoff.",
       "changed_ids": [
         "journal:2026-10-14"
+      ]
+    },
+    {
+      "number": 2,
+      "updated_at": "2026-10-15T12:10:16Z",
+      "summary": "Reconcile completed October 14 with supplied review of six research conversations and verified journal publication; preserve prior-day correction, distinguish reported deliveries from verification, and retain partial coverage.",
+      "changed_ids": [
+        "journal:2026-10-14",
+        "source:servo-arm-review-20261014",
+        "source:ccc6f966-9c9e-4132-9810-f9b54edbf83f",
+        "source:dd1143fa-e8f3-4e9f-b4ae-97aa2b3a65c3",
+        "source:78699915-f6aa-4771-ae43-ba97473e50fe",
+        "source:eb202178-3998-48d7-9db5-10707dda1414",
+        "source:54e26004-4611-427a-9e0d-a0ffc133a8d4",
+        "source:31c7b37f-c815-4e1c-9d67-6bab67724f97",
+        "source:718b3a33-34b8-4091-a641-59f10a480d0d",
+        "source:374707b2-a1a2-491c-972c-fa050b5b9818",
+        "source:ab00b4be-d293-4bc1-8e9c-eec91915a283",
+        "claim:servo-arm-research-20261014",
+        "claim:servo-arm-dag-request-20261014",
+        "claim:servo-arm-milestones-20261014",
+        "claim:servo-arm-v7-20261014",
+        "claim:servo-arm-v8-20261014",
+        "source:f6650b94-f89f-49aa-9293-cc76094655b4",
+        "claim:portable-shortlist-20261014",
+        "source:ice-pi-user-review-20261014",
+        "source:a3b7432c-daa8-4e47-8df0-dfa446d3d650",
+        "claim:ice-pi-audio-research-20261014",
+        "claim:ice-pi-path-proposal-20261014",
+        "source:reddit-user-review-20261014",
+        "source:e379b229-a3d6-5bb6-bacf-134e05d97ce1",
+        "claim:reddit-authorship-research-20261014",
+        "claim:reddit-analysis-report-20261014",
+        "source:journal-publication-0d633604",
+        "claim:journal-publication-20261014",
+        "claim:journal-approval-20261014",
+        "claim:servo-arm-verification-open-20261014",
+        "claim:audio-path-open-20261014"
       ]
     }
   ]

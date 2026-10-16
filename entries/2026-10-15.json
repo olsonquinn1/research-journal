@@ -1,0 +1,635 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-10-15",
+  "date": "2026-10-15",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-10-16T12:38:34Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "Interpretation: intensive iterative native implementation and hands-on experimental debugging, alongside conceptual mechanics exploration. This describes the reviewed work pattern, not mood or total effort.",
+    "source_ids": [
+      "source:b4af64ef-826b-4a29-b94e-8b891981bfa1",
+      "source:c9d4ba37-6383-4a59-b6f7-744150ab2a82",
+      "source:2a4cfa0f-aa23-4e5b-9884-63ebfc013bd2",
+      "source:9b4f820b-1a72-443a-b1e2-71dafad23f2e",
+      "source:bc881119-6f06-4bd9-a5c7-c2201c9b8e4f"
+    ]
+  },
+  "project_tags": [
+    "mechanical-computation",
+    "tooling-research",
+    "reading-recommendations"
+  ],
+  "sources": [
+    {
+      "id": "source:ed930a03-19a9-4d58-8fca-4926e9699932",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "ed930a03-19a9-4d58-8fca-4926e9699932",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=ed930a03-19a9-4d58-8fca-4926e9699932",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:edaf7673-0f4d-484a-9081-27810b4261a8",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "edaf7673-0f4d-484a-9081-27810b4261a8",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=edaf7673-0f4d-484a-9081-27810b4261a8",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:a3c26305-4937-4228-8e99-95c5fe5df870",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "a3c26305-4937-4228-8e99-95c5fe5df870",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=a3c26305-4937-4228-8e99-95c5fe5df870",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:af18fc3a-cb1f-45e2-ab20-bd321e840702",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "af18fc3a-cb1f-45e2-ab20-bd321e840702",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=af18fc3a-cb1f-45e2-ab20-bd321e840702",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:0d3afbea-f7ff-48bc-829c-4a28c16748b5",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "0d3afbea-f7ff-48bc-829c-4a28c16748b5",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=0d3afbea-f7ff-48bc-829c-4a28c16748b5",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:8354c08c-2c7d-4c77-bdaa-3ef527cc726d",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "8354c08c-2c7d-4c77-bdaa-3ef527cc726d",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=8354c08c-2c7d-4c77-bdaa-3ef527cc726d",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:b4af64ef-826b-4a29-b94e-8b891981bfa1",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "b4af64ef-826b-4a29-b94e-8b891981bfa1",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=b4af64ef-826b-4a29-b94e-8b891981bfa1",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:a4de09ba-2fb5-4b01-8c93-45ee39048b9b",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "a4de09ba-2fb5-4b01-8c93-45ee39048b9b",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=a4de09ba-2fb5-4b01-8c93-45ee39048b9b",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:c9d4ba37-6383-4a59-b6f7-744150ab2a82",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "c9d4ba37-6383-4a59-b6f7-744150ab2a82",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=c9d4ba37-6383-4a59-b6f7-744150ab2a82",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2a4cfa0f-aa23-4e5b-9884-63ebfc013bd2",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "2a4cfa0f-aa23-4e5b-9884-63ebfc013bd2",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=2a4cfa0f-aa23-4e5b-9884-63ebfc013bd2",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:bda6c899-ea98-4333-bd90-7919a5e51921",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "bda6c899-ea98-4333-bd90-7919a5e51921",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=bda6c899-ea98-4333-bd90-7919a5e51921",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:9b4f820b-1a72-443a-b1e2-71dafad23f2e",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "9b4f820b-1a72-443a-b1e2-71dafad23f2e",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=9b4f820b-1a72-443a-b1e2-71dafad23f2e",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:bc881119-6f06-4bd9-a5c7-c2201c9b8e4f",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": "bc881119-6f06-4bd9-a5c7-c2201c9b8e4f",
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7?messageId=bc881119-6f06-4bd9-a5c7-c2201c9b8e4f",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:servo-arm-user-review-20261015",
+      "chat_title": "Design Servo Arm",
+      "chat_id": "6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "message_id": null,
+      "url": "https://chatgpt.com/c/6ac5e426-0df4-83ea-bb13-25e8591a96d7",
+      "locator_limitation": "Reviewed user arc supplied by the operator; exact message IDs for the 13:48–13:49 continuation, 14:48 shared-backend request and 18:25–18:28 contact discussion were not supplied."
+    },
+    {
+      "id": "source:9d216d03-31b5-4e2b-aab1-41da07a16ced",
+      "chat_title": "Cosmic Horror Recommendations",
+      "chat_id": "6ad1679a-1dd8-83ea-8c25-2df66659df75",
+      "message_id": "9d216d03-31b5-4e2b-aab1-41da07a16ced",
+      "url": "https://chatgpt.com/c/6ad1679a-1dd8-83ea-8c25-2df66659df75?messageId=9d216d03-31b5-4e2b-aab1-41da07a16ced",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:cosmic-horror-duplicate-20261015",
+      "chat_title": "Cosmic Horror Recommendations",
+      "chat_id": "6ad167ca-d440-83ea-ba2c-296176c0fe74",
+      "message_id": null,
+      "url": "https://chatgpt.com/c/6ad167ca-d440-83ea-ba2c-296176c0fe74",
+      "locator_limitation": "Duplicate user request at 19:54:51 EDT was supplied in review; exact message ID unavailable and assistant response omitted."
+    },
+    {
+      "id": "source:sentinel_87618dad12e88191a559db5fc22db502",
+      "chat_title": "Conversation with dot",
+      "chat_id": null,
+      "message_id": "Sentinel_87618dad12e88191a559db5fc22db502",
+      "url": null,
+      "locator_limitation": "Direct main-room message ID supplied; no verified chat ID or permalink available."
+    }
+  ],
+  "activities": [
+    {
+      "id": "claim:servo-native-direction-20261015",
+      "text": "At 13:48–13:49 EDT Quinn requested continuation; at 14:48 requested a shared backend and perpetually repeatable labs; at 15:19 specified a native C++/OpenGL/SFML/CUDA/spdlog architecture.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed evidence assigns this activity to October 15 America/New_York; exact event timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:servo-arm-user-review-20261015",
+        "source:b4af64ef-826b-4a29-b94e-8b891981bfa1"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "User research, request or observation; no broader execution, publication or deployment authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:servo-workstation-debug-20261015",
+      "text": "At 16:28 EDT Quinn reported publishing the GitHub repository and encountering a VCPKG_ROOT failure, then authorized workstation debugging. Initial repository publication is a user report, distinct from later local uncommitted/unpushed work.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed evidence assigns this activity to October 15 America/New_York; exact event timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:a4de09ba-2fb5-4b01-8c93-45ee39048b9b"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "User research, request or observation; no broader execution, publication or deployment authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:servo-viewport-feedback-20261015",
+      "text": "At 17:35 EDT Quinn reported that the flat view disappears and requested pan/excitation/UI improvements and Lens reuse.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed evidence assigns this activity to October 15 America/New_York; exact event timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:c9d4ba37-6383-4a59-b6f7-744150ab2a82"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "User research, request or observation; no broader execution, publication or deployment authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:servo-contact-exploration-20261015",
+      "text": "At 18:13 EDT Quinn described paused circular excitation followed by a wave and self-clipping, with gas kick/pluck nonfunctional. At 18:25–18:28 he explored asymptotic self-contact and asked to run it.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed evidence assigns this activity to October 15 America/New_York; exact event timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:2a4cfa0f-aa23-4e5b-9884-63ebfc013bd2",
+        "source:servo-arm-user-review-20261015"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "User research, request or observation; no broader execution, publication or deployment authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:servo-tether-exploration-20261015",
+      "text": "At 19:14–19:17 EDT Quinn explored normal/anti-normal tethers and authorized that work; at 19:49 he questioned apparent pair swapping and single-step integration.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed evidence assigns this activity to October 15 America/New_York; exact event timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:9b4f820b-1a72-443a-b1e2-71dafad23f2e",
+        "source:bc881119-6f06-4bd9-a5c7-c2201c9b8e4f"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "User research, request or observation; no broader execution, publication or deployment authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:daybreak-alias-question-20261015",
+      "text": "At 16:29 EDT Quinn asked whether Daybreak aliases were Codex harness aliases. The supplied review reports an assistant distinction between a model-name alias and the harness; no new runtime capability was established.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed evidence assigns this activity to October 15 America/New_York; exact event timestamp was not supplied.",
+      "project_tags": [
+        "tooling-research"
+      ],
+      "source_ids": [
+        "source:sentinel_87618dad12e88191a559db5fc22db502"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "User research, request or observation; no broader execution, publication or deployment authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:cosmic-horror-request-20261015",
+      "text": "At 19:54:40 and 19:54:51 EDT Quinn made the same cosmic-horror recommendation request in two chats with the same title. Counted once as a lightweight nonresearch activity; one assistant response was omitted.",
+      "occurred_at": "2026-10-15T23:54:40Z",
+      "timestamp_limitation": "Timestamp marks the first request; duplicate request was at 2026-10-15T23:54:51Z.",
+      "project_tags": [
+        "reading-recommendations"
+      ],
+      "source_ids": [
+        "source:9d216d03-31b5-4e2b-aab1-41da07a16ced",
+        "source:cosmic-horror-duplicate-20261015"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "User research, request or observation; no broader execution, publication or deployment authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": []
+    }
+  ],
+  "decisions": [
+    {
+      "id": "claim:servo-headless-boundary-20261015",
+      "text": "At 18:45 EDT Quinn explicitly asked to stop test windows from interrupting his game. Subsequent operator reports describe headless defaults, opt-in --allow-test-window, two build jobs and windows left closed.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed evidence assigns this activity to October 15 America/New_York; exact event timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:bda6c899-ea98-4333-bd90-7919a5e51921",
+        "source:af18fc3a-cb1f-45e2-ab20-bd321e840702"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "explicitly_authorized",
+        "scope": "Respect the explicit no-interrupting-test-windows boundary. Headless/window opt-in behavior is a scoped operator report, not independently verified here.",
+        "source_ids": [
+          "source:bda6c899-ea98-4333-bd90-7919a5e51921"
+        ]
+      },
+      "related_ids": []
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "claim:servo-v9-report-20261015",
+      "text": "At 14:30 EDT the assistant reported v9 delivery after the continuation request. Delivery was not independently executed or inspected by this journal.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed evidence assigns this activity to October 15 America/New_York; exact event timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:ed930a03-19a9-4d58-8fca-4926e9699932"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "unknown",
+        "scope": "Reported local work only; no commit, push, hardware experiment or deployment authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [
+        "claim:servo-arm-v8-20261014"
+      ]
+    },
+    {
+      "id": "claim:servo-native-build-report-20261015",
+      "text": "At 17:17 EDT the assistant reported native builds: CPU 6/6, CUDA 7/7 and 12,288 cell steps; interactive physics remained CPU. These subsequent changes were local, uncommitted and unpushed, distinct from the user-reported initial GitHub publication.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed evidence assigns this activity to October 15 America/New_York; exact event timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:edaf7673-0f4d-484a-9081-27810b4261a8",
+        "source:a4de09ba-2fb5-4b01-8c93-45ee39048b9b"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "explicitly_authorized",
+        "scope": "User-authorized workstation debugging; no authority to publish subsequent local changes or deploy inferred.",
+        "source_ids": [
+          "source:a4de09ba-2fb5-4b01-8c93-45ee39048b9b"
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:servo-viewport-report-20261015",
+      "text": "At 17:47 EDT the assistant reported viewport repair: CPU 7/7, CUDA 8/8, 40 interaction and 12 framebuffer handoffs. RmlUi was recommended but not installed; PhysicsSim was unchanged and adapters were proposed, not implemented.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed evidence assigns this activity to October 15 America/New_York; exact event timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:a3c26305-4937-4228-8e99-95c5fe5df870",
+        "source:c9d4ba37-6383-4a59-b6f7-744150ab2a82"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "unknown",
+        "scope": "Reported local work only; no commit, push, hardware experiment or deployment authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:servo-contact-report-20261015",
+      "text": "At 18:52 EDT the assistant reported headless contact checks: 10/10, 154 assertions and 296 Python comparisons. This was a reduced CPU one-coordinate wire network, not full cloth. Reported policy required --allow-test-window for windows, limited builds to two jobs and left windows closed.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed evidence assigns this activity to October 15 America/New_York; exact event timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:af18fc3a-cb1f-45e2-ab20-bd321e840702",
+        "source:bda6c899-ea98-4333-bd90-7919a5e51921"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "unknown",
+        "scope": "Reported local work only; no commit, push, hardware experiment or deployment authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:servo-partners-report-20261015",
+      "text": "At 19:38 EDT the assistant reported partners labs: CPU 12/12, 486 assertions, 195 Python comparisons and 10 replays. Graphics were built but not opened; no CUDA run. Couplers redistribute energy and improved some cases while worsening others; these were not collision wire bodies.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed evidence assigns this activity to October 15 America/New_York; exact event timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:0d3afbea-f7ff-48bc-829c-4a28c16748b5",
+        "source:9b4f820b-1a72-443a-b1e2-71dafad23f2e"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "explicitly_authorized",
+        "scope": "User authorized the normal/anti-normal tether work; no publication or deployment inferred.",
+        "source_ids": [
+          "source:9b4f820b-1a72-443a-b1e2-71dafad23f2e"
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:servo-isolated-probe-report-20261015",
+      "text": "At 19:58 EDT the assistant reported an isolated signed-separation/exact-pair-flow probe: 5,000 samples, 54 ODE comparisons and 10,000 updates. It was not integrated into the full torus or workstation, left the workstation unchanged, and did not prove protected wire crossing.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed evidence assigns this activity to October 15 America/New_York; exact event timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:8354c08c-2c7d-4c77-bdaa-3ef527cc726d",
+        "source:bc881119-6f06-4bd9-a5c7-c2201c9b8e4f"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "unknown",
+        "scope": "Isolated probe report only; no integration, workstation modification, hardware validation or deployment established.",
+        "source_ids": []
+      },
+      "related_ids": []
+    }
+  ],
+  "open_threads": [
+    {
+      "id": "claim:servo-local-changes-open-20261015",
+      "text": "Subsequent native changes remained local, uncommitted and unpushed at the last report; independent validation and any later publication are not established.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed evidence assigns this activity to October 15 America/New_York; exact event timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:edaf7673-0f4d-484a-9081-27810b4261a8",
+        "source:a3c26305-4937-4228-8e99-95c5fe5df870",
+        "source:af18fc3a-cb1f-45e2-ab20-bd321e840702",
+        "source:0d3afbea-f7ff-48bc-829c-4a28c16748b5"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "unknown",
+        "scope": "Reported local work only; no commit, push, hardware experiment or deployment authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:servo-contact-model-open-20261015",
+      "text": "Full-torus integration, protected wire crossing and richer collision/cloth behavior remain unresolved by the reduced contact model and isolated exact-pair-flow probe.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed evidence assigns this activity to October 15 America/New_York; exact event timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:af18fc3a-cb1f-45e2-ab20-bd321e840702",
+        "source:8354c08c-2c7d-4c77-bdaa-3ef527cc726d",
+        "source:bc881119-6f06-4bd9-a5c7-c2201c9b8e4f"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "unknown",
+        "scope": "Reported local work only; no commit, push, hardware experiment or deployment authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:servo-ui-adapters-open-20261015",
+      "text": "RmlUi installation and proposed adapters remain unimplemented in the supplied report; PhysicsSim was unchanged.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed evidence assigns this activity to October 15 America/New_York; exact event timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:a3c26305-4937-4228-8e99-95c5fe5df870"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "unknown",
+        "scope": "Reported local work only; no commit, push, hardware experiment or deployment authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:servo-excitation-open-20261015",
+      "text": "The supplied review does not establish resolution of all gas kick/pluck, self-clipping or apparent pair-swapping concerns.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reviewed evidence assigns this activity to October 15 America/New_York; exact event timestamp was not supplied.",
+      "project_tags": [
+        "mechanical-computation"
+      ],
+      "source_ids": [
+        "source:2a4cfa0f-aa23-4e5b-9884-63ebfc013bd2",
+        "source:bc881119-6f06-4bd9-a5c7-c2201c9b8e4f",
+        "source:8354c08c-2c7d-4c77-bdaa-3ef527cc726d"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "unknown",
+        "scope": "Reported local work only; no commit, push, hardware experiment or deployment authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": []
+    }
+  ],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "Completed October 15, 2026 America/New_York: 2026-10-15T04:00:00Z inclusive through 2026-10-16T04:00:00Z exclusive. Supplied contextual review covers Design Servo Arm, a main-room tooling question and two duplicate-title recommendation chats counted as one lightweight activity. Coverage is partial.",
+    "limitations": [
+      "Phrase-based discovery was not exhaustive; some messages or cursors were omitted. This is not a complete date-filtered account inventory.",
+      "The parent supplied contextual source review. This journal task did not bulk-export conversations, run experiments or independently rerun any reported tests, inspect native artifacts or validate deployments.",
+      "All Design Servo Arm implementation, build, test-count, headless/window-policy and workstation-state results are operator reports. The only initial GitHub publication statement here is user-reported; subsequent local changes were reported uncommitted and unpushed at the last report.",
+      "Most supplied times are minute-granularity; narrative retains them while occurred_at remains null rather than inventing exact seconds. Sources lacking message IDs or permalinks explicitly state that limitation.",
+      "Interactive native physics was reported CPU. The reported CUDA build checks do not establish a CUDA interactive physics implementation; partners graphics were built but not opened and no CUDA run was reported for that lab.",
+      "The isolated exact-pair-flow probe was not full-torus integration or evidence of protected wire crossing. No hardware validation or deployment is established.",
+      "The duplicate Cosmic Horror Recommendations chat omitted assistant content; the two user requests are counted once.",
+      "Assistant-only monitor-pricing updates, the automated journal-reader proposal and background notifications are not counted as user work. Unrelated security, financial and personal context is excluded."
+    ],
+    "complete_chat_coverage_claimed": false
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-10-16T12:38:34Z",
+      "summary": "Create October 15 record from supplied completed-day review; separate user activity and authority from reported local outcomes, preserve partial coverage and local-uncommitted status.",
+      "changed_ids": [
+        "journal:2026-10-15",
+        "source:ed930a03-19a9-4d58-8fca-4926e9699932",
+        "source:edaf7673-0f4d-484a-9081-27810b4261a8",
+        "source:a3c26305-4937-4228-8e99-95c5fe5df870",
+        "source:af18fc3a-cb1f-45e2-ab20-bd321e840702",
+        "source:0d3afbea-f7ff-48bc-829c-4a28c16748b5",
+        "source:8354c08c-2c7d-4c77-bdaa-3ef527cc726d",
+        "source:b4af64ef-826b-4a29-b94e-8b891981bfa1",
+        "source:a4de09ba-2fb5-4b01-8c93-45ee39048b9b",
+        "source:c9d4ba37-6383-4a59-b6f7-744150ab2a82",
+        "source:2a4cfa0f-aa23-4e5b-9884-63ebfc013bd2",
+        "source:bda6c899-ea98-4333-bd90-7919a5e51921",
+        "source:9b4f820b-1a72-443a-b1e2-71dafad23f2e",
+        "source:bc881119-6f06-4bd9-a5c7-c2201c9b8e4f",
+        "source:servo-arm-user-review-20261015",
+        "source:9d216d03-31b5-4e2b-aab1-41da07a16ced",
+        "source:cosmic-horror-duplicate-20261015",
+        "source:sentinel_87618dad12e88191a559db5fc22db502",
+        "claim:servo-native-direction-20261015",
+        "claim:servo-workstation-debug-20261015",
+        "claim:servo-viewport-feedback-20261015",
+        "claim:servo-contact-exploration-20261015",
+        "claim:servo-tether-exploration-20261015",
+        "claim:daybreak-alias-question-20261015",
+        "claim:cosmic-horror-request-20261015",
+        "claim:servo-headless-boundary-20261015",
+        "claim:servo-v9-report-20261015",
+        "claim:servo-native-build-report-20261015",
+        "claim:servo-viewport-report-20261015",
+        "claim:servo-contact-report-20261015",
+        "claim:servo-partners-report-20261015",
+        "claim:servo-isolated-probe-report-20261015",
+        "claim:servo-local-changes-open-20261015",
+        "claim:servo-contact-model-open-20261015",
+        "claim:servo-ui-adapters-open-20261015",
+        "claim:servo-excitation-open-20261015"
+      ]
+    }
+  ]
+}

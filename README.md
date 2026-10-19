@@ -44,6 +44,24 @@ Empty arrays mean nothing recorded from supplied evidence, not that nothing occu
 
 `provisional` means review or evidence is pending. `complete` means reviewed for the **declared supplied scope only**, never exhaustive chat coverage. Every record includes a discovery method, a concrete coverage scope, limitations, and `complete_chat_coverage_claimed: false`. Record unavailable chats, missing locators, failed discovery or other material gaps explicitly. Do not infer completed work from intent.
 
+## Observable information-access notes
+
+Use existing `coverage.limitations` strings for a compact **Access v1** block. No schema, validator or index migration is required; summaries already render these notes. The block is a readable convention, not a new required field or a general telemetry system. Older entries remain valid.
+
+For each reviewed retrieval date, append these seven labeled lines, keeping each concise:
+
+- `Access v1 / dates:` activity date/timezone and retrieval date/timezone; distinguish later retrieval from the day's user activity.
+- `Access v1 / difficulty:` qualitative assessment, unless counts or elapsed time were actually measured; state measurement gaps and never invent a score.
+- `Access v1 / accessible:` categories actually read or supplied, including provenance and source-specific availability.
+- `Access v1 / friction:` observed discovery/reconciliation gaps and exact short retrieval errors; no speculative root cause.
+- `Access v1 / impact:` effect on coverage/confidence and claims left unverified.
+- `Access v1 / fallback:` permitted fallback actually used, without implying that summaries replace independent verification.
+- `Access v1 / proposal:` practical streamlining suggestion explicitly labeled as proposed, with no implied implementation or expanded authority.
+
+Record observable facts only: no raw transcripts, hidden reasoning, internal assistant notes, secrets or unrelated private details. Link supplied authority/evidence through existing `sources` where available; explicitly mark missing locators. Preserve earlier notes when adding a later retrieval date, increment the entry revision and regenerate Markdown. Keep the day provisional when coverage remains partial.
+
+A useful proposed handoff is a small per-project record containing exact chat title/link/message ID, event timestamp/timezone, commit or local-only status, test evidence and verifier, deployment state, and open next action. This is an optional proposal, not permission to export conversations, build integrations, run tests or change access. These notes describe information access; they do not themselves grant operational authority.
+
 ## Revisions and later indexing
 
 For corrections, preserve record/entity IDs, increment `revision`, update `last_updated`, and append a contiguous revision entry with timestamp, concise change description and affected IDs. Do not rewrite earlier revision descriptions. `changed_ids` may include retired IDs; Git snapshots retain their previous values. Commit the JSON and regenerated Markdown together. Git provides full prior snapshots; the embedded revision list provides portable change metadata, not a duplicate conversation archive. The validator checks revision continuity and timestamp order, but cannot enforce historical immutability without comparison to prior commits.
@@ -55,3 +73,4 @@ The standard-library validator implements only the JSON Schema keywords used by 
 ## Maintenance boundaries
 
 This scaffold does not schedule daily runs. The approved ongoing silent daily journal workflow may maintain entries from supplied evidence, review changes, validate, regenerate summaries, and commit quietly to the approved private repository. No notification, deployment, permission expansion, or token creation is needed or included. Repository visibility must be verified as private before any publication; use only existing authorized access and never publish a fallback copy elsewhere.
+

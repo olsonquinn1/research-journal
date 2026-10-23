@@ -5,8 +5,8 @@
   "timezone": "America/New_York",
   "synthetic": false,
   "status": "provisional",
-  "last_updated": "2026-10-22T12:53:00Z",
-  "revision": 1,
+  "last_updated": "2026-10-23T12:14:00Z",
+  "revision": 2,
   "work_style": {
     "label": "interpretation",
     "description": "Inference: implementation-led coordination with rapid user feedback, bounded operator execution and exploratory hardware/simulation research. Quinn connected inventory, observability, shared graph interfaces and archive semantics while asking for practical usability and evidence of results. This describes observed work, not private feelings.",
@@ -383,6 +383,22 @@
       "chat_id": "6ad8ce26-88cc-83ea-be93-0ae061b2477c",
       "message_id": "2a9a1d8b-7427-43d7-8580-dc79d3833fbc",
       "url": "https://chatgpt.com/c/6ad8ce26-88cc-83ea-be93-0ae061b2477c?messageId=2a9a1d8b-7427-43d7-8580-dc79d3833fbc",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:67db87cd-9415-45cf-90cc-cc16e9e2be37",
+      "chat_title": "Control Plane Work",
+      "chat_id": "6ac16916-61ac-83ea-86f4-24294970df9b",
+      "message_id": "67db87cd-9415-45cf-90cc-cc16e9e2be37",
+      "url": "https://chatgpt.com/c/6ac16916-61ac-83ea-86f4-24294970df9b?messageId=67db87cd-9415-45cf-90cc-cc16e9e2be37",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:8f5b1cba-5146-5695-8ed6-47d2f0d33f54",
+      "chat_title": "Control Plane Work",
+      "chat_id": "6ac16916-61ac-83ea-86f4-24294970df9b",
+      "message_id": "8f5b1cba-5146-5695-8ed6-47d2f0d33f54",
+      "url": "https://chatgpt.com/c/6ac16916-61ac-83ea-86f4-24294970df9b?messageId=8f5b1cba-5146-5695-8ed6-47d2f0d33f54",
       "locator_limitation": null
     }
   ],
@@ -1272,6 +1288,32 @@
         "source_ids": []
       },
       "related_ids": []
+    },
+    {
+      "id": "claim:cp-late-dev-observer-report-20261021",
+      "text": "Late-retrieved dated report: assistant described dev deployment at3e3cb4d with filesystem observations on all five nodes and software evidence on Workstation, Forge, Anvil and Wisp. Reported1,375 tests passed/16 skipped and preservation checks remain operator reports. Protected Sentinel main/live update was explicitly still pending separate approval; metadata observations are not execution authority. This supplements, rather than erases, the earlier two-observer report and the original retrieval limitation.",
+      "occurred_at": "2026-10-22T03:27:41.576637Z",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "control-plane"
+      ],
+      "source_ids": [
+        "source:8f5b1cba-5146-5695-8ed6-47d2f0d33f54",
+        "source:67db87cd-9415-45cf-90cc-cc16e9e2be37"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated primary report read on October23; deployment and tests were not independently repeated.",
+      "stage": "deployment",
+      "authority": {
+        "status": "explicitly_authorized",
+        "scope": "Original bounded dev pass only; protected main/live update required separate approval.",
+        "source_ids": [
+          "source:67db87cd-9415-45cf-90cc-cc16e9e2be37"
+        ]
+      },
+      "related_ids": [
+        "claim:cp-authority-lens-dev-20261021"
+      ]
     }
   ],
   "open_threads": [
@@ -1335,7 +1377,14 @@
       "Access v1 / impact: Coverage remains provisional. Primary user actions and dated publication/CI metadata are distinguishable from operator-reported runtime, tests and deployment. No unavailable source is treated as unchanged or complete.",
       "Access v1 / fallback: Used bounded contextual windows, targeted search excerpts and pinned GitHub file/metadata reads. Existing local journal tooling supports validation, deterministic Markdown and a disposable SQLite rebuild without new access or corpus acquisition.",
       "Access v1 / proposal: Reuse the previously proposed compact project handoff with exact title/message link, local event time, final commit, verifier, deployment state and next action. A separately approved lightweight updated-chat index could reduce discovery gaps; no new integration, permission change or bulk acquisition is implemented.",
-      "Journal validation: Eight canonical records and a disposable SQLite rebuild passed; the new Markdown matches deterministic generation. The existing 21-test suite has 20 passes and one pre-existing error because a test assumes every source message_id is non-null. Schema, readers and tests are not changed in the journal commit."
+      "Journal validation: Eight canonical records and a disposable SQLite rebuild passed; the new Markdown matches deterministic generation. The existing 21-test suite has 20 passes and one pre-existing error because a test assumes every source message_id is non-null. Schema, readers and tests are not changed in the journal commit.",
+      "Access v1 / dates: Supplemental evidence for2026-10-21 America/New_York retrieved2026-10-23 UTC and America/New_York; the03:27Z October22 dev report belongs October21 EDT.",
+      "Access v1 / difficulty: Qualitatively low for this bounded reconciliation; exact-message reading recovered a previously omitted milestone. No elapsed-time total claimed.",
+      "Access v1 / accessible: Exact dated Control Plane Work user instruction and assistant dev report, plus the existing canonical entry.",
+      "Access v1 / friction: Earlier retrieval could not establish the later observer milestone timestamp. This exact read now returns its body and creation time; historical limitations are preserved.",
+      "Access v1 / impact: Adds five-node filesystem/four-node software dev milestone without inferring all-five software or live deployment on October21. Existing partial scope remains unchanged.",
+      "Access v1 / fallback: Targeted primary-message contextual read with exact locator; no conversation corpus acquisition.",
+      "Access v1 / proposal: Reuse the existing compact dated handoff proposal; no new integration or access change is proposed in this reconciliation."
     ],
     "complete_chat_coverage_claimed": false
   },
@@ -1388,6 +1437,17 @@
         "claim:home-lab-dev-ci-20261021",
         "claim:electronics-dji-identification-20261021",
         "claim:home-lab-main-ci-20261021"
+      ]
+    },
+    {
+      "number": 2,
+      "updated_at": "2026-10-23T12:14:00Z",
+      "summary": "Reconcile late-retrieved dated dev observer milestone; preserve earlier reports, retrieval limitations and separate protected-live authority.",
+      "changed_ids": [
+        "journal:2026-10-21",
+        "claim:cp-late-dev-observer-report-20261021",
+        "source:67db87cd-9415-45cf-90cc-cc16e9e2be37",
+        "source:8f5b1cba-5146-5695-8ed6-47d2f0d33f54"
       ]
     }
   ]

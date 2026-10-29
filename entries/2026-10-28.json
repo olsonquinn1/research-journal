@@ -5,23 +5,33 @@
   "timezone": "America/New_York",
   "synthetic": false,
   "status": "provisional",
-  "last_updated": "2026-10-29T12:20:26Z",
-  "revision": 1,
+  "last_updated": "2026-10-29T12:30:25Z",
+  "revision": 2,
   "work_style": {
     "label": "interpretation",
-    "description": "The supplied evidence suggests research-directed architecture planning and iterative refinement of execution and approval boundaries. Quinn emphasized physics/control-plane momentum and corrected how agents stage work for operator acceptance; executor-reported implementation is separate from Quinn personally running tests.",
+    "description": "Interpretation of the supplied evidence: hands-on experimental observation and exploratory electronics/camera design accompanied control-plane implementation coordination. Quinn refined agent staging and operator acceptance boundaries while seeking physics/control-plane research momentum. User observations and requests remain distinct from assistant suggestions and executor-reported results.",
     "source_ids": [
       "source:sentinel_86bee2f4d8008191bd4291ac64bf050c",
       "source:sentinel_459c1d1b81608191988ba396c6ef5c54",
       "source:sentinel_6189e550cccc81918c4a4d6748845884",
       "source:sentinel_2c5e4af334188191a22ae08335490fb0",
-      "source:sentinel_63c37d7602848191840fc71884a89d84"
+      "source:sentinel_63c37d7602848191840fc71884a89d84",
+      "source:93209a5f-13ae-4c68-a799-0868c16539ff",
+      "source:0f235c03-e927-4851-b580-c698de2298e5",
+      "source:4a2047a0-65f3-46d1-aff2-1d3d895fec98",
+      "source:c9884cd5-20cb-46c7-99ad-16b5908f0de3",
+      "source:ac7602af-7768-4b1b-92f6-ee413369a4de"
     ]
   },
   "project_tags": [
     "physics",
     "control-plane",
-    "forge"
+    "forge",
+    "electronics",
+    "inventory",
+    "pico-bench",
+    "camera-systems",
+    "graphics-research"
   ],
   "sources": [
     {
@@ -95,6 +105,118 @@
       "message_id": null,
       "url": null,
       "locator_limitation": "Operator-supplied bounded handoff received October 29, 2026. Summarizes scoped approvals and executor/reviewer reports; exact approval and test-report message locators were not supplied."
+    },
+    {
+      "id": "source:93209a5f-13ae-4c68-a799-0868c16539ff",
+      "chat_title": "Quartermaster",
+      "chat_id": "6ad7d98a-0050-83ea-a02c-e35e00519aaa",
+      "message_id": "93209a5f-13ae-4c68-a799-0868c16539ff",
+      "url": "https://chatgpt.com/c/6ad7d98a-0050-83ea-a02c-e35e00519aaa?messageId=93209a5f-13ae-4c68-a799-0868c16539ff",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:0f235c03-e927-4851-b580-c698de2298e5",
+      "chat_title": "NE555 Timer Overview",
+      "chat_id": "6ae294d4-4108-83ea-b98f-c13d3f6201a4",
+      "message_id": "0f235c03-e927-4851-b580-c698de2298e5",
+      "url": "https://chatgpt.com/c/6ae294d4-4108-83ea-b98f-c13d3f6201a4?messageId=0f235c03-e927-4851-b580-c698de2298e5",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:643bf7df-6f56-43c5-b709-6d9586fbdb4c",
+      "chat_title": "NE555 Timer Overview",
+      "chat_id": "6ae294d4-4108-83ea-b98f-c13d3f6201a4",
+      "message_id": "643bf7df-6f56-43c5-b709-6d9586fbdb4c",
+      "url": "https://chatgpt.com/c/6ae294d4-4108-83ea-b98f-c13d3f6201a4?messageId=643bf7df-6f56-43c5-b709-6d9586fbdb4c",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:e9ef0225-200c-4a37-81a8-54af78b4f12e",
+      "chat_title": "NE555 Timer Overview",
+      "chat_id": "6ae294d4-4108-83ea-b98f-c13d3f6201a4",
+      "message_id": "e9ef0225-200c-4a37-81a8-54af78b4f12e",
+      "url": "https://chatgpt.com/c/6ae294d4-4108-83ea-b98f-c13d3f6201a4?messageId=e9ef0225-200c-4a37-81a8-54af78b4f12e",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:4a2047a0-65f3-46d1-aff2-1d3d895fec98",
+      "chat_title": "Stereo Camera Systems",
+      "chat_id": "6ae26e4e-2074-83ea-a82e-edbdae780153",
+      "message_id": "4a2047a0-65f3-46d1-aff2-1d3d895fec98",
+      "url": "https://chatgpt.com/c/6ae26e4e-2074-83ea-a82e-edbdae780153?messageId=4a2047a0-65f3-46d1-aff2-1d3d895fec98",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:ac5c5fa4-a198-4b02-b7d4-c336109e6ecb",
+      "chat_title": "Stereo Camera Systems",
+      "chat_id": "6ae26e4e-2074-83ea-a82e-edbdae780153",
+      "message_id": "ac5c5fa4-a198-4b02-b7d4-c336109e6ecb",
+      "url": "https://chatgpt.com/c/6ae26e4e-2074-83ea-a82e-edbdae780153?messageId=ac5c5fa4-a198-4b02-b7d4-c336109e6ecb",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:c9884cd5-20cb-46c7-99ad-16b5908f0de3",
+      "chat_title": "Electronics Components Exploration",
+      "chat_id": "6ae24c85-d330-83ea-af7f-11567caddd57",
+      "message_id": "c9884cd5-20cb-46c7-99ad-16b5908f0de3",
+      "url": "https://chatgpt.com/c/6ae24c85-d330-83ea-af7f-11567caddd57?messageId=c9884cd5-20cb-46c7-99ad-16b5908f0de3",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:76b9fe75-4659-53f6-8136-321c9577e73c",
+      "chat_title": "Electronics Components Exploration",
+      "chat_id": "6ae24c85-d330-83ea-af7f-11567caddd57",
+      "message_id": "76b9fe75-4659-53f6-8136-321c9577e73c",
+      "url": "https://chatgpt.com/c/6ae24c85-d330-83ea-af7f-11567caddd57?messageId=76b9fe75-4659-53f6-8136-321c9577e73c",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:ac7602af-7768-4b1b-92f6-ee413369a4de",
+      "chat_title": "Modding Black Ops Graphics",
+      "chat_id": "6ae25b48-e914-83ea-8af6-e8f90e1312a1",
+      "message_id": "ac7602af-7768-4b1b-92f6-ee413369a4de",
+      "url": "https://chatgpt.com/c/6ae25b48-e914-83ea-8af6-e8f90e1312a1?messageId=ac7602af-7768-4b1b-92f6-ee413369a4de",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:b07851e1-df92-4b91-8424-46e4255501ad",
+      "chat_title": "Modding Black Ops Graphics",
+      "chat_id": "6ae25b48-e914-83ea-8af6-e8f90e1312a1",
+      "message_id": "b07851e1-df92-4b91-8424-46e4255501ad",
+      "url": "https://chatgpt.com/c/6ae25b48-e914-83ea-8af6-e8f90e1312a1?messageId=b07851e1-df92-4b91-8424-46e4255501ad",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:a420e901-d72e-4d0f-94be-22e1d35e65b7",
+      "chat_title": "Modding Black Ops Graphics",
+      "chat_id": "6ae25b48-e914-83ea-8af6-e8f90e1312a1",
+      "message_id": "a420e901-d72e-4d0f-94be-22e1d35e65b7",
+      "url": "https://chatgpt.com/c/6ae25b48-e914-83ea-8af6-e8f90e1312a1?messageId=a420e901-d72e-4d0f-94be-22e1d35e65b7",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:bd1d4448-1c59-42c3-a570-46d6e8da8ae7",
+      "chat_title": "Modding Black Ops Graphics",
+      "chat_id": "6ae25b48-e914-83ea-8af6-e8f90e1312a1",
+      "message_id": "bd1d4448-1c59-42c3-a570-46d6e8da8ae7",
+      "url": "https://chatgpt.com/c/6ae25b48-e914-83ea-8af6-e8f90e1312a1?messageId=bd1d4448-1c59-42c3-a570-46d6e8da8ae7",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:3211c13c-2832-43bc-b505-9c4a604d5928",
+      "chat_title": "Modding Black Ops Graphics",
+      "chat_id": "6ae25b48-e914-83ea-8af6-e8f90e1312a1",
+      "message_id": "3211c13c-2832-43bc-b505-9c4a604d5928",
+      "url": "https://chatgpt.com/c/6ae25b48-e914-83ea-8af6-e8f90e1312a1?messageId=3211c13c-2832-43bc-b505-9c4a604d5928",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:fcda1df2-d70b-4814-ba25-f4191f80dcc4",
+      "chat_title": "Modding Black Ops Graphics",
+      "chat_id": "6ae25b48-e914-83ea-8af6-e8f90e1312a1",
+      "message_id": "fcda1df2-d70b-4814-ba25-f4191f80dcc4",
+      "url": "https://chatgpt.com/c/6ae25b48-e914-83ea-8af6-e8f90e1312a1?messageId=fcda1df2-d70b-4814-ba25-f4191f80dcc4",
+      "locator_limitation": null
     }
   ],
   "activities": [
@@ -165,6 +287,186 @@
       "authority": {
         "status": "not_applicable",
         "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct28-components-arrived",
+      "text": "Quinn reported that the electrolytic capacitor kit and 50 NE555 timers physically arrived. No corresponding inventory update was independently verified.",
+      "occurred_at": "2026-10-29T00:28:44Z",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "electronics",
+        "inventory"
+      ],
+      "source_ids": [
+        "source:93209a5f-13ae-4c68-a799-0868c16539ff"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive source evidence; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct28-ne555-bench",
+      "text": "Quinn reported separating one Pico from the existing four-Pico experiments onto its own full-size breadboard and expected the existing Wi-Fi hot-swappable slots to remain available. The board identity was not established. Quinn asked how the NE555 differs from a quartz oscillator, confirmed a powered Pico, raised a possible Pico Bench service outage, and requested a starter circuit. Omitted assistant replies do not establish service recovery or circuit implementation.",
+      "occurred_at": null,
+      "timestamp_limitation": "October 28, 2026 at 20:56–21:03 EDT; minute precision or time range supplied, exact seconds unavailable.",
+      "project_tags": [
+        "electronics",
+        "pico-bench"
+      ],
+      "source_ids": [
+        "source:0f235c03-e927-4851-b580-c698de2298e5",
+        "source:643bf7df-6f56-43c5-b709-6d9586fbdb4c",
+        "source:e9ef0225-200c-4a37-81a8-54af78b4f12e"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive source evidence; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct28-camera-arrays",
+      "text": "Quinn explored slightly three-dimensional imagery and motion-difference visualization using camera arrays, with a planned mix of two v2 cameras, one v3 wide NoIR camera and one v3 wide camera. This establishes exploratory intent, not an assembled or tested system.",
+      "occurred_at": null,
+      "timestamp_limitation": "October 28, 2026 at 17:52–17:54 EDT; minute precision or time range supplied, exact seconds unavailable.",
+      "project_tags": [
+        "camera-systems"
+      ],
+      "source_ids": [
+        "source:4a2047a0-65f3-46d1-aff2-1d3d895fec98",
+        "source:ac5c5fa4-a198-4b02-b7d4-c336109e6ecb"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive source evidence; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct28-component-exploration",
+      "text": "Quinn asked for unfamiliar component families to explore.",
+      "occurred_at": null,
+      "timestamp_limitation": "October 28, 2026 at 15:27–15:31 EDT; minute precision or time range supplied, exact seconds unavailable.",
+      "project_tags": [
+        "electronics"
+      ],
+      "source_ids": [
+        "source:c9884cd5-20cb-46c7-99ad-16b5908f0de3"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive source evidence; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct28-component-advice",
+      "text": "The readable assistant response suggested CD4046 PLL synchronization, Schmitt triggers, optocouplers, OTAs and multipliers, varactors, inductive sensing and FRAM. These are suggestions, with no purchase or build outcome established.",
+      "occurred_at": null,
+      "timestamp_limitation": "October 28, 2026 at 15:27–15:31 EDT; minute precision or time range supplied, exact seconds unavailable.",
+      "project_tags": [
+        "electronics"
+      ],
+      "source_ids": [
+        "source:76b9fe75-4659-53f6-8136-321c9577e73c"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive source evidence; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct28-graphics-observation",
+      "text": "Quinn described restarting Kino, loading without moving and pausing, then briefly unpausing for about two seconds and pausing again. Quinn observed that the zero slot seemed predictable. These are user observations, not confirmation of a candidate address or engine structure.",
+      "occurred_at": null,
+      "timestamp_limitation": "October 28, 2026 at 17:28–17:48 EDT; minute precision or time range supplied, exact seconds unavailable.",
+      "project_tags": [
+        "graphics-research"
+      ],
+      "source_ids": [
+        "source:ac7602af-7768-4b1b-92f6-ee413369a4de",
+        "source:b07851e1-df92-4b91-8424-46e4255501ad",
+        "source:a420e901-d72e-4d0f-94be-22e1d35e65b7",
+        "source:bd1d4448-1c59-42c3-a570-46d6e8da8ae7"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive source evidence; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct28-graphics-research-requests",
+      "text": "Quinn requested a cooperative research panel, an inventory of prior T5 research and donor codebases, and later asked how the COD4 engine relates to BO1. Assistant dashboard, atlas and donor outcomes were available only as snippets and are not treated as implemented results.",
+      "occurred_at": null,
+      "timestamp_limitation": "October 28, 2026 at 17:36–22:15 EDT; minute precision or time range supplied, exact seconds unavailable.",
+      "project_tags": [
+        "graphics-research"
+      ],
+      "source_ids": [
+        "source:ac7602af-7768-4b1b-92f6-ee413369a4de",
+        "source:b07851e1-df92-4b91-8424-46e4255501ad",
+        "source:a420e901-d72e-4d0f-94be-22e1d35e65b7",
+        "source:bd1d4448-1c59-42c3-a570-46d6e8da8ae7",
+        "source:fcda1df2-d70b-4814-ba25-f4191f80dcc4"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive source evidence; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct28-graphics-probe",
+      "text": "Quinn supplied probe JSON marked verified:false. Plausible candidate addresses did not establish confirmed identity; the journal does not promote them to a verified finding.",
+      "occurred_at": null,
+      "timestamp_limitation": "October 28, 2026 at 19:16 EDT; minute precision or time range supplied, exact seconds unavailable.",
+      "project_tags": [
+        "graphics-research"
+      ],
+      "source_ids": [
+        "source:3211c13c-2832-43bc-b505-9c4a604d5928"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive source evidence; this journal grants no operational authority.",
         "source_ids": []
       },
       "related_ids": []
@@ -384,10 +686,10 @@
   ],
   "coverage": {
     "discovery_method": "operator_supplied_only",
-    "scope": "Supplied main-room research and Forge/control-plane evidence for October 28, 2026 America/New_York, from October 28 04:00 UTC inclusive to October 29 04:00 UTC exclusive. Additional chat leads remain unverified.",
+    "scope": "October 28, 2026 America/New_York, UTC October 28 04:00 inclusive through October 29 04:00 exclusive: supplied main-room research/Forge evidence plus five contextually verified research chats. Seven targeted leads were checked; two visible exchanges were outside the day. Discovery remains partial.",
     "limitations": [
-      "Coverage is partial and provisional: only supplied main-room evidence is recorded. Exact source title, conversation URL and chat ID could not be retrieved; message IDs are preserved without guessed links.",
-      "Control Plane Work, Modding Black Ops Graphics, Stereo Camera Systems, Electronics Components Exploration, Salvage Master, Quartermaster and NE555 Timer Overview were supplied as discovery leads. Their October 28 updates and exact source locators were not independently retrieved here. The reported component arrivals and separated Pico remain unincorporated leads, not verified chat coverage; the Pico identity is unknown.",
+      "Coverage remains partial and provisional. Initial supplied main-room evidence has been supplemented by contextual reads of five research-relevant chats. Main-room exact title, conversation URL and chat ID remain unavailable; exact supplied message IDs are retained without guessed links.",
+      "Permitted contextual fallback verified October 28 evidence in Quartermaster, NE555 Timer Overview, Stereo Camera Systems, Electronics Components Exploration and Modding Black Ops Graphics. The latest visible exchanges in the two other leads, Control Plane Work (October 27 19:31 UTC) and Salvage Master (October 27 23:03 UTC), fall on October 27 local and are excluded from October 28 activity. This does not prove that no other messages exist.",
       "User requests, approval reported in the handoff, executor deployment observations and reviewer checks are kept distinct. None of the project runtime or test results were independently verified by this journal maintainer. No raw conversations, credentials, corpus downloads, experiments or deployments were performed for this entry.",
       "Access v1 / dates: Activity date October 28, 2026 America/New_York; UTC window October 28 04:00 inclusive to October 29 04:00 exclusive. Retrieval and reconciliation occurred October 29, 2026 UTC.",
       "Access v1 / difficulty: Context discovery was blocked in this delegated conversation; supplied evidence supported a narrow record. No discovery-duration or attempt-count metrics were measured.",
@@ -395,7 +697,14 @@
       "Access v1 / friction: The contextual retrieval tool returned \"Personal context is unavailable for this conversation.\" This is a failure of this retrieval route, not evidence that all source conversations are unavailable. Separately, the handoff describes project friction from a mistaken owner SSH path versus the working intended root lane, modular DEV adaptation and exact hash checks; these are source-work reports, not journal access tests.",
       "Access v1 / impact: Additional named chat leads could not be verified or enumerated, exact main-room links remain absent, and runtime/test/approval details remain attributed to the handoff. No account-wide or complete daily coverage is claimed.",
       "Access v1 / fallback: Used only the supplied bounded evidence and preserved exact supplied message IDs with explicit locator gaps. Read prior canonical entries for continuity; did not export, scrape or refresh a conversation corpus or infer new activity from older chat titles.",
-      "Access v1 / proposal: Proposed future handoffs should include exact title, conversation URL, message ID, local event time, revision or local-only status, test evidence and verifier, deployment/approval scope and next action. This is a documentation suggestion, not permission for new access, integration or bulk acquisition."
+      "Access v1 / proposal: Proposed future handoffs should include exact title, conversation URL, message ID, local event time, revision or local-only status, test evidence and verifier, deployment/approval scope and next action. This is a documentation suggestion, not permission for new access, integration or bulk acquisition.",
+      "Access v1 / dates: Supplemental contextual retrieval on October 29, 2026 reconciled evidence within October 28 America/New_York. UTC times after midnight and before October 29 04:00 belong to the activity day.",
+      "Access v1 / difficulty: A permitted alternative contextual read route succeeded after the initial retrieval-route failure. Qualitative reconciliation was still needed because many recent assistant replies were omitted; no elapsed-time metrics were measured.",
+      "Access v1 / accessible: Global Search and bounded contextual reads of seven named leads returned five qualifying research chats with exact titles, conversation URLs and user message references. The component-exploration assistant reply was readable. These source locators and day assignments were verified in the supplied contextual-read evidence.",
+      "Access v1 / friction: Many recent assistant replies returned content_omitted:true, and dashboard/atlas/donor outcomes were only snippets. The initial personal-context error remains a limitation of that retrieval route, not a claim that all source access failed.",
+      "Access v1 / impact: User activity can now be recorded for five additional chats. Circuit implementation, service recovery, graphics implementation and inventory updates remain unverified. Search was targeted rather than an account-wide date enumeration; the Pico board identity remains unknown.",
+      "Access v1 / fallback: Successful permitted Global Search and bounded source reads supplemented the original handoff. Only concise evidence and exact locators were reconciled; no conversation export, raw transcript saving, scraping or corpus refresh occurred.",
+      "Access v1 / proposal: Continue compact source handoffs with exact titles, URLs, IDs and time precision, and identify omitted reply bodies explicitly. This documentation proposal does not authorize new integrations, corpus acquisition or runtime actions."
     ],
     "complete_chat_coverage_claimed": false
   },
@@ -427,6 +736,36 @@
         "claim:oct28-deployment-provenance",
         "claim:oct28-acceptance-pending",
         "claim:oct28-research-continuity"
+      ]
+    },
+    {
+      "number": 2,
+      "updated_at": "2026-10-29T12:30:25Z",
+      "summary": "Reconcile five qualifying chats from successful permitted contextual fallback, exclude two older visible exchanges, and preserve initial retrieval limits and reported-versus-verified distinctions.",
+      "changed_ids": [
+        "journal:2026-10-28",
+        "source:93209a5f-13ae-4c68-a799-0868c16539ff",
+        "claim:oct28-components-arrived",
+        "source:0f235c03-e927-4851-b580-c698de2298e5",
+        "source:643bf7df-6f56-43c5-b709-6d9586fbdb4c",
+        "source:e9ef0225-200c-4a37-81a8-54af78b4f12e",
+        "claim:oct28-ne555-bench",
+        "source:4a2047a0-65f3-46d1-aff2-1d3d895fec98",
+        "source:ac5c5fa4-a198-4b02-b7d4-c336109e6ecb",
+        "claim:oct28-camera-arrays",
+        "source:c9884cd5-20cb-46c7-99ad-16b5908f0de3",
+        "source:76b9fe75-4659-53f6-8136-321c9577e73c",
+        "claim:oct28-component-exploration",
+        "claim:oct28-component-advice",
+        "source:ac7602af-7768-4b1b-92f6-ee413369a4de",
+        "source:b07851e1-df92-4b91-8424-46e4255501ad",
+        "source:a420e901-d72e-4d0f-94be-22e1d35e65b7",
+        "source:bd1d4448-1c59-42c3-a570-46d6e8da8ae7",
+        "source:3211c13c-2832-43bc-b505-9c4a604d5928",
+        "source:fcda1df2-d70b-4814-ba25-f4191f80dcc4",
+        "claim:oct28-graphics-observation",
+        "claim:oct28-graphics-research-requests",
+        "claim:oct28-graphics-probe"
       ]
     }
   ]

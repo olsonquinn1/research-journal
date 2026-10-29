@@ -1,0 +1,433 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-10-28",
+  "date": "2026-10-28",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-10-29T12:20:26Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "The supplied evidence suggests research-directed architecture planning and iterative refinement of execution and approval boundaries. Quinn emphasized physics/control-plane momentum and corrected how agents stage work for operator acceptance; executor-reported implementation is separate from Quinn personally running tests.",
+    "source_ids": [
+      "source:sentinel_86bee2f4d8008191bd4291ac64bf050c",
+      "source:sentinel_459c1d1b81608191988ba396c6ef5c54",
+      "source:sentinel_6189e550cccc81918c4a4d6748845884",
+      "source:sentinel_2c5e4af334188191a22ae08335490fb0",
+      "source:sentinel_63c37d7602848191840fc71884a89d84"
+    ]
+  },
+  "project_tags": [
+    "physics",
+    "control-plane",
+    "forge"
+  ],
+  "sources": [
+    {
+      "id": "source:sentinel_86bee2f4d8008191bd4291ac64bf050c",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_86bee2f4d8008191bd4291ac64bf050c",
+      "url": null,
+      "locator_limitation": "Exact message ID and activity-day attribution supplied in the maintenance handoff; exact room title, conversation ID and source URL were not supplied or independently retrieved. Individual event timestamp unavailable."
+    },
+    {
+      "id": "source:sentinel_459c1d1b81608191988ba396c6ef5c54",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_459c1d1b81608191988ba396c6ef5c54",
+      "url": null,
+      "locator_limitation": "Exact message ID and activity-day attribution supplied in the maintenance handoff; exact room title, conversation ID and source URL were not supplied or independently retrieved. Individual event timestamp unavailable."
+    },
+    {
+      "id": "source:sentinel_3145adcc01108191a30336287ef89cc7",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_3145adcc01108191a30336287ef89cc7",
+      "url": null,
+      "locator_limitation": "Exact message ID and activity-day attribution supplied in the maintenance handoff; exact room title, conversation ID and source URL were not supplied or independently retrieved. Individual event timestamp unavailable."
+    },
+    {
+      "id": "source:sentinel_6189e550cccc81918c4a4d6748845884",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_6189e550cccc81918c4a4d6748845884",
+      "url": null,
+      "locator_limitation": "Exact message ID and activity-day attribution supplied in the maintenance handoff; exact room title, conversation ID and source URL were not supplied or independently retrieved. Individual event timestamp unavailable."
+    },
+    {
+      "id": "source:sentinel_ffba441f8d2081918124716135c18e02",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_ffba441f8d2081918124716135c18e02",
+      "url": null,
+      "locator_limitation": "Exact message ID and activity-day attribution supplied in the maintenance handoff; exact room title, conversation ID and source URL were not supplied or independently retrieved. Individual event timestamp unavailable."
+    },
+    {
+      "id": "source:sentinel_2c5e4af334188191a22ae08335490fb0",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_2c5e4af334188191a22ae08335490fb0",
+      "url": null,
+      "locator_limitation": "Exact message ID and activity-day attribution supplied in the maintenance handoff; exact room title, conversation ID and source URL were not supplied or independently retrieved. Individual event timestamp unavailable."
+    },
+    {
+      "id": "source:sentinel_63c37d7602848191840fc71884a89d84",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_63c37d7602848191840fc71884a89d84",
+      "url": null,
+      "locator_limitation": "Exact message ID and activity-day attribution supplied in the maintenance handoff; exact room title, conversation ID and source URL were not supplied or independently retrieved. Individual event timestamp unavailable."
+    },
+    {
+      "id": "source:sentinel_36eacc0c39908191962ded26436165e9",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_36eacc0c39908191962ded26436165e9",
+      "url": null,
+      "locator_limitation": "Exact message ID and activity-day attribution supplied in the maintenance handoff; exact room title, conversation ID and source URL were not supplied or independently retrieved. Deployment result reported at October 29 02:20 UTC, October 28 local; timestamp precision is one minute."
+    },
+    {
+      "id": "source:oct28-maintenance-handoff",
+      "chat_title": "October 28 maintenance evidence handoff (not a source chat title)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Operator-supplied bounded handoff received October 29, 2026. Summarizes scoped approvals and executor/reviewer reports; exact approval and test-report message locators were not supplied."
+    }
+  ],
+  "activities": [
+    {
+      "id": "claim:oct28-research-direction",
+      "text": "Quinn requested autonomous research momentum primarily in physics and the control plane, explicitly correcting an emphasis on focus coaching.",
+      "occurred_at": null,
+      "timestamp_limitation": "Supplied as October 28, 2026 America/New_York activity; no exact event timestamp retrieved.",
+      "project_tags": [
+        "physics",
+        "control-plane"
+      ],
+      "source_ids": [
+        "source:sentinel_86bee2f4d8008191bd4291ac64bf050c",
+        "source:sentinel_459c1d1b81608191988ba396c6ef5c54"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct28-forge-direction",
+      "text": "Quinn proposed a dedicated Forge lane and asked for diagnosis of Sentinel-to-Forge friction.",
+      "occurred_at": null,
+      "timestamp_limitation": "Supplied as October 28, 2026 America/New_York activity; no exact event timestamp retrieved.",
+      "project_tags": [
+        "control-plane",
+        "forge"
+      ],
+      "source_ids": [
+        "source:sentinel_3145adcc01108191a30336287ef89cc7",
+        "source:sentinel_6189e550cccc81918c4a4d6748845884"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Investigate the existing Sentinel-to-Forge workflow; this does not establish authority for arbitrary workloads.",
+        "source_ids": [
+          "source:sentinel_3145adcc01108191a30336287ef89cc7",
+          "source:sentinel_6189e550cccc81918c4a4d6748845884"
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct28-context-harness",
+      "text": "Quinn suggested a prompted Codex harness request and modular, programmable context tailing. These remain design proposals in the supplied evidence.",
+      "occurred_at": null,
+      "timestamp_limitation": "Supplied as October 28, 2026 America/New_York activity; no exact event timestamp retrieved.",
+      "project_tags": [
+        "control-plane",
+        "forge"
+      ],
+      "source_ids": [
+        "source:sentinel_63c37d7602848191840fc71884a89d84"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    }
+  ],
+  "decisions": [
+    {
+      "id": "claim:oct28-existing-lane",
+      "text": "Quinn directed use of the intended existing Forge root lane, with a one-script fallback.",
+      "occurred_at": null,
+      "timestamp_limitation": "Supplied as October 28, 2026 America/New_York activity; no exact event timestamp retrieved.",
+      "project_tags": [
+        "control-plane",
+        "forge"
+      ],
+      "source_ids": [
+        "source:sentinel_ffba441f8d2081918124716135c18e02"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Use the existing intended lane for the scoped task; no new access or credentials are authorized by this journal.",
+        "source_ids": [
+          "source:sentinel_ffba441f8d2081918124716135c18e02"
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct28-stage-accept",
+      "text": "Quinn clarified that the agent should stage requests without an operator key, while Quinn uses his own key to accept through the UI.",
+      "occurred_at": null,
+      "timestamp_limitation": "Supplied as October 28, 2026 America/New_York activity; no exact event timestamp retrieved.",
+      "project_tags": [
+        "control-plane",
+        "forge"
+      ],
+      "source_ids": [
+        "source:sentinel_2c5e4af334188191a22ae08335490fb0"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Separate unprivileged staging from operator acceptance; do not give the agent the operator key.",
+        "source_ids": [
+          "source:sentinel_2c5e4af334188191a22ae08335490fb0"
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct28-bounded-approval",
+      "text": "The supplied handoff records explicit user approval for the enrolled-flag repair, installation of the existing scoped Forge pilot, and DEV-only staging/review deployment. Exact approval-message locators were unavailable; this is preserved as supplied approval evidence, not independently retrieved approval text.",
+      "occurred_at": null,
+      "timestamp_limitation": "Supplied as October 28, 2026 America/New_York activity; no exact event timestamp retrieved.",
+      "project_tags": [
+        "control-plane",
+        "forge"
+      ],
+      "source_ids": [
+        "source:oct28-maintenance-handoff"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "explicitly_authorized",
+        "scope": "Only the enrolled-flag repair, existing scoped pilot installation, and DEV staging/review deployment described in the handoff. No Forge workload run, isolation acceptance or unrestricted dispatch is established.",
+        "source_ids": [
+          "source:oct28-maintenance-handoff"
+        ]
+      },
+      "related_ids": []
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "claim:oct28-deployment",
+      "text": "The executor reported the Forge pilot installed but inactive/static, a Sentinel live manifest overlay only, and a DEV seven-file overlay with an additive workload_requests table and a DEV restart. The result was reported October 29 at 02:20 UTC, within October 28 in New York. This was a private artifact deployment, with no code push.",
+      "occurred_at": null,
+      "timestamp_limitation": "Supplied as October 28, 2026 America/New_York activity; no exact event timestamp retrieved.",
+      "project_tags": [
+        "control-plane",
+        "forge"
+      ],
+      "source_ids": [
+        "source:sentinel_36eacc0c39908191962ded26436165e9"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "unknown",
+        "scope": "The handoff separately reports scoped approval; this result message is not itself approval evidence.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct28-gates",
+      "text": "The executor reported that real dispatch remained hard-disabled, staging without an operator key worked, and an unauthenticated decision request returned HTTP 403. No real Codex provider was configured. These are attributed observations, not journal-maintainer runtime checks.",
+      "occurred_at": null,
+      "timestamp_limitation": "Supplied as October 28, 2026 America/New_York activity; no exact event timestamp retrieved.",
+      "project_tags": [
+        "control-plane",
+        "forge"
+      ],
+      "source_ids": [
+        "source:sentinel_36eacc0c39908191962ded26436165e9"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct28-prototype-checks",
+      "text": "The handoff reports 131 prototype tests with one Windows skip and four migration tests. It also reports a reviewer checking hashes and gates and running temporary SQLite smoke checks. The journal maintainer did not inspect those test outputs or rerun them; these checks do not establish Forge workload or isolation acceptance.",
+      "occurred_at": null,
+      "timestamp_limitation": "Supplied as October 28, 2026 America/New_York activity; no exact event timestamp retrieved.",
+      "project_tags": [
+        "control-plane",
+        "forge"
+      ],
+      "source_ids": [
+        "source:oct28-maintenance-handoff"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct28-deployment-provenance",
+      "text": "The supplied deployment artifact identifier is libfile_c6efd901e4508191af7b59fa38ab12df, with reported SHA-256 57e03347e11260e16bcb498ca63dce5112f2a9c3ab5fae4ad0c8856089149f60. The artifact and runtime receipt were not fetched by the journal maintainer.",
+      "occurred_at": null,
+      "timestamp_limitation": "Supplied as October 28, 2026 America/New_York activity; no exact event timestamp retrieved.",
+      "project_tags": [
+        "control-plane",
+        "forge"
+      ],
+      "source_ids": [
+        "source:oct28-maintenance-handoff"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    }
+  ],
+  "open_threads": [
+    {
+      "id": "claim:oct28-acceptance-pending",
+      "text": "No Forge workload or isolation acceptance had run in the supplied result. The pending smoke request used the existing workstation template, not Forge. A successful staging path must not be described as successful Forge dispatch.",
+      "occurred_at": null,
+      "timestamp_limitation": "Supplied as October 28, 2026 America/New_York activity; no exact event timestamp retrieved.",
+      "project_tags": [
+        "control-plane",
+        "forge"
+      ],
+      "source_ids": [
+        "source:sentinel_36eacc0c39908191962ded26436165e9"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct28-research-continuity",
+      "text": "The requested physics/control-plane research momentum and modular context design remain directions to carry forward; the supplied evidence does not establish completed physics experiments or a configured real Codex provider.",
+      "occurred_at": null,
+      "timestamp_limitation": "Supplied as October 28, 2026 America/New_York activity; no exact event timestamp retrieved.",
+      "project_tags": [
+        "control-plane",
+        "forge"
+      ],
+      "source_ids": [
+        "source:sentinel_86bee2f4d8008191bd4291ac64bf050c",
+        "source:sentinel_459c1d1b81608191988ba396c6ef5c54",
+        "source:sentinel_63c37d7602848191840fc71884a89d84"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    }
+  ],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "Supplied main-room research and Forge/control-plane evidence for October 28, 2026 America/New_York, from October 28 04:00 UTC inclusive to October 29 04:00 UTC exclusive. Additional chat leads remain unverified.",
+    "limitations": [
+      "Coverage is partial and provisional: only supplied main-room evidence is recorded. Exact source title, conversation URL and chat ID could not be retrieved; message IDs are preserved without guessed links.",
+      "Control Plane Work, Modding Black Ops Graphics, Stereo Camera Systems, Electronics Components Exploration, Salvage Master, Quartermaster and NE555 Timer Overview were supplied as discovery leads. Their October 28 updates and exact source locators were not independently retrieved here. The reported component arrivals and separated Pico remain unincorporated leads, not verified chat coverage; the Pico identity is unknown.",
+      "User requests, approval reported in the handoff, executor deployment observations and reviewer checks are kept distinct. None of the project runtime or test results were independently verified by this journal maintainer. No raw conversations, credentials, corpus downloads, experiments or deployments were performed for this entry.",
+      "Access v1 / dates: Activity date October 28, 2026 America/New_York; UTC window October 28 04:00 inclusive to October 29 04:00 exclusive. Retrieval and reconciliation occurred October 29, 2026 UTC.",
+      "Access v1 / difficulty: Context discovery was blocked in this delegated conversation; supplied evidence supported a narrow record. No discovery-duration or attempt-count metrics were measured.",
+      "Access v1 / accessible: The supplied maintenance handoff and exact Sentinel message IDs were available. GitHub connector reads of the private journal, README, schema, current entries and commit tree worked. No source-chat reader results or project runtime observations were available to this maintainer.",
+      "Access v1 / friction: The contextual retrieval tool returned \"Personal context is unavailable for this conversation.\" This is a failure of this retrieval route, not evidence that all source conversations are unavailable. Separately, the handoff describes project friction from a mistaken owner SSH path versus the working intended root lane, modular DEV adaptation and exact hash checks; these are source-work reports, not journal access tests.",
+      "Access v1 / impact: Additional named chat leads could not be verified or enumerated, exact main-room links remain absent, and runtime/test/approval details remain attributed to the handoff. No account-wide or complete daily coverage is claimed.",
+      "Access v1 / fallback: Used only the supplied bounded evidence and preserved exact supplied message IDs with explicit locator gaps. Read prior canonical entries for continuity; did not export, scrape or refresh a conversation corpus or infer new activity from older chat titles.",
+      "Access v1 / proposal: Proposed future handoffs should include exact title, conversation URL, message ID, local event time, revision or local-only status, test evidence and verifier, deployment/approval scope and next action. This is a documentation suggestion, not permission for new access, integration or bulk acquisition."
+    ],
+    "complete_chat_coverage_claimed": false
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-10-29T12:20:26Z",
+      "summary": "Record supplied October 28 main-room evidence, bounded approval and deployment reports, and explicit contextual retrieval and coverage gaps.",
+      "changed_ids": [
+        "journal:2026-10-28",
+        "source:sentinel_86bee2f4d8008191bd4291ac64bf050c",
+        "source:sentinel_459c1d1b81608191988ba396c6ef5c54",
+        "source:sentinel_3145adcc01108191a30336287ef89cc7",
+        "source:sentinel_6189e550cccc81918c4a4d6748845884",
+        "source:sentinel_ffba441f8d2081918124716135c18e02",
+        "source:sentinel_2c5e4af334188191a22ae08335490fb0",
+        "source:sentinel_63c37d7602848191840fc71884a89d84",
+        "source:sentinel_36eacc0c39908191962ded26436165e9",
+        "source:oct28-maintenance-handoff",
+        "claim:oct28-research-direction",
+        "claim:oct28-forge-direction",
+        "claim:oct28-context-harness",
+        "claim:oct28-existing-lane",
+        "claim:oct28-stage-accept",
+        "claim:oct28-bounded-approval",
+        "claim:oct28-deployment",
+        "claim:oct28-gates",
+        "claim:oct28-prototype-checks",
+        "claim:oct28-deployment-provenance",
+        "claim:oct28-acceptance-pending",
+        "claim:oct28-research-continuity"
+      ]
+    }
+  ]
+}

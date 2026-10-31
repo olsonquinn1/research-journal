@@ -5,8 +5,8 @@
   "timezone": "America/New_York",
   "synthetic": false,
   "status": "provisional",
-  "last_updated": "2026-10-30T12:44:33Z",
-  "revision": 1,
+  "last_updated": "2026-10-31T12:23:18Z",
+  "revision": 2,
   "work_style": {
     "label": "interpretation",
     "description": "The evidence suggests exploratory pattern recognition and visual experimentation, with concrete feedback shaping native simulation work, alongside graphics research scoping and electronics questions. Separate assistant background work investigated request ambiguity and control-plane boundaries; it is not evidence that Quinn manually ran those experiments.",
@@ -171,6 +171,54 @@
       "chat_id": "6ad7d98a-0050-83ea-a02c-e35e00519aaa",
       "message_id": "3043ceae-8069-4d4f-83bf-25c3bd9c5df0",
       "url": "https://chatgpt.com/c/6ad7d98a-0050-83ea-a02c-e35e00519aaa?messageId=3043ceae-8069-4d4f-83bf-25c3bd9c5df0",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:12de5541-38b8-4b08-8da6-943575808dc6",
+      "chat_title": "T5 Hyphae milestone report",
+      "chat_id": "6ae3f628-f3f8-83e9-874e-253c6d28ee9d",
+      "message_id": "12de5541-38b8-4b08-8da6-943575808dc6",
+      "url": "https://chatgpt.com/c/6ae3f628-f3f8-83e9-874e-253c6d28ee9d?messageId=12de5541-38b8-4b08-8da6-943575808dc6",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:d20e77ba-d617-4e7f-8d52-083c20e40ddd",
+      "chat_title": "T5 Hyphae milestone report",
+      "chat_id": "6ae3f628-f3f8-83e9-874e-253c6d28ee9d",
+      "message_id": "d20e77ba-d617-4e7f-8d52-083c20e40ddd",
+      "url": "https://chatgpt.com/c/6ae3f628-f3f8-83e9-874e-253c6d28ee9d?messageId=d20e77ba-d617-4e7f-8d52-083c20e40ddd",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:c608963a-2c97-4a1f-b0f4-e204cf2b0f0b",
+      "chat_title": "T5 Hyphae milestone report",
+      "chat_id": "6ae3f628-f3f8-83e9-874e-253c6d28ee9d",
+      "message_id": "c608963a-2c97-4a1f-b0f4-e204cf2b0f0b",
+      "url": "https://chatgpt.com/c/6ae3f628-f3f8-83e9-874e-253c6d28ee9d?messageId=c608963a-2c97-4a1f-b0f4-e204cf2b0f0b",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:aec00add-aa1f-587a-a193-edf95e8c3ed4",
+      "chat_title": "T5 Hyphae milestone report",
+      "chat_id": "6ae3f628-f3f8-83e9-874e-253c6d28ee9d",
+      "message_id": "aec00add-aa1f-587a-a193-edf95e8c3ed4",
+      "url": "https://chatgpt.com/c/6ae3f628-f3f8-83e9-874e-253c6d28ee9d?messageId=aec00add-aa1f-587a-a193-edf95e8c3ed4",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:cb413b6b-4d49-51e3-a431-ebafec545372",
+      "chat_title": "T5 Hyphae milestone report",
+      "chat_id": "6ae3f628-f3f8-83e9-874e-253c6d28ee9d",
+      "message_id": "cb413b6b-4d49-51e3-a431-ebafec545372",
+      "url": "https://chatgpt.com/c/6ae3f628-f3f8-83e9-874e-253c6d28ee9d?messageId=cb413b6b-4d49-51e3-a431-ebafec545372",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:db9e7fe0-e9aa-52cd-bcef-46eae8677629",
+      "chat_title": "T5 Hyphae milestone report",
+      "chat_id": "6ae3f628-f3f8-83e9-874e-253c6d28ee9d",
+      "message_id": "db9e7fe0-e9aa-52cd-bcef-46eae8677629",
+      "url": "https://chatgpt.com/c/6ae3f628-f3f8-83e9-874e-253c6d28ee9d?messageId=db9e7fe0-e9aa-52cd-bcef-46eae8677629",
       "locator_limitation": null
     }
   ],
@@ -390,6 +438,28 @@
         "source_ids": []
       },
       "related_ids": []
+    },
+    {
+      "id": "claim:oct29-hyphae-continuation",
+      "text": "Late evidence retrieved October 31: Quinn continued H01 and asked for next steps in the T5 Hyphae work. This occurred October 29 local, not October 30.",
+      "occurred_at": "2026-10-29T22:23:05.692-04:00",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "graphics-research"
+      ],
+      "source_ids": [
+        "source:12de5541-38b8-4b08-8da6-943575808dc6",
+        "source:d20e77ba-d617-4e7f-8d52-083c20e40ddd"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Scoped pre-tess producer/material research; no live hooks, ownership or lifetime validation is established.",
+        "source_ids": []
+      },
+      "related_ids": []
     }
   ],
   "decisions": [
@@ -436,6 +506,29 @@
         "scope": "Research and bootstrap request with multiplayer and cooperative Zombies excluded; no completed implementation is established.",
         "source_ids": [
           "source:5328966e-cfdb-4d07-bc54-228570b11b06"
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct29-hyphae-research-approval",
+      "text": "Quinn approved the discussed pre-tess producer and material research.",
+      "occurred_at": "2026-10-29T23:01:10.808-04:00",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "graphics-research"
+      ],
+      "source_ids": [
+        "source:c608963a-2c97-4a1f-b0f4-e204cf2b0f0b"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "explicitly_authorized",
+        "scope": "Scoped pre-tess producer/material research; no live hooks, ownership or lifetime validation is established.",
+        "source_ids": [
+          "source:c608963a-2c97-4a1f-b0f4-e204cf2b0f0b"
         ]
       },
       "related_ids": []
@@ -574,6 +667,29 @@
         "source_ids": []
       },
       "related_ids": []
+    },
+    {
+      "id": "claim:oct29-hyphae-reported-findings",
+      "text": "The operator reported surface identities lost during merged pre-tess production, a material-registry pointer check, nine new tests and an atlas with 39 nodes and 54 edges. A read-only Kino plan was ready, but live ownership and lifetime remained unverified and no hooks were established. These are attributed reports, not independent journal verification.",
+      "occurred_at": "2026-10-29T23:23:00.347861-04:00",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "graphics-research"
+      ],
+      "source_ids": [
+        "source:aec00add-aa1f-587a-a193-edf95e8c3ed4",
+        "source:cb413b6b-4d49-51e3-a431-ebafec545372",
+        "source:db9e7fe0-e9aa-52cd-bcef-46eae8677629"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Scoped pre-tess producer/material research; no live hooks, ownership or lifetime validation is established.",
+        "source_ids": []
+      },
+      "related_ids": []
     }
   ],
   "open_threads": [
@@ -602,7 +718,7 @@
   ],
   "coverage": {
     "discovery_method": "operator_supplied_only",
-    "scope": "Supplied contextual evidence from Cellular Automata Patterns, Modding Black Ops Graphics, E Series Explained and Quartermaster, plus main-room assistant background reports, within October 29 America/New_York. Targeted discovery is not exhaustive.",
+    "scope": "Supplied contextual evidence from Cellular Automata Patterns, Modding Black Ops Graphics, E Series Explained and Quartermaster, plus main-room assistant background reports, within October 29 America/New_York. Targeted discovery is not exhaustive. Late contextual evidence retrieved October 31 adds T5 Hyphae milestone report, a fifth qualifying research chat; coverage remains partial.",
     "limitations": [
       "Four research-relevant chats were contextually verified, alongside supplied main-room assistant background reports. Discovery remains partial, not account-wide coverage. Main-room exact title, URL and chat ID remain unavailable; supplied message IDs are preserved.",
       "Source reads verify what participants said and when, not implementation truth. Assistant checks and private experiment results remain operator-reported outcomes. No project runtime, artifact hash, benchmark or deployment was independently checked by this journal maintainer.",
@@ -615,7 +731,15 @@
       "Access v1 / friction: The Cellular Automata Patterns read was initially truncated; continuation recovered text across the local-day boundary. Other chats often returned content_omitted:true for assistant replies. The earlier personal-context route error was not treated as universal source unavailability or repeated as a new failure today.",
       "Access v1 / impact: Search-page completeness does not establish exhaustive daily coverage. Omitted answers prevent claims of completed graphics work or broader implementation outcomes. The native-lab performance target remains unmeasured in the bounded evidence.",
       "Access v1 / fallback: Used successful permitted Global Search and bounded source continuation plus supplied main-room evidence, without exports, raw-transcript saving, scraping or corpus refresh. Exact locators are retained and missing ones are explicit.",
-      "Access v1 / proposal: Continue bounded handoffs with exact title, URL, message ID, event timezone, readable-versus-omitted status, revision, test verifier and deployment/approval scope. This documentation suggestion grants no integration, retry, deployment or acquisition authority."
+      "Access v1 / proposal: Continue bounded handoffs with exact title, URL, message ID, event timezone, readable-versus-omitted status, revision, test verifier and deployment/approval scope. This documentation suggestion grants no integration, retry, deployment or acquisition authority.",
+      "Late correction, retrieved October 31: T5 Hyphae messages at October 30 01:43–03:23 UTC belong to October 29 EDT and are added without changing prior claims. Previously recorded four-chat coverage describes the initial retrieval scope, not the expanded five-chat scope.",
+      "Access v1 / dates: Supplemental retrieval October 31 for October 29 EDT T5 evidence.",
+      "Access v1 / difficulty: Local-day reconciliation was required; no elapsed-time metrics were measured.",
+      "Access v1 / accessible: Bounded contextual reads supplied exact T5 title, URLs, message IDs and timestamps.",
+      "Access v1 / friction: This chat was absent from initial targeted discovery; the new packet identifies it as prior-day evidence.",
+      "Access v1 / impact: Five qualifying research chats now supplement main-room background; tests and live ownership remain unverified.",
+      "Access v1 / fallback: Added concise late evidence to the correct canonical date, retaining existing entities and revision history; no corpus acquisition.",
+      "Access v1 / proposal: Include local activity dates in handoffs to avoid assigning late-discovered evidence to the retrieval date; no new permissions implied."
     ],
     "complete_chat_coverage_claimed": false
   },
@@ -663,6 +787,23 @@
         "claim:oct29-ca-native-report",
         "claim:oct29-ca-async-report",
         "claim:oct29-spine-proposal"
+      ]
+    },
+    {
+      "number": 2,
+      "updated_at": "2026-10-31T12:23:18Z",
+      "summary": "Add late-discovered October 29 T5 Hyphae evidence from October 31 retrieval; preserve prior content and distinguish research approval from unverified live behavior.",
+      "changed_ids": [
+        "journal:2026-10-29",
+        "source:12de5541-38b8-4b08-8da6-943575808dc6",
+        "source:d20e77ba-d617-4e7f-8d52-083c20e40ddd",
+        "source:c608963a-2c97-4a1f-b0f4-e204cf2b0f0b",
+        "source:aec00add-aa1f-587a-a193-edf95e8c3ed4",
+        "source:cb413b6b-4d49-51e3-a431-ebafec545372",
+        "source:db9e7fe0-e9aa-52cd-bcef-46eae8677629",
+        "claim:oct29-hyphae-continuation",
+        "claim:oct29-hyphae-research-approval",
+        "claim:oct29-hyphae-reported-findings"
       ]
     }
   ]

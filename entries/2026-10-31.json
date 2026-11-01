@@ -1,0 +1,912 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-10-31",
+  "date": "2026-10-31",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-11-01T13:58:59Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "The evidence suggests hands-on debugging and qualitative electronics experimentation progressing into instrumentation and CAD/mobile design, alongside research planning, hardware comparison, architecture brainstorming and project coordination. Autonomous software tests and portfolio work are separate assistant activities, not evidence that Quinn personally executed them.",
+    "source_ids": [
+      "source:516ee491-5acb-40f3-bc54-619fe5e6333f",
+      "source:1f91bfb5-577a-4faf-b4dc-a7804253d934",
+      "source:0a83d185-d758-463b-9ee7-56ec54bff4cc",
+      "source:sentinel_61dc05ae0e4c8191a933bec05701bfce"
+    ]
+  },
+  "project_tags": [
+    "anvil",
+    "cad-workbench",
+    "chat-archive",
+    "control-plane",
+    "electronics",
+    "fpga-research",
+    "gpu-research",
+    "homelab-architecture",
+    "lab-procurement",
+    "pico-bench",
+    "portfolio",
+    "research-coordination"
+  ],
+  "sources": [
+    {
+      "id": "source:0a83d185-d758-463b-9ee7-56ec54bff4cc",
+      "chat_title": "GPU Compute Architectures Explained",
+      "chat_id": "6ae4847a-fe9c-83ea-abbf-83dcbf64e41b",
+      "message_id": "0a83d185-d758-463b-9ee7-56ec54bff4cc",
+      "url": "https://chatgpt.com/c/6ae4847a-fe9c-83ea-abbf-83dcbf64e41b?messageId=0a83d185-d758-463b-9ee7-56ec54bff4cc",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:69aa29d1-da4c-5bd8-8551-7e83d4625a4b",
+      "chat_title": "GPU Compute Architectures Explained",
+      "chat_id": "6ae4847a-fe9c-83ea-abbf-83dcbf64e41b",
+      "message_id": "69aa29d1-da4c-5bd8-8551-7e83d4625a4b",
+      "url": "https://chatgpt.com/c/6ae4847a-fe9c-83ea-abbf-83dcbf64e41b?messageId=69aa29d1-da4c-5bd8-8551-7e83d4625a4b",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:86cb830c-1f74-40f8-96fd-771e1ec72cdf",
+      "chat_title": "Visualize Chat History",
+      "chat_id": "6acd2f24-0010-83e9-a9a6-2b5f44eed057",
+      "message_id": "86cb830c-1f74-40f8-96fd-771e1ec72cdf",
+      "url": "https://chatgpt.com/c/6acd2f24-0010-83e9-a9a6-2b5f44eed057?messageId=86cb830c-1f74-40f8-96fd-771e1ec72cdf",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:6842442b-256f-4ed9-abaf-6e0696b1c2d6",
+      "chat_title": "Visualize Chat History",
+      "chat_id": "6acd2f24-0010-83e9-a9a6-2b5f44eed057",
+      "message_id": "6842442b-256f-4ed9-abaf-6e0696b1c2d6",
+      "url": "https://chatgpt.com/c/6acd2f24-0010-83e9-a9a6-2b5f44eed057?messageId=6842442b-256f-4ed9-abaf-6e0696b1c2d6",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:3f1e57cc-8f87-4206-af39-a4f1f784b7b6",
+      "chat_title": "Visualize Chat History",
+      "chat_id": "6acd2f24-0010-83e9-a9a6-2b5f44eed057",
+      "message_id": "3f1e57cc-8f87-4206-af39-a4f1f784b7b6",
+      "url": "https://chatgpt.com/c/6acd2f24-0010-83e9-a9a6-2b5f44eed057?messageId=3f1e57cc-8f87-4206-af39-a4f1f784b7b6",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:4848efb1-ad25-5601-8b49-516fdc92b46f",
+      "chat_title": "Visualize Chat History",
+      "chat_id": "6acd2f24-0010-83e9-a9a6-2b5f44eed057",
+      "message_id": "4848efb1-ad25-5601-8b49-516fdc92b46f",
+      "url": "https://chatgpt.com/c/6acd2f24-0010-83e9-a9a6-2b5f44eed057?messageId=4848efb1-ad25-5601-8b49-516fdc92b46f",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:516ee491-5acb-40f3-bc54-619fe5e6333f",
+      "chat_title": "Speaker Salvage Context",
+      "chat_id": "6ae64ef8-ee0c-83ea-80e5-d20fe0407a60",
+      "message_id": "516ee491-5acb-40f3-bc54-619fe5e6333f",
+      "url": "https://chatgpt.com/c/6ae64ef8-ee0c-83ea-80e5-d20fe0407a60?messageId=516ee491-5acb-40f3-bc54-619fe5e6333f",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:0eca1247-6d88-47d3-b3c0-8d8da55f262a",
+      "chat_title": "Speaker Salvage Context",
+      "chat_id": "6ae64ef8-ee0c-83ea-80e5-d20fe0407a60",
+      "message_id": "0eca1247-6d88-47d3-b3c0-8d8da55f262a",
+      "url": "https://chatgpt.com/c/6ae64ef8-ee0c-83ea-80e5-d20fe0407a60?messageId=0eca1247-6d88-47d3-b3c0-8d8da55f262a",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:deee83ef-829e-4a23-abe0-52303968eb50",
+      "chat_title": "Speaker Salvage Context",
+      "chat_id": "6ae64ef8-ee0c-83ea-80e5-d20fe0407a60",
+      "message_id": "deee83ef-829e-4a23-abe0-52303968eb50",
+      "url": "https://chatgpt.com/c/6ae64ef8-ee0c-83ea-80e5-d20fe0407a60?messageId=deee83ef-829e-4a23-abe0-52303968eb50",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2aadc3ec-8154-4e68-84ed-061bd0d9ee89",
+      "chat_title": "Speaker Salvage Context",
+      "chat_id": "6ae64ef8-ee0c-83ea-80e5-d20fe0407a60",
+      "message_id": "2aadc3ec-8154-4e68-84ed-061bd0d9ee89",
+      "url": "https://chatgpt.com/c/6ae64ef8-ee0c-83ea-80e5-d20fe0407a60?messageId=2aadc3ec-8154-4e68-84ed-061bd0d9ee89",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:6ee2789b-754a-4393-a767-4e7d1dc884ee",
+      "chat_title": "Speaker Salvage Context",
+      "chat_id": "6ae64ef8-ee0c-83ea-80e5-d20fe0407a60",
+      "message_id": "6ee2789b-754a-4393-a767-4e7d1dc884ee",
+      "url": "https://chatgpt.com/c/6ae64ef8-ee0c-83ea-80e5-d20fe0407a60?messageId=6ee2789b-754a-4393-a767-4e7d1dc884ee",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:5ef25090-5053-416c-b003-4e9457b221f7",
+      "chat_title": "Speaker Salvage Context",
+      "chat_id": "6ae64ef8-ee0c-83ea-80e5-d20fe0407a60",
+      "message_id": "5ef25090-5053-416c-b003-4e9457b221f7",
+      "url": "https://chatgpt.com/c/6ae64ef8-ee0c-83ea-80e5-d20fe0407a60?messageId=5ef25090-5053-416c-b003-4e9457b221f7",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:1f91bfb5-577a-4faf-b4dc-a7804253d934",
+      "chat_title": "Speaker Salvage Context",
+      "chat_id": "6ae64ef8-ee0c-83ea-80e5-d20fe0407a60",
+      "message_id": "1f91bfb5-577a-4faf-b4dc-a7804253d934",
+      "url": "https://chatgpt.com/c/6ae64ef8-ee0c-83ea-80e5-d20fe0407a60?messageId=1f91bfb5-577a-4faf-b4dc-a7804253d934",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:74166147-c8c6-4020-8dc7-65ad035cab8f",
+      "chat_title": "Speaker Salvage Context",
+      "chat_id": "6ae64ef8-ee0c-83ea-80e5-d20fe0407a60",
+      "message_id": "74166147-c8c6-4020-8dc7-65ad035cab8f",
+      "url": "https://chatgpt.com/c/6ae64ef8-ee0c-83ea-80e5-d20fe0407a60?messageId=74166147-c8c6-4020-8dc7-65ad035cab8f",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:62c2f5ca-98b6-4c25-9f5a-8835235f5ec2",
+      "chat_title": "Speaker Salvage Context",
+      "chat_id": "6ae64ef8-ee0c-83ea-80e5-d20fe0407a60",
+      "message_id": "62c2f5ca-98b6-4c25-9f5a-8835235f5ec2",
+      "url": "https://chatgpt.com/c/6ae64ef8-ee0c-83ea-80e5-d20fe0407a60?messageId=62c2f5ca-98b6-4c25-9f5a-8835235f5ec2",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:c3ecf1fd-31e5-4c57-b6e3-8fa1c4d9a4e8",
+      "chat_title": "Speaker Salvage Context",
+      "chat_id": "6ae64ef8-ee0c-83ea-80e5-d20fe0407a60",
+      "message_id": "c3ecf1fd-31e5-4c57-b6e3-8fa1c4d9a4e8",
+      "url": "https://chatgpt.com/c/6ae64ef8-ee0c-83ea-80e5-d20fe0407a60?messageId=c3ecf1fd-31e5-4c57-b6e3-8fa1c4d9a4e8",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:fb41ddce-8bec-4037-90ad-de96495de813",
+      "chat_title": "Speaker Salvage Context",
+      "chat_id": "6ae64ef8-ee0c-83ea-80e5-d20fe0407a60",
+      "message_id": "fb41ddce-8bec-4037-90ad-de96495de813",
+      "url": "https://chatgpt.com/c/6ae64ef8-ee0c-83ea-80e5-d20fe0407a60?messageId=fb41ddce-8bec-4037-90ad-de96495de813",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:bbb21dc9-baf7-4c1b-a076-b78c7930def3",
+      "chat_title": "Speaker Salvage Context",
+      "chat_id": "6ae64ef8-ee0c-83ea-80e5-d20fe0407a60",
+      "message_id": "bbb21dc9-baf7-4c1b-a076-b78c7930def3",
+      "url": "https://chatgpt.com/c/6ae64ef8-ee0c-83ea-80e5-d20fe0407a60?messageId=bbb21dc9-baf7-4c1b-a076-b78c7930def3",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:bbb21b32-db37-4292-8aba-3324e546a233",
+      "chat_title": "Speaker Salvage Context",
+      "chat_id": "6ae64ef8-ee0c-83ea-80e5-d20fe0407a60",
+      "message_id": "bbb21b32-db37-4292-8aba-3324e546a233",
+      "url": "https://chatgpt.com/c/6ae64ef8-ee0c-83ea-80e5-d20fe0407a60?messageId=bbb21b32-db37-4292-8aba-3324e546a233",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:9e506171-1b90-4e81-89ca-ccf62c93085d",
+      "chat_title": "Pico Bench",
+      "chat_id": "6adcf010-3668-83ea-a5eb-3d91cab124db",
+      "message_id": "9e506171-1b90-4e81-89ca-ccf62c93085d",
+      "url": "https://chatgpt.com/c/6adcf010-3668-83ea-a5eb-3d91cab124db?messageId=9e506171-1b90-4e81-89ca-ccf62c93085d",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:268bf90f-810b-43ab-9433-39e8fc8aed71",
+      "chat_title": "Pico Bench",
+      "chat_id": "6adcf010-3668-83ea-a5eb-3d91cab124db",
+      "message_id": "268bf90f-810b-43ab-9433-39e8fc8aed71",
+      "url": "https://chatgpt.com/c/6adcf010-3668-83ea-a5eb-3d91cab124db?messageId=268bf90f-810b-43ab-9433-39e8fc8aed71",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:230d353c-fece-47e2-9b75-2282dcaf45ca",
+      "chat_title": "Pico Bench",
+      "chat_id": "6adcf010-3668-83ea-a5eb-3d91cab124db",
+      "message_id": "230d353c-fece-47e2-9b75-2282dcaf45ca",
+      "url": "https://chatgpt.com/c/6adcf010-3668-83ea-a5eb-3d91cab124db?messageId=230d353c-fece-47e2-9b75-2282dcaf45ca",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:0d4e20ce-eff2-48a3-a1a0-18246d96dffb",
+      "chat_title": "Pico Bench",
+      "chat_id": "6adcf010-3668-83ea-a5eb-3d91cab124db",
+      "message_id": "0d4e20ce-eff2-48a3-a1a0-18246d96dffb",
+      "url": "https://chatgpt.com/c/6adcf010-3668-83ea-a5eb-3d91cab124db?messageId=0d4e20ce-eff2-48a3-a1a0-18246d96dffb",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:e77cc5f6-9672-47a2-a6b0-43471d4c469f",
+      "chat_title": "M2 FPGA Pi Hat Compatibility",
+      "chat_id": "6ae5107a-6c64-83ea-b47f-f3f517c7c41d",
+      "message_id": "e77cc5f6-9672-47a2-a6b0-43471d4c469f",
+      "url": "https://chatgpt.com/c/6ae5107a-6c64-83ea-b47f-f3f517c7c41d?messageId=e77cc5f6-9672-47a2-a6b0-43471d4c469f",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:a4743636-4909-4d39-8236-d8387481e252",
+      "chat_title": "ISP Home Lab Visibility",
+      "chat_id": "6ae657db-5fac-83e9-a6dd-5340e8dbfac1",
+      "message_id": "a4743636-4909-4d39-8236-d8387481e252",
+      "url": "https://chatgpt.com/c/6ae657db-5fac-83e9-a6dd-5340e8dbfac1?messageId=a4743636-4909-4d39-8236-d8387481e252",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:cf70618b-9513-42fc-a05c-2c995bdf893b",
+      "chat_title": "ISP Home Lab Visibility",
+      "chat_id": "6ae657db-5fac-83e9-a6dd-5340e8dbfac1",
+      "message_id": "cf70618b-9513-42fc-a05c-2c995bdf893b",
+      "url": "https://chatgpt.com/c/6ae657db-5fac-83e9-a6dd-5340e8dbfac1?messageId=cf70618b-9513-42fc-a05c-2c995bdf893b",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:c59cc4f6-6d67-42d6-b6d4-37472b8f5875",
+      "chat_title": "ISP Home Lab Visibility",
+      "chat_id": "6ae657db-5fac-83e9-a6dd-5340e8dbfac1",
+      "message_id": "c59cc4f6-6d67-42d6-b6d4-37472b8f5875",
+      "url": "https://chatgpt.com/c/6ae657db-5fac-83e9-a6dd-5340e8dbfac1?messageId=c59cc4f6-6d67-42d6-b6d4-37472b8f5875",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2ea7a846-662a-4a9e-aaf9-4517658ccd20",
+      "chat_title": "ISP Home Lab Visibility",
+      "chat_id": "6ae657db-5fac-83e9-a6dd-5340e8dbfac1",
+      "message_id": "2ea7a846-662a-4a9e-aaf9-4517658ccd20",
+      "url": "https://chatgpt.com/c/6ae657db-5fac-83e9-a6dd-5340e8dbfac1?messageId=2ea7a846-662a-4a9e-aaf9-4517658ccd20",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2b818876-1792-48a4-84b5-fdfcfa7d7c64",
+      "chat_title": "Quartermaster",
+      "chat_id": "6ad7d98a-0050-83ea-a02c-e35e00519aaa",
+      "message_id": "2b818876-1792-48a4-84b5-fdfcfa7d7c64",
+      "url": "https://chatgpt.com/c/6ad7d98a-0050-83ea-a02c-e35e00519aaa?messageId=2b818876-1792-48a4-84b5-fdfcfa7d7c64",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:6f9a08df-5184-4007-a815-0739fad66e68",
+      "chat_title": "Quartermaster",
+      "chat_id": "6ad7d98a-0050-83ea-a02c-e35e00519aaa",
+      "message_id": "6f9a08df-5184-4007-a815-0739fad66e68",
+      "url": "https://chatgpt.com/c/6ad7d98a-0050-83ea-a02c-e35e00519aaa?messageId=6f9a08df-5184-4007-a815-0739fad66e68",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:35c66a2f-25f3-4dd3-84a7-381e6a485620",
+      "chat_title": "Evaluate Anvil Deal",
+      "chat_id": "6ae4e964-1d04-83e9-bb56-4c65abf9841a",
+      "message_id": "35c66a2f-25f3-4dd3-84a7-381e6a485620",
+      "url": "https://chatgpt.com/c/6ae4e964-1d04-83e9-bb56-4c65abf9841a?messageId=35c66a2f-25f3-4dd3-84a7-381e6a485620",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:05f645e7-a48d-46cb-bd5d-3bed5c46aca0",
+      "chat_title": "Zero 2 W Auction Watch",
+      "chat_id": "6adea0cd-1fe4-83e9-bb52-10c06c1f65c5",
+      "message_id": "05f645e7-a48d-46cb-bd5d-3bed5c46aca0",
+      "url": "https://chatgpt.com/c/6adea0cd-1fe4-83e9-bb52-10c06c1f65c5?messageId=05f645e7-a48d-46cb-bd5d-3bed5c46aca0",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:70213a71-8af1-4ddf-8577-e5cb4f14d38c",
+      "chat_title": "Zero 2 W Auction Watch",
+      "chat_id": "6adea0cd-1fe4-83e9-bb52-10c06c1f65c5",
+      "message_id": "70213a71-8af1-4ddf-8577-e5cb4f14d38c",
+      "url": "https://chatgpt.com/c/6adea0cd-1fe4-83e9-bb52-10c06c1f65c5?messageId=70213a71-8af1-4ddf-8577-e5cb4f14d38c",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:0420fdb1-9b40-4141-9750-21fb655c407a",
+      "chat_title": "Zero 2 W Auction Watch",
+      "chat_id": "6adea0cd-1fe4-83e9-bb52-10c06c1f65c5",
+      "message_id": "0420fdb1-9b40-4141-9750-21fb655c407a",
+      "url": "https://chatgpt.com/c/6adea0cd-1fe4-83e9-bb52-10c06c1f65c5?messageId=0420fdb1-9b40-4141-9750-21fb655c407a",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:sentinel_d7e49ee4fb2081919ff40b7f43962eac",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_d7e49ee4fb2081919ff40b7f43962eac",
+      "url": null,
+      "locator_limitation": "Exact message ID and timestamp supplied from main-room context; exact title, conversation ID and stable source URL unavailable."
+    },
+    {
+      "id": "source:sentinel_e2c1f7d5d8a08191ab174f7e3faa1720",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_e2c1f7d5d8a08191ab174f7e3faa1720",
+      "url": null,
+      "locator_limitation": "Exact message ID and timestamp supplied from main-room context; exact title, conversation ID and stable source URL unavailable."
+    },
+    {
+      "id": "source:sentinel_112fa9a2e5b481918a6c70decbd27dba",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_112fa9a2e5b481918a6c70decbd27dba",
+      "url": null,
+      "locator_limitation": "Exact message ID and timestamp supplied from main-room context; exact title, conversation ID and stable source URL unavailable."
+    },
+    {
+      "id": "source:sentinel_61dc05ae0e4c8191a933bec05701bfce",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_61dc05ae0e4c8191a933bec05701bfce",
+      "url": null,
+      "locator_limitation": "Exact message ID and timestamp supplied from main-room context; exact title, conversation ID and stable source URL unavailable."
+    },
+    {
+      "id": "source:sentinel_dffef76907c48191a1d0755d78fa75be",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_dffef76907c48191a1d0755d78fa75be",
+      "url": null,
+      "locator_limitation": "Exact message ID and timestamp supplied from main-room context; exact title, conversation ID and stable source URL unavailable."
+    },
+    {
+      "id": "source:portfolio-717d4c732374e5e3a3f5c27e419f4167d239aaeb",
+      "chat_title": "Private portfolio commit (repository evidence, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": "https://github.com/olsonquinn1/quinn-portfolio/commit/717d4c732374e5e3a3f5c27e419f4167d239aaeb",
+      "locator_limitation": "Commit URL and independent connector verification supplied in the evidence packet; no source chat locator. The journal maintainer did not read or modify that repository."
+    }
+  ],
+  "activities": [
+    {
+      "id": "claim:oct31-lgt-request",
+      "text": "Quinn requested a lattice-native branch, a new lab-chain spine note and an experiment specimen jar.",
+      "occurred_at": "2026-10-31T01:54:17-04:00",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "gpu-research"
+      ],
+      "source_ids": [
+        "source:0a83d185-d758-463b-9ee7-56ec54bff4cc"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "The requested research branch and planning artifacts; no benchmark completion or deployment is established.",
+        "source_ids": [
+          "source:0a83d185-d758-463b-9ee7-56ec54bff4cc"
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct31-archive-manual-profile",
+      "text": "Between 00:57 and 01:39 EDT, Quinn asked for an executable for a manually managed terminal profile, reported SSH forwarding denial, then reported the profile set up and asked for status and logging. This confirms user-reported manual setup, not independent runtime validation.",
+      "occurred_at": null,
+      "timestamp_limitation": "Grouped evidence within October 31, 2026 America/New_York; the summary spans multiple supplied message times.",
+      "project_tags": [
+        "chat-archive"
+      ],
+      "source_ids": [
+        "source:86cb830c-1f74-40f8-96fd-771e1ec72cdf",
+        "source:6842442b-256f-4ed9-abaf-6e0696b1c2d6",
+        "source:3f1e57cc-8f87-4206-af39-a4f1f784b7b6"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct31-speaker-rails",
+      "text": "Quinn found split breadboard rails while debugging Pico4 speaker wiring.",
+      "occurred_at": "2026-10-31T17:37:45-04:00",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "electronics"
+      ],
+      "source_ids": [
+        "source:516ee491-5acb-40f3-bc54-619fe5e6333f"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct31-speaker-sound",
+      "text": "At 18:00 EDT Quinn confirmed faint sound; at 18:16 EDT Quinn reported full 50% working and the greatest perceived loudness. These are qualitative user observations, with no calibrated SPL, power or safety verification.",
+      "occurred_at": null,
+      "timestamp_limitation": "Grouped evidence within October 31, 2026 America/New_York; the summary spans multiple supplied message times.",
+      "project_tags": [
+        "electronics"
+      ],
+      "source_ids": [
+        "source:0eca1247-6d88-47d3-b3c0-8d8da55f262a",
+        "source:deee83ef-829e-4a23-abe0-52303968eb50"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct31-speaker-controls",
+      "text": "Quinn asked for arbitrary amplitude control through PicoBench and a frequency-response exploration up to 22 kHz with a chirp. Omitted assistant bodies do not establish that these controls or tests were completed.",
+      "occurred_at": null,
+      "timestamp_limitation": "Grouped evidence within October 31, 2026 America/New_York; the summary spans multiple supplied message times.",
+      "project_tags": [
+        "electronics"
+      ],
+      "source_ids": [
+        "source:2aadc3ec-8154-4e68-84ed-061bd0d9ee89",
+        "source:6ee2789b-754a-4393-a767-4e7d1dc884ee",
+        "source:5ef25090-5053-416c-b003-4e9457b221f7"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct31-speaker-instrumentation",
+      "text": "Quinn proposed op-amp measurements of resistor and speaker voltage to infer current and power, requested a schematic audit and corrected the breadboard rail orientation. No completed instrument measurements or independently validated wiring are established.",
+      "occurred_at": null,
+      "timestamp_limitation": "Grouped evidence within October 31, 2026 America/New_York; the summary spans multiple supplied message times.",
+      "project_tags": [
+        "electronics"
+      ],
+      "source_ids": [
+        "source:1f91bfb5-577a-4faf-b4dc-a7804253d934",
+        "source:74166147-c8c6-4020-8dc7-65ad035cab8f",
+        "source:62c2f5ca-98b6-4c25-9f5a-8835235f5ec2"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct31-cad-cooperation",
+      "text": "At 19:41 EDT Quinn requested a cooperative CAD breadboard design session, then reported the service found and running at 19:47 EDT. Exact build, implementation and testing details were unavailable.",
+      "occurred_at": null,
+      "timestamp_limitation": "Grouped evidence within October 31, 2026 America/New_York; the summary spans multiple supplied message times.",
+      "project_tags": [
+        "cad-workbench"
+      ],
+      "source_ids": [
+        "source:c3ecf1fd-31e5-4c57-b6e3-8fa1c4d9a4e8",
+        "source:fb41ddce-8bec-4037-90ad-de96495de813"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct31-cad-mobile",
+      "text": "At 20:35 EDT Quinn explored workstation-streamed phone CAD, touch UI and an inventory API model database. At 21:25 EDT Quinn asked whether a CAD digital-twin spine existed. These remain architecture and discoverability questions.",
+      "occurred_at": null,
+      "timestamp_limitation": "Grouped evidence within October 31, 2026 America/New_York; the summary spans multiple supplied message times.",
+      "project_tags": [
+        "cad-workbench"
+      ],
+      "source_ids": [
+        "source:bbb21dc9-baf7-4c1b-a076-b78c7930def3",
+        "source:bbb21b32-db37-4292-8aba-3324e546a233"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct31-pico-access",
+      "text": "Quinn asked about a friend’s API access on the same Wi-Fi, experimenter access to a particular Pico through A/B firmware, modular grant/revoke tokens, and a new spine-note project/specimen jar. Relevant assistant bodies were omitted; no access grant or deployment is established.",
+      "occurred_at": null,
+      "timestamp_limitation": "Grouped evidence within October 31, 2026 America/New_York; the summary spans multiple supplied message times.",
+      "project_tags": [
+        "pico-bench"
+      ],
+      "source_ids": [
+        "source:9e506171-1b90-4e81-89ca-ccf62c93085d",
+        "source:268bf90f-810b-43ab-9433-39e8fc8aed71",
+        "source:230d353c-fece-47e2-9b75-2282dcaf45ca",
+        "source:0d4e20ce-eff2-48a3-a1a0-18246d96dffb"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct31-fpga-comparison",
+      "text": "Quinn requested a comparison with DE1-SoC. The assistant body was omitted; no purchase, benchmark or independently verified recommendation is established.",
+      "occurred_at": "2026-10-31T16:33:42-04:00",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "fpga-research"
+      ],
+      "source_ids": [
+        "source:e77cc5f6-9672-47a2-a6b0-43471d4c469f"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct31-hosting-boundaries",
+      "text": "Quinn explored ISP visibility of the homelab, reported HostGator hosting for the public portfolio, asked about control signaling versus public-service boundaries and requested a devil’s-advocate assessment. Omitted assistant bodies do not support legal conclusions or a claim of network changes.",
+      "occurred_at": null,
+      "timestamp_limitation": "Grouped evidence within October 31, 2026 America/New_York; the summary spans multiple supplied message times.",
+      "project_tags": [
+        "homelab-architecture"
+      ],
+      "source_ids": [
+        "source:a4743636-4909-4d39-8236-d8387481e252",
+        "source:cf70618b-9513-42fc-a05c-2c995bdf893b",
+        "source:c59cc4f6-6d67-42d6-b6d4-37472b8f5875",
+        "source:2ea7a846-662a-4a9e-aaf9-4517658ccd20"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct31-procurement",
+      "text": "Quinn requested a Gmail-based component inventory update and reported a camera-order routing problem with a shipping correction. No mailbox inspection or inventory mutation was independently verified; incidental financial details are omitted.",
+      "occurred_at": null,
+      "timestamp_limitation": "Grouped evidence within October 31, 2026 America/New_York; the summary spans multiple supplied message times.",
+      "project_tags": [
+        "lab-procurement"
+      ],
+      "source_ids": [
+        "source:2b818876-1792-48a4-84b5-fdfcfa7d7c64",
+        "source:6f9a08df-5184-4007-a815-0739fad66e68"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct31-anvil-inspection",
+      "text": "Quinn requested follow-up hardware/deal inspection through the Sentinel access lane. The assistant response was omitted, leaving the outcome unavailable; hardware specifications and a purchase are not inferred.",
+      "occurred_at": "2026-10-31T02:26:07-04:00",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "anvil"
+      ],
+      "source_ids": [
+        "source:35c66a2f-25f3-4dd3-84a7-381e6a485620"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct31-sidequest-discovery",
+      "text": "Quinn asked whether offline sidequests had spine Markdown and recalled the portfolio, making project discoverability an explicit coordination question.",
+      "occurred_at": "2026-10-31T21:27:29-04:00",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "research-coordination"
+      ],
+      "source_ids": [
+        "source:sentinel_61dc05ae0e4c8191a933bec05701bfce"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    }
+  ],
+  "decisions": [],
+  "outcomes": [
+    {
+      "id": "claim:oct31-lgt-preparation",
+      "text": "The assistant reported Lattice GPU Transitions (LGT), branch research/specialized-gpu-transitions, an isolated lattice-native-gpu-transitions worktree, LATTICE-GPU-TRANSITIONS.md and an index link. Nine staged experiments cover RT traversal, geometry/query grouping, tensor neighborhoods and coupling, ensembles, finite movers and precision. The plan first recovers fine-DDA/8×8 contracts, then compares RT maintenance cost and exact agreement. Two clean local documentation commits were reported, with the original checkout untouched and no benchmarks run.",
+      "occurred_at": "2026-10-31T01:57:35-04:00",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "gpu-research"
+      ],
+      "source_ids": [
+        "source:69aa29d1-da4c-5bd8-8551-7e83d4625a4b"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct31-archive-monitor",
+      "text": "The assistant response created at 01:41 EDT reported a working tunnel, an archive-sync v0.10.0 response of 26 ms and a separate archive-status.ps1 heartbeat/status monitor. Settings-access denial prevented embedding the monitor in the profile. The message was later updated November 1: that update is not counted as new October 31 execution, and the reported measurements and script completion were not independently checked. This is not fresh archive-sync acceptance.",
+      "occurred_at": "2026-10-31T01:41:36-04:00",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "chat-archive"
+      ],
+      "source_ids": [
+        "source:4848efb1-ad25-5601-8b49-516fdc92b46f"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct31-rollback-fence",
+      "text": "Assistant background work reported a private rollback-fence experiment with 25/25 tests plus 35 baseline cases and seven actual child-process exits. Restores and clones duplicated mock dispatch; eight clones sharing an intact per-ID registry produced one dispatch. Rollback, clones and deleted IDs defeated deduplication. No live deployment or exactly-once guarantee was established.",
+      "occurred_at": "2026-10-31T10:00:41-04:00",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "control-plane"
+      ],
+      "source_ids": [
+        "source:sentinel_d7e49ee4fb2081919ff40b7f43962eac"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct31-receiver-epoch",
+      "text": "Assistant background work reported 22/22 receiver tests plus 25 baseline cases and five process exits. An atomic receiver epoch with a mock database effect prevented a stale-worker check/use race. External effects remained non-atomic, and restore/clones still defeated guarantees. This was private software-only work, not deployment or independent journal verification.",
+      "occurred_at": "2026-10-31T16:59:02-04:00",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "control-plane"
+      ],
+      "source_ids": [
+        "source:sentinel_e2c1f7d5d8a08191ab174f7e3faa1720"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct31-portfolio-publication",
+      "text": "Separate assistant background maintenance published private development numeric-validation, accessibility and exponent-parsing changes in portfolio commit 717d4c732374e5e3a3f5c27e419f4167d239aaeb. The supplied evidence independently verifies the private commit and source through a connector; main remained unchanged and no deployment occurred. Six browser suites, syntax/static checks and screenshots were reported by the executor, not independently rerun.",
+      "occurred_at": null,
+      "timestamp_limitation": "Reported around October 31 15:55 EDT; exact publication seconds unavailable.",
+      "project_tags": [
+        "portfolio"
+      ],
+      "source_ids": [
+        "source:portfolio-717d4c732374e5e3a3f5c27e419f4167d239aaeb"
+      ],
+      "evidence_class": "independently_verified",
+      "verification_note": "The supplied contextual evidence reports independent connector verification of the private commit and source only. It does not independently verify the executor’s tests, screenshots or runtime. No portfolio access was performed by this journal run.",
+      "stage": "execution",
+      "authority": {
+        "status": "unknown",
+        "scope": "Separate background project publication; no permission to modify or deploy that project follows from this journal.",
+        "source_ids": []
+      },
+      "related_ids": []
+    }
+  ],
+  "open_threads": [
+    {
+      "id": "claim:oct31-terminal-spine",
+      "text": "A background spine review proposed a terminal-adapter checkpoint for lifecycle, authority, health, logging and tab-close behavior. It remained a proposal with no edit.",
+      "occurred_at": "2026-10-31T12:55:52-04:00",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "control-plane"
+      ],
+      "source_ids": [
+        "source:sentinel_112fa9a2e5b481918a6c70decbd27dba"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    },
+    {
+      "id": "claim:oct31-sidequest-offer",
+      "text": "The assistant explained research, portfolio and journal separation and offered a sidequest spine/index link. Supplied contextual evidence reports that a folder read found no sidequest/portfolio links. The offer remained unapproved and no write followed.",
+      "occurred_at": "2026-10-31T21:28:54-04:00",
+      "timestamp_limitation": null,
+      "project_tags": [
+        "research-coordination"
+      ],
+      "source_ids": [
+        "source:sentinel_dffef76907c48191a1d0755d78fa75be"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Descriptive evidence only; this journal grants no operational authority.",
+        "source_ids": []
+      },
+      "related_ids": []
+    }
+  ],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "October 31 EDT: eight user-active contextual research chats, assistant-only Zero 2 W discovery references, and separate main-room background and coordination evidence. Targeted discovery only.",
+    "limitations": [
+      "Partial contextual discovery covers eight user-active research chats, one assistant-only discovery reference and main-room background/coordination. No complete account-wide coverage is claimed. Sources retain exact verified conversation titles and message links; main-room links remain unavailable.",
+      "Zero 2 W Auction Watch was discovered only through assistant updates at 00:54:44, 13:41:10 and 19:45:12 EDT. All bodies were omitted. Its source references establish discovery only, not an outcome or Quinn action.",
+      "Contextual reads establish statements and metadata, not hardware measurements or independently rerun tests. Speaker observations remain qualitative; access-token requests are not granted access, and source snippets do not establish omitted assistant outcomes.",
+      "The archive-status response was created October 31 but later updated November 1. Its update is not evidence of additional October 31 execution. Reported status measurements are attributed, not an independently verified archive acceptance.",
+      "Inspected latest windows showed no October 31 activity for Cellular Automata Patterns or Build High Power Speaker. Drone Control System and Recording Capacitor Failure began after the cutoff and are excluded. These bounded observations do not establish exhaustive absence.",
+      "Access v1 / dates: Activity October 31, 2026 America/New_York (EDT), UTC October 31 04:00 inclusive through November 1 04:00 exclusive. Evidence retrieval and reconciliation occurred November 1; the later daylight-saving transition does not alter this activity window.",
+      "Access v1 / difficulty: Targeted searches and contextual pagination required qualitative reconciliation of omitted bodies, older-window truncation and local dates. No aggregate elapsed time or attempt counts were measured.",
+      "Access v1 / accessible: Contextual conversation discovery and bounded reads supplied exact titles, IDs, timestamps and user evidence. Speaker Salvage Context and Quartermaster required paginated follow-ups. Timestamped main-room summaries and the current private journal source were available.",
+      "Access v1 / friction: Several contextual replies had content_omitted assistant bodies, and some older windows were truncated. Date-literal search was noisy; keyword/date searches did not provide an exhaustive day listing. These are observed limitations, not a diagnosed server cause.",
+      "Access v1 / impact: Omitted outcomes were reduced to user requests/reports or discovery-only references even where search snippets suggested more. Hardware, inventory, token grants and service changes cannot be inferred from requests. Portfolio source verification has a narrower scope than reported tests.",
+      "Access v1 / fallback: Used targeted topic searches and contextual pagination plus supplied timestamped history. No raw transcript saving, corpus download, bulk export or project runtime action occurred in journal maintenance.",
+      "Access v1 / proposal: A lightweight user-maintained project-to-chat/spine index could improve targeted discovery. This is a documentation proposal, not an access expansion, permission-change request or implemented integration."
+    ],
+    "complete_chat_coverage_claimed": false
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-11-01T13:58:59Z",
+      "summary": "Record October 31 bounded contextual evidence, separate assistant background, and explicit access, authority and verification limits.",
+      "changed_ids": [
+        "journal:2026-10-31",
+        "source:0a83d185-d758-463b-9ee7-56ec54bff4cc",
+        "source:69aa29d1-da4c-5bd8-8551-7e83d4625a4b",
+        "source:86cb830c-1f74-40f8-96fd-771e1ec72cdf",
+        "source:6842442b-256f-4ed9-abaf-6e0696b1c2d6",
+        "source:3f1e57cc-8f87-4206-af39-a4f1f784b7b6",
+        "source:4848efb1-ad25-5601-8b49-516fdc92b46f",
+        "source:516ee491-5acb-40f3-bc54-619fe5e6333f",
+        "source:0eca1247-6d88-47d3-b3c0-8d8da55f262a",
+        "source:deee83ef-829e-4a23-abe0-52303968eb50",
+        "source:2aadc3ec-8154-4e68-84ed-061bd0d9ee89",
+        "source:6ee2789b-754a-4393-a767-4e7d1dc884ee",
+        "source:5ef25090-5053-416c-b003-4e9457b221f7",
+        "source:1f91bfb5-577a-4faf-b4dc-a7804253d934",
+        "source:74166147-c8c6-4020-8dc7-65ad035cab8f",
+        "source:62c2f5ca-98b6-4c25-9f5a-8835235f5ec2",
+        "source:c3ecf1fd-31e5-4c57-b6e3-8fa1c4d9a4e8",
+        "source:fb41ddce-8bec-4037-90ad-de96495de813",
+        "source:bbb21dc9-baf7-4c1b-a076-b78c7930def3",
+        "source:bbb21b32-db37-4292-8aba-3324e546a233",
+        "source:9e506171-1b90-4e81-89ca-ccf62c93085d",
+        "source:268bf90f-810b-43ab-9433-39e8fc8aed71",
+        "source:230d353c-fece-47e2-9b75-2282dcaf45ca",
+        "source:0d4e20ce-eff2-48a3-a1a0-18246d96dffb",
+        "source:e77cc5f6-9672-47a2-a6b0-43471d4c469f",
+        "source:a4743636-4909-4d39-8236-d8387481e252",
+        "source:cf70618b-9513-42fc-a05c-2c995bdf893b",
+        "source:c59cc4f6-6d67-42d6-b6d4-37472b8f5875",
+        "source:2ea7a846-662a-4a9e-aaf9-4517658ccd20",
+        "source:2b818876-1792-48a4-84b5-fdfcfa7d7c64",
+        "source:6f9a08df-5184-4007-a815-0739fad66e68",
+        "source:35c66a2f-25f3-4dd3-84a7-381e6a485620",
+        "source:05f645e7-a48d-46cb-bd5d-3bed5c46aca0",
+        "source:70213a71-8af1-4ddf-8577-e5cb4f14d38c",
+        "source:0420fdb1-9b40-4141-9750-21fb655c407a",
+        "source:sentinel_d7e49ee4fb2081919ff40b7f43962eac",
+        "source:sentinel_e2c1f7d5d8a08191ab174f7e3faa1720",
+        "source:sentinel_112fa9a2e5b481918a6c70decbd27dba",
+        "source:sentinel_61dc05ae0e4c8191a933bec05701bfce",
+        "source:sentinel_dffef76907c48191a1d0755d78fa75be",
+        "source:portfolio-717d4c732374e5e3a3f5c27e419f4167d239aaeb",
+        "claim:oct31-lgt-request",
+        "claim:oct31-archive-manual-profile",
+        "claim:oct31-speaker-rails",
+        "claim:oct31-speaker-sound",
+        "claim:oct31-speaker-controls",
+        "claim:oct31-speaker-instrumentation",
+        "claim:oct31-cad-cooperation",
+        "claim:oct31-cad-mobile",
+        "claim:oct31-pico-access",
+        "claim:oct31-fpga-comparison",
+        "claim:oct31-hosting-boundaries",
+        "claim:oct31-procurement",
+        "claim:oct31-anvil-inspection",
+        "claim:oct31-sidequest-discovery",
+        "claim:oct31-lgt-preparation",
+        "claim:oct31-archive-monitor",
+        "claim:oct31-rollback-fence",
+        "claim:oct31-receiver-epoch",
+        "claim:oct31-portfolio-publication",
+        "claim:oct31-terminal-spine",
+        "claim:oct31-sidequest-offer"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,535 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-11-08",
+  "date": "2026-11-08",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-11-09T13:08:33.023Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "The reviewed exchanges suggest exploratory visualization and practical device-integration troubleshooting. Quinn requested a golden-ratio specimen and explored phone tooling; assistant background collection and security-documentation proposals are distinguished from user activity and verified deployment.",
+    "source_ids": [
+      "source:sentinel_ff723d8741208191b480bb18302192c0",
+      "source:sentinel_78d6dd7771d08191a9d095cbfb732e43"
+    ]
+  },
+  "project_tags": [
+    "access-lanes",
+    "audio-research",
+    "control-plane",
+    "game-research",
+    "golden-spiral",
+    "lab-procurement",
+    "moon-sweepers",
+    "network-visibility",
+    "phone-integration",
+    "physics",
+    "pi",
+    "scrcpy",
+    "security-research",
+    "specimen-library",
+    "spine-links",
+    "visualization",
+    "wisp"
+  ],
+  "sources": [
+    {
+      "id": "source:sentinel_ff723d8741208191b480bb18302192c0",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_ff723d8741208191b480bb18302192c0",
+      "url": null,
+      "locator_limitation": "Exact message ID and timestamp returned by contextual room tools; exact title, conversation ID and stable HTTPS URL unavailable."
+    },
+    {
+      "id": "source:sentinel_2c9bb8444da4819196a7af552d9e7181",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_2c9bb8444da4819196a7af552d9e7181",
+      "url": null,
+      "locator_limitation": "Exact message ID and timestamp returned by contextual room tools; exact title, conversation ID and stable HTTPS URL unavailable."
+    },
+    {
+      "id": "source:sentinel_4bfe61e067508191a2cdad6f1d1e024b",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_4bfe61e067508191a2cdad6f1d1e024b",
+      "url": null,
+      "locator_limitation": "Exact message ID and timestamp returned by contextual room tools; exact title, conversation ID and stable HTTPS URL unavailable."
+    },
+    {
+      "id": "source:sentinel_ee6b54ff7d5c81918667146339b80f6e",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_ee6b54ff7d5c81918667146339b80f6e",
+      "url": null,
+      "locator_limitation": "Exact message ID and timestamp returned by contextual room tools; exact title, conversation ID and stable HTTPS URL unavailable."
+    },
+    {
+      "id": "source:sentinel_af3e2e80390481918f6017d01a333c10",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_af3e2e80390481918f6017d01a333c10",
+      "url": null,
+      "locator_limitation": "Exact message ID and timestamp returned by contextual room tools; exact title, conversation ID and stable HTTPS URL unavailable."
+    },
+    {
+      "id": "source:sentinel_d013ce292d508191aa4b25af6325f61d",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_d013ce292d508191aa4b25af6325f61d",
+      "url": null,
+      "locator_limitation": "Exact message ID and timestamp returned by contextual room tools; exact title, conversation ID and stable HTTPS URL unavailable."
+    },
+    {
+      "id": "source:sentinel_a6ced9b7f0e881919e0cde731153a142",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_a6ced9b7f0e881919e0cde731153a142",
+      "url": null,
+      "locator_limitation": "Exact message ID and timestamp returned by contextual room tools; exact title, conversation ID and stable HTTPS URL unavailable."
+    },
+    {
+      "id": "source:sentinel_218a51b4a0008191bbd5971409c18580",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_218a51b4a0008191bbd5971409c18580",
+      "url": null,
+      "locator_limitation": "Exact message ID and timestamp returned by contextual room tools; exact title, conversation ID and stable HTTPS URL unavailable."
+    },
+    {
+      "id": "source:sentinel_78d6dd7771d08191a9d095cbfb732e43",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_78d6dd7771d08191a9d095cbfb732e43",
+      "url": null,
+      "locator_limitation": "Exact message ID and timestamp returned by contextual room tools; exact title, conversation ID and stable HTTPS URL unavailable."
+    },
+    {
+      "id": "source:sentinel_0f945fd62fc08191869b0a8fa2acd7a7",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_0f945fd62fc08191869b0a8fa2acd7a7",
+      "url": null,
+      "locator_limitation": "Exact message ID and timestamp returned by contextual room tools; exact title, conversation ID and stable HTTPS URL unavailable."
+    },
+    {
+      "id": "source:sentinel_b0cb5d3e17fc81919522e2ff60e026d7",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_b0cb5d3e17fc81919522e2ff60e026d7",
+      "url": null,
+      "locator_limitation": "Exact message ID and timestamp returned by contextual room tools; exact title, conversation ID and stable HTTPS URL unavailable."
+    },
+    {
+      "id": "source:sentinel_c21cc77413708191b473c5e43cc74652",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_c21cc77413708191b473c5e43cc74652",
+      "url": null,
+      "locator_limitation": "Exact message ID and timestamp returned by contextual room tools; exact title, conversation ID and stable HTTPS URL unavailable."
+    },
+    {
+      "id": "source:194f0193-c70d-56cc-aae0-0464a9bd8d89",
+      "chat_title": "Discuss Moon Sweepers",
+      "chat_id": "6ae919eb-9810-83ea-86ca-12fa4cdf7b7b",
+      "message_id": "194f0193-c70d-56cc-aae0-0464a9bd8d89",
+      "url": "https://chatgpt.com/c/6ae919eb-9810-83ea-86ca-12fa4cdf7b7b?messageId=194f0193-c70d-56cc-aae0-0464a9bd8d89",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:9b290982-3422-4c37-80d0-5c6b5635bb7e",
+      "chat_title": "Zero 2 W Auction Watch",
+      "chat_id": "6adea0cd-1fe4-83e9-bb52-10c06c1f65c5",
+      "message_id": "9b290982-3422-4c37-80d0-5c6b5635bb7e",
+      "url": "https://chatgpt.com/c/6adea0cd-1fe4-83e9-bb52-10c06c1f65c5?messageId=9b290982-3422-4c37-80d0-5c6b5635bb7e",
+      "locator_limitation": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "claim:sentinel_ff723d8741208191b480bb18302192c0",
+      "text": "Quinn clarified the requested pattern as a spiral through the golden ratio, rather than the earlier Torus GPU workload.",
+      "occurred_at": "2026-11-08T07:04:25.761275Z",
+      "project_tags": [
+        "visualization",
+        "golden-spiral"
+      ],
+      "source_ids": [
+        "source:sentinel_ff723d8741208191b480bb18302192c0"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "The source requested this work; the journal run does not execute it or expand authority.",
+        "source_ids": [
+          "source:sentinel_ff723d8741208191b480bb18302192c0"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:sentinel_af3e2e80390481918f6017d01a333c10",
+      "text": "Quinn requested preparation for GrapheneOS and USB-gadget communication with the phone. No bootloader or operating-system modification was established.",
+      "occurred_at": "2026-11-09T02:05:34.043943Z",
+      "project_tags": [
+        "phone-integration",
+        "wisp",
+        "security-research"
+      ],
+      "source_ids": [
+        "source:sentinel_af3e2e80390481918f6017d01a333c10"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "The source requested this work; the journal run does not execute it or expand authority.",
+        "source_ids": [
+          "source:sentinel_af3e2e80390481918f6017d01a333c10"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:sentinel_a6ced9b7f0e881919e0cde731153a142",
+      "text": "Quinn requested a network overview dashboard.",
+      "occurred_at": "2026-11-09T02:53:15.197659Z",
+      "project_tags": [
+        "network-visibility",
+        "control-plane"
+      ],
+      "source_ids": [
+        "source:sentinel_a6ced9b7f0e881919e0cde731153a142"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "The source requested this work; the journal run does not execute it or expand authority.",
+        "source_ids": [
+          "source:sentinel_a6ced9b7f0e881919e0cde731153a142"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:sentinel_78d6dd7771d08191a9d095cbfb732e43",
+      "text": "Quinn requested scrcpy setup using the official 5.0.1 release, later asking for placement in handoffs.",
+      "occurred_at": "2026-11-09T04:39:44.704840Z",
+      "project_tags": [
+        "phone-integration",
+        "scrcpy"
+      ],
+      "source_ids": [
+        "source:sentinel_78d6dd7771d08191a9d095cbfb732e43"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "The source requested this work; the journal run does not execute it or expand authority.",
+        "source_ids": [
+          "source:sentinel_78d6dd7771d08191a9d095cbfb732e43"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "decisions": [],
+  "outcomes": [
+    {
+      "id": "claim:sentinel_2c9bb8444da4819196a7af552d9e7181",
+      "text": "The assistant delivered a golden-spiral lab with turns, rotation, animated trace and comparison of the logarithmic spiral against Fibonacci-square approximation. Geometry and JavaScript checks were reported passing; visual browser verification remained unavailable.",
+      "occurred_at": "2026-11-08T07:07:33.570658Z",
+      "project_tags": [
+        "visualization",
+        "golden-spiral"
+      ],
+      "source_ids": [
+        "source:sentinel_2c9bb8444da4819196a7af552d9e7181"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Historical assistant report read contextually; underlying artifact, test or runtime not independently rechecked.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "No operational authority inferred from this record.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:sentinel_4bfe61e067508191a2cdad6f1d1e024b",
+      "text": "Assistant background collection reported a specimen ZIP containing two small audio engines, an embedded integer-physics engine and an open-access physical sound-synthesis paper, with pinned sources, licenses and provenance. No code was run; older-crawl cross-checking and managed-lane desktop placement remained incomplete.",
+      "occurred_at": "2026-11-08T07:58:02.113856Z",
+      "project_tags": [
+        "audio-research",
+        "specimen-library",
+        "physics"
+      ],
+      "source_ids": [
+        "source:sentinel_4bfe61e067508191a2cdad6f1d1e024b"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Historical assistant report read contextually; underlying artifact, test or runtime not independently rechecked.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "No operational authority inferred from this record.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:sentinel_0f945fd62fc08191869b0a8fa2acd7a7",
+      "text": "The assistant delivered a portable handoff with the unchanged official scrcpy ZIP and setup notes, reporting hash verification without execution. Workstation placement remained blocked by the unavailable lab connection.",
+      "occurred_at": "2026-11-09T04:43:50.081866Z",
+      "project_tags": [
+        "phone-integration",
+        "scrcpy",
+        "access-lanes"
+      ],
+      "source_ids": [
+        "source:sentinel_0f945fd62fc08191869b0a8fa2acd7a7"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Historical assistant report read contextually; underlying artifact, test or runtime not independently rechecked.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "No operational authority inferred from this record.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:sentinel_b0cb5d3e17fc81919522e2ff60e026d7",
+      "text": "After resolving a PowerShell .bat invocation mismatch, Quinn supplied local scrcpy output showing the ADB daemon started but no device was found and server connection failed. This establishes a user-reported local attempt, not working phone mirroring.",
+      "occurred_at": "2026-11-09T04:56:20.415089Z",
+      "project_tags": [
+        "phone-integration",
+        "scrcpy"
+      ],
+      "source_ids": [
+        "source:sentinel_b0cb5d3e17fc81919522e2ff60e026d7"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "No operational authority inferred from this record.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "open_threads": [
+    {
+      "id": "claim:sentinel_ee6b54ff7d5c81918667146339b80f6e",
+      "text": "The assistant proposed linking the prepared independent security-review handoff from control-plane work, explicitly marked prepared with review access unverified. The spine was not edited, and neither review execution nor deployed-system validation was established.",
+      "occurred_at": "2026-11-08T16:42:55.064063Z",
+      "project_tags": [
+        "security-research",
+        "spine-links",
+        "control-plane"
+      ],
+      "source_ids": [
+        "source:sentinel_ee6b54ff7d5c81918667146339b80f6e"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Historical assistant report read contextually; underlying artifact, test or runtime not independently rechecked.",
+      "stage": "proposal",
+      "authority": {
+        "status": "not_requested",
+        "scope": "No operational authority inferred from this record.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:sentinel_d013ce292d508191aa4b25af6325f61d",
+      "text": "The assistant separated phone-host to Wisp-gadget experiments from OS replacement, after reporting that GrapheneOS required a supported Pixel rather than the discussed Moto. Device choice and safe preparation route remained unresolved; no installation occurred in the reviewed evidence.",
+      "occurred_at": "2026-11-09T02:07:11.980749Z",
+      "project_tags": [
+        "phone-integration",
+        "wisp",
+        "security-research"
+      ],
+      "source_ids": [
+        "source:sentinel_d013ce292d508191aa4b25af6325f61d"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Historical assistant report read contextually; underlying artifact, test or runtime not independently rechecked.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "No operational authority inferred from this record.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:sentinel_218a51b4a0008191bbd5971409c18580",
+      "text": "The assistant could not open the dashboard because the lab connection reportedly returned an availability error. Existing control-plane service and authority views were distinguished from an unverified dedicated network topology or traffic dashboard.",
+      "occurred_at": "2026-11-09T02:55:44.223463Z",
+      "project_tags": [
+        "network-visibility",
+        "control-plane",
+        "access-lanes"
+      ],
+      "source_ids": [
+        "source:sentinel_218a51b4a0008191bbd5971409c18580"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Historical assistant report read contextually; underlying artifact, test or runtime not independently rechecked.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "No operational authority inferred from this record.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:sentinel_c21cc77413708191b473c5e43cc74652",
+      "text": "At the end of the local day Quinn reported the phone still on its initial welcome screen; setup and USB-debugging readiness remained open. Later settings progress falls on November 9 and is not recorded as November 8 completion.",
+      "occurred_at": "2026-11-09T04:57:16.589414Z",
+      "project_tags": [
+        "phone-integration",
+        "scrcpy"
+      ],
+      "source_ids": [
+        "source:sentinel_c21cc77413708191b473c5e43cc74652"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "No operational authority inferred from this record.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:194f0193-c70d-56cc-aae0-0464a9bd8d89",
+      "text": "The assistant reported leaving the MEADOWORB companion deck unchanged because HomeLab returned Session terminated, preventing fresh spine and Forge evidence checks. Earlier dated results were retained; no new project result was verified.",
+      "occurred_at": "2026-11-08T14:08:38Z",
+      "project_tags": [
+        "moon-sweepers",
+        "game-research"
+      ],
+      "source_ids": [
+        "source:194f0193-c70d-56cc-aae0-0464a9bd8d89"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Historical assistant message read contextually; underlying project and automation state not independently rechecked.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "No operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:9b290982-3422-4c37-80d0-5c6b5635bb7e",
+      "text": "A scheduled-task message reported the auction watch paused because updates had not been viewed. This is reported task status, not a user pause decision, independently checked automation state or new purchase result.",
+      "occurred_at": "2026-11-08T20:09:47Z",
+      "project_tags": [
+        "pi",
+        "lab-procurement"
+      ],
+      "source_ids": [
+        "source:9b290982-3422-4c37-80d0-5c6b5635bb7e"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Historical assistant message read contextually; underlying project and automation state not independently rechecked.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "No operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "Selected main-room exchanges plus Discuss Moon Sweepers and Zero 2 W Auction Watch for November 8 America/New_York; targeted contextual discovery only, no corpus acquisition.",
+    "limitations": [
+      "Partial coverage: date-bounded keyword discovery and selected contextual windows are not a complete account-wide chat inventory. Unrelated personal content omitted.",
+      "Access v1 / dates: Activity November 8, 2026 America/New_York (November 8 05:00Z through November 9 05:00Z exclusive); retrieval November 9, 2026 America/New_York.",
+      "Access v1 / difficulty: Qualitatively moderate; contextual reads and midnight reconciliation separated related work across days. Elapsed retrieval time and total attempts were not measured.",
+      "Access v1 / accessible: Private GitHub metadata, README, schema, validator and prior journal; date-bounded main-room searches and contextual messages; targeted saved-chat discovery.",
+      "Access v1 / friction: Main-room contexts marked partial and lack canonical HTTPS chat URLs. November 8 entry initially returned 404. Historical lab availability errors are reported events, not failures independently observed by this journal run.",
+      "Access v1 / impact: Provisional coverage; no full chat inventory or successful phone mirroring inferred. Existing Torus preview and benchmark proposal occurred November 7 locally; phone settings reached after midnight belong to November 9.",
+      "Access v1 / fallback: Used exact contextual message IDs, explicit missing locators and local-date boundaries. Preserved schema and summarized research without raw transcript export or live system changes.",
+      "Access v1 / proposal: Continue the existing small project-handoff proposal with local event time, exact source link, artifact, verifier and deployment state. No new integration, permission or acquisition proposed as already implemented.",
+      "Applying Torus To 4D Space, Visualize Chat History and Quartermaster latest readable evidence predated this local day; no new activity inferred. Lattice search was partial, and some Quartermaster/Auction Watch messages were content-omitted. Auction Watch omitted entries could not be characterized.",
+      "Validation: New canonical JSON and derived Markdown validated. The unchanged test suite passed 20 of 21 tests; the inherited supplied-entry test fails on a pre-existing null message_id in the October 14 record. No validator, test, old entry or SQLite index is changed by this commit."
+    ],
+    "complete_chat_coverage_claimed": false
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-11-09T13:08:33.023Z",
+      "summary": "Initial provisional November 8 journal with bounded contextual evidence and access notes.",
+      "changed_ids": [
+        "journal:2026-11-08",
+        "source:sentinel_ff723d8741208191b480bb18302192c0",
+        "source:sentinel_2c9bb8444da4819196a7af552d9e7181",
+        "source:sentinel_4bfe61e067508191a2cdad6f1d1e024b",
+        "source:sentinel_ee6b54ff7d5c81918667146339b80f6e",
+        "source:sentinel_af3e2e80390481918f6017d01a333c10",
+        "source:sentinel_d013ce292d508191aa4b25af6325f61d",
+        "source:sentinel_a6ced9b7f0e881919e0cde731153a142",
+        "source:sentinel_218a51b4a0008191bbd5971409c18580",
+        "source:sentinel_78d6dd7771d08191a9d095cbfb732e43",
+        "source:sentinel_0f945fd62fc08191869b0a8fa2acd7a7",
+        "source:sentinel_b0cb5d3e17fc81919522e2ff60e026d7",
+        "source:sentinel_c21cc77413708191b473c5e43cc74652",
+        "source:194f0193-c70d-56cc-aae0-0464a9bd8d89",
+        "source:9b290982-3422-4c37-80d0-5c6b5635bb7e",
+        "claim:sentinel_ff723d8741208191b480bb18302192c0",
+        "claim:sentinel_af3e2e80390481918f6017d01a333c10",
+        "claim:sentinel_a6ced9b7f0e881919e0cde731153a142",
+        "claim:sentinel_78d6dd7771d08191a9d095cbfb732e43",
+        "claim:sentinel_2c9bb8444da4819196a7af552d9e7181",
+        "claim:sentinel_4bfe61e067508191a2cdad6f1d1e024b",
+        "claim:sentinel_0f945fd62fc08191869b0a8fa2acd7a7",
+        "claim:sentinel_b0cb5d3e17fc81919522e2ff60e026d7",
+        "claim:sentinel_ee6b54ff7d5c81918667146339b80f6e",
+        "claim:sentinel_d013ce292d508191aa4b25af6325f61d",
+        "claim:sentinel_218a51b4a0008191bbd5971409c18580",
+        "claim:sentinel_c21cc77413708191b473c5e43cc74652",
+        "claim:194f0193-c70d-56cc-aae0-0464a9bd8d89",
+        "claim:9b290982-3422-4c37-80d0-5c6b5635bb7e"
+      ]
+    }
+  ]
+}

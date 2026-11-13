@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-11-12",
+  "date": "2026-11-12",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-11-13T13:06:36.343663Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "The sampled evidence indicates assistant background experimentation and source collection. It does not establish Quinn’s own November 12 work style or imply inactivity; no direct user research activity was established in this bounded pass.",
+    "source_ids": [
+      "source:120181ae-3796-5d89-80e5-a6745d5556d7",
+      "source:ffa8254c-2870-5fc4-b88e-a78a491714d4",
+      "source:0f74f4a2-3d90-587c-adb9-75df5271f4e1"
+    ]
+  },
+  "project_tags": [
+    "control-plane",
+    "provenance",
+    "specimen-library"
+  ],
+  "sources": [
+    {
+      "id": "source:120181ae-3796-5d89-80e5-a6745d5556d7",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_7366ec011bd081918f1c98811633ad16",
+      "url": null,
+      "locator_limitation": "Verified room message ID and timestamp; exact title, conversation ID and stable HTTPS message URL unavailable. Attachment contents were not independently inspected for this journal."
+    },
+    {
+      "id": "source:ffa8254c-2870-5fc4-b88e-a78a491714d4",
+      "chat_title": "Charge the ghost history: scan resistance survives, but is not universally better (private experiment handoff, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Private November 12 research handoff read contextually; no stable HTTPS artifact or chat locator available."
+    },
+    {
+      "id": "source:0f74f4a2-3d90-587c-adb9-75df5271f4e1",
+      "chat_title": "Ownership, not just cache capacity, controls measured allocations (private experiment handoff, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Private November 12 research handoff read contextually; no stable HTTPS artifact or chat locator available."
+    }
+  ],
+  "activities": [],
+  "decisions": [],
+  "outcomes": [
+    {
+      "id": "claim:541f51c8-11a6-548f-be21-40a589f3dfd6",
+      "text": "Assistant background collection reported two pinned MIT-licensed code snapshots: a compact droplet-erosion demo and Geotransport reference code, plus the 2026 Geotransport paper and a 2015 hydraulic-erosion thesis. The report distinguishes the transport code from the full erosion simulator described in the paper, identifies the thesis as not peer-reviewed, and says neither code was run. Papers were retained for private reading; general redistribution permission was not verified. This is collection, not Quinn implementing or deploying these projects.",
+      "occurred_at": "2026-11-12T08:30:36.705870Z",
+      "project_tags": [
+        "specimen-library"
+      ],
+      "source_ids": [
+        "source:120181ae-3796-5d89-80e5-a6745d5556d7"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Assistant report or private experiment handoff read contextually; underlying collection and measurements were not independently reproduced by this journal.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new implementation, deployment or access authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:44ec60ff-cb67-5854-94c1-f788e6a0faab",
+      "text": "Assistant background synthetic cache comparison charged resident containers, digest strings and ghost history against a common retained-data budget. At 288 KiB, second-touch with 1,024 history slots reportedly fetched 93.63% fewer bytes than global LRU; at 320 KiB it fetched 58.66% more. Short history could prevent admission. The reported 36 series included 387,072 exact-byte comparisons and 108 full decodes. This closes part of the prior metadata-accounting gap, not an equal-total-process-RAM comparison or selection of a production policy.",
+      "occurred_at": null,
+      "project_tags": [
+        "control-plane",
+        "provenance"
+      ],
+      "source_ids": [
+        "source:ffa8254c-2870-5fc4-b88e-a78a491714d4"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Assistant report or private experiment handoff read contextually; underlying collection and measurements were not independently reproduced by this journal.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new implementation, deployment or access authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Handoff assigns the experiment to November 12; exact execution time not established. Scheduled time is not substituted for measured execution time."
+    },
+    {
+      "id": "claim:893da9b7-a82c-5e38-aa03-aa8759b70520",
+      "text": "Assistant background follow-up reports that shared preexisting byte objects and fresh byte objects produced identical fetch behavior but very different traced allocations at a 320 KiB retained-data cap: about 10–12 KB versus 314–319 KB final allocations. A valid 100,000-byte read bypassing a 65,536-byte cache had a traced peak of 100,517 bytes. Thus a retention budget is not an in-flight allocation cap; the handoff describes intended API behavior, not a demonstrated vulnerability. Measurements use Python tracemalloc, not RSS or all native memory; no deployment or live-service change is established.",
+      "occurred_at": null,
+      "project_tags": [
+        "control-plane",
+        "provenance"
+      ],
+      "source_ids": [
+        "source:0f74f4a2-3d90-587c-adb9-75df5271f4e1"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Assistant report or private experiment handoff read contextually; underlying collection and measurements were not independently reproduced by this journal.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new implementation, deployment or access authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Handoff assigns the experiment to November 12; exact execution time not established. Scheduled time is not substituted for measured execution time."
+    }
+  ],
+  "open_threads": [
+    {
+      "id": "claim:bd7f4f1c-b11f-5afc-96cb-6a01af50fcc1",
+      "text": "The handoffs propose grounding further cache design in the real service ownership and memory-budget contract or an authorized representative workload, with object-size and concurrent-read bounds considered separately. Transient allocations were sampled, but total-process/RSS accounting and production policy remain unresolved. Further broad synthetic sweeps are not treated as evidence of deployment readiness.",
+      "occurred_at": null,
+      "project_tags": [
+        "control-plane",
+        "provenance"
+      ],
+      "source_ids": [
+        "source:0f74f4a2-3d90-587c-adb9-75df5271f4e1"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Assistant report or private experiment handoff read contextually; underlying collection and measurements were not independently reproduced by this journal.",
+      "stage": "proposal",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new implementation, deployment or access authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Handoff assigns the experiment to November 12; exact execution time not established. Scheduled time is not substituted for measured execution time."
+    }
+  ],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "November 12 America/New_York: main-room specimen report and two private synthetic experiment handoffs. Contextual reading only; no conversation corpus acquisition or exhaustive chat inventory.",
+    "complete_chat_coverage_claimed": false,
+    "limitations": [
+      "Partial coverage: empty user-activity and decision arrays mean none established in sampled evidence, not nothing occurred. Unrelated personal information is omitted.",
+      "Access v1 / dates: Activity November 12, 2026 America/New_York (November 12 05:00Z to November 13 05:00Z exclusive); evidence retrieved November 13, 2026 UTC.",
+      "Access v1 / difficulty: Qualitatively moderate; contextual reconciliation separated assistant background work from user activity and chat update dates from event dates. Elapsed retrieval time was not measured.",
+      "Access v1 / accessible: Private journal metadata, tracked-path listing, README, schema, validator, prior entry and maintenance handoff; room message; bounded saved-chat search results; two private experiment handoffs.",
+      "Access v1 / friction: Room context was partial; exact room title and stable HTTPS URL were unavailable. Bounded research, torus and Reflex searches had continuations and did not establish an exhaustive date-filtered inventory. Experiment handoffs lacked exact execution timestamps and stable artifact URLs.",
+      "Access v1 / impact: Specimen and experiment outcomes remain reported rather than independently reproduced. No user decision, hardware operation or deployment is inferred. Coverage remains incomplete.",
+      "Access v1 / fallback: Used verified room message ID and timestamp plus contextual private handoffs without exporting conversations or accessing the personal workstation account.",
+      "Access v1 / proposal: Retain the existing compact project-handoff proposal: exact chat title/link/message ID, local activity date, commit or local-only state, verifier and next action. No new integration or access change is proposed or authorized.",
+      "Bounded topic search results included Discuss Moon Sweepers, Improve Communication Game, Resume torus work, Applying Torus To 4D Space, Reflex Tech Watch, Create Reflex Research Site, Visualize Chat History and Monitor pricing changes, with observed update dates before November 12. These are discovery context, not November 12 activity.",
+      "Validation: New record and 29 locally retained prior records pass the current validator (30 total). The unchanged test suite passes 20 of 21 tests; its existing October 14 fixture check errors on null message_id. No prior entry, schema, test or SQLite index was changed."
+    ]
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-11-13T13:06:36.343663Z",
+      "summary": "Initial provisional November 12 record of background research, reported outcomes, unresolved budget contract and access limitations.",
+      "changed_ids": [
+        "journal:2026-11-12",
+        "source:120181ae-3796-5d89-80e5-a6745d5556d7",
+        "source:ffa8254c-2870-5fc4-b88e-a78a491714d4",
+        "source:0f74f4a2-3d90-587c-adb9-75df5271f4e1",
+        "claim:541f51c8-11a6-548f-be21-40a589f3dfd6",
+        "claim:44ec60ff-cb67-5854-94c1-f788e6a0faab",
+        "claim:893da9b7-a82c-5e38-aa03-aa8759b70520",
+        "claim:bd7f4f1c-b11f-5afc-96cb-6a01af50fcc1"
+      ]
+    }
+  ]
+}

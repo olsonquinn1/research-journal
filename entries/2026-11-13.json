@@ -1,0 +1,220 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-11-13",
+  "date": "2026-11-13",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-11-14T13:11:20.509459Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "Sampled evidence indicates assistant background source collection, literature synthesis and bounded experimental implementation. Quinn's own November 13 work style is not established; this does not imply inactivity.",
+    "source_ids": [
+      "source:50e566a6-b9ab-5875-b4ac-7f1fac7269b1",
+      "source:1395ec63-d31a-5810-b3a1-15a5323259e1",
+      "source:7e05ebf4-6120-50ca-958d-afee7aabc376",
+      "source:b89b5412-5825-5b59-a71a-69d441147232"
+    ]
+  },
+  "project_tags": [
+    "control-plane",
+    "provenance",
+    "physics-simulation",
+    "specimen-library"
+  ],
+  "sources": [
+    {
+      "id": "source:50e566a6-b9ab-5875-b4ac-7f1fac7269b1",
+      "chat_title": "Main-room discussion (exact title unavailable)",
+      "chat_id": null,
+      "message_id": "Sentinel_5b268b94af0881918237eea08613c238",
+      "url": null,
+      "locator_limitation": "Room message and timestamp verified. Exact chat title, conversation ID and stable HTTPS message URL unavailable; attachment not independently inspected."
+    },
+    {
+      "id": "source:1395ec63-d31a-5810-b3a1-15a5323259e1",
+      "chat_title": "In-flight payload leases: a small cooperative prototype (private experiment handoff, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Private November 13 handoff read contextually; no stable HTTPS artifact or chat locator available."
+    },
+    {
+      "id": "source:7e05ebf4-6120-50ca-958d-afee7aabc376",
+      "chat_title": "FIFO weighted lease admission (private experiment handoff, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Private November 13 handoff read contextually; no stable HTTPS artifact or chat locator available."
+    },
+    {
+      "id": "source:b89b5412-5825-5b59-a71a-69d441147232",
+      "chat_title": "Schedule weekly research shortlist",
+      "chat_id": "6ac526dd-9dc0-83e9-bac3-87d2283f6758",
+      "message_id": "1ba56cdc-c7ba-5e10-b50b-a58c2d3dd1f7",
+      "url": "https://chatgpt.com/c/6ac526dd-9dc0-83e9-bac3-87d2283f6758?messageId=1ba56cdc-c7ba-5e10-b50b-a58c2d3dd1f7",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:4d086158-9a0e-56c9-827f-58eac51af1eb",
+      "chat_title": "Weekly Finance Audit Setup",
+      "chat_id": "6ab62720-284c-83e9-bda3-d96b02e3bd59",
+      "message_id": null,
+      "url": "https://chatgpt.com/c/6ab62720-284c-83e9-bda3-d96b02e3bd59?src=history_search",
+      "locator_limitation": "Discovered as updated November 13. No event or research claim inferred from update metadata; unrelated financial content intentionally excluded."
+    }
+  ],
+  "activities": [],
+  "decisions": [],
+  "outcomes": [
+    {
+      "id": "claim:80a6dab2-9b0d-5edf-8e21-72f7fe3b1e2c",
+      "text": "Assistant background collection reported terminal boids and RVO2 collision-avoidance source selections plus four papers on flocking, reciprocal avoidance and starling interactions. The report distinguishes flocking behavior from collision-avoidance guarantees, says no collected code was run, and identifies papers as private reading copies. These are source selections, not ready-to-build installations or a deployment.",
+      "occurred_at": "2026-11-13T08:35:27.947150Z",
+      "project_tags": [
+        "physics-simulation",
+        "specimen-library"
+      ],
+      "source_ids": [
+        "source:50e566a6-b9ab-5875-b4ac-7f1fac7269b1"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Assistant report or private experiment handoff read contextually; underlying collection and measurements were not independently reproduced by this journal.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new implementation, deployment or access authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:674b248f-40e3-562f-a3e3-8992c0f58939",
+      "text": "Assistant background prototype reserved maximum requested payload capacity plus an overflow-probe byte before allocation and retained the reservation through consumer use. The handoff reports 168 exact-byte successes and 12 cancellations in 180 jobs, peak charged capacity 257 bytes within a 257-byte budget, and cleanup for errors and cancellation. A separate controlled cancellation check is reported. This is cooperative single-event-loop accounting, not a hard memory/security boundary or total-process-memory limit; no integration or deployment occurred.",
+      "occurred_at": null,
+      "project_tags": [
+        "control-plane",
+        "provenance"
+      ],
+      "source_ids": [
+        "source:1395ec63-d31a-5810-b3a1-15a5323259e1"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Assistant report or private experiment handoff read contextually; underlying collection and measurements were not independently reproduced by this journal.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new implementation, deployment or access authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Handoff assigns work to November 13; exact execution timestamp unestablished. Scheduled time is not substituted for measured execution time."
+    },
+    {
+      "id": "claim:488d381d-c6f7-585f-8682-b4ef91770a47",
+      "text": "Assistant background follow-up reports a deterministic schedule where 100 small requests passed an older larger request in the baseline, versus none with FIFO admission. FIFO introduced head-of-line blocking despite spare capacity. Specified cancellation checks cleaned up reservations, and 100 reader jobs matched expected bytes within a 32-byte payload budget. This demonstrates selected synthetic interleavings, not a real-world starvation rate, exhaustive concurrency proof or production policy choice.",
+      "occurred_at": null,
+      "project_tags": [
+        "control-plane",
+        "provenance"
+      ],
+      "source_ids": [
+        "source:7e05ebf4-6120-50ca-958d-afee7aabc376"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Assistant report or private experiment handoff read contextually; underlying collection and measurements were not independently reproduced by this journal.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new implementation, deployment or access authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Handoff assigns work to November 13; exact execution timestamp unestablished. Scheduled time is not substituted for measured execution time."
+    },
+    {
+      "id": "claim:bd85a104-9d5c-5f97-9205-f76f3dd85ae7",
+      "text": "The separate ChatGPT research-shortlist conversation supplied four preprint recommendations on reduced-precision chaotic statistics, adaptive plasma solver interfaces, matrix-free elliptic solvers and retargetable tensor-layout compilation. Its synthesis connects numerical verification and explicit interfaces to PhysicsSim while labeling paper results author-reported and noting domain-transfer limits. This journal records the assistant literature-review activity, not Quinn reading or implementing the papers, and has not independently verified the papers.",
+      "occurred_at": "2026-11-13T13:39:52.278970Z",
+      "project_tags": [
+        "physics-simulation",
+        "specimen-library"
+      ],
+      "source_ids": [
+        "source:b89b5412-5825-5b59-a71a-69d441147232"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Assistant report or private experiment handoff read contextually; underlying collection and measurements were not independently reproduced by this journal.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new implementation, deployment or access authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "open_threads": [
+    {
+      "id": "claim:a33c6c91-ca2f-596e-bd43-0d056742f736",
+      "text": "The private handoffs propose pausing further admission-policy elaboration until a concrete consumer contract establishes maximum object size, request count, ownership, deadlines and fairness. Trusted cooperative consumers versus isolated process limits remains unresolved; no implementation authority is inferred.",
+      "occurred_at": null,
+      "project_tags": [
+        "control-plane",
+        "provenance"
+      ],
+      "source_ids": [
+        "source:7e05ebf4-6120-50ca-958d-afee7aabc376"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Assistant report or private experiment handoff read contextually; underlying collection and measurements were not independently reproduced by this journal.",
+      "stage": "proposal",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new implementation, deployment or access authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Handoff assigns work to November 13; exact execution timestamp unestablished. Scheduled time is not substituted for measured execution time."
+    }
+  ],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "November 13 America/New_York: verified main-room report, one dated saved-chat research shortlist, two contextual experiment handoffs, and one additional updated chat reference. Partial contextual reading, not an exhaustive inventory.",
+    "complete_chat_coverage_claimed": false,
+    "limitations": [
+      "Empty activity and decision arrays mean no direct user activity established in this bounded evidence sample, not nothing occurred. Unrelated personal and financial details are excluded.",
+      "Access v1 / dates: Activity November 13, 2026 America/New_York (05:00Z November 13 to 05:00Z November 14 exclusive); retrieved November 14, 2026 UTC.",
+      "Access v1 / difficulty: Qualitatively moderate; event dates had to be separated from conversation update metadata and background reports from user activity. Retrieval elapsed time was not measured.",
+      "Access v1 / accessible: Private journal README, schema, tracked paths, head and prior maintenance entry; room message; saved-chat topic/title search and contextual shortlist messages; two private experiment handoffs.",
+      "Access v1 / friction: Room context partial and exact room title/link absent. Research search had a continuation; saved-chat reader context was truncated, although the November 13 shortlist message was not omitted. No exhaustive date-filtered or workstation chat inventory was obtained. Private experiment handoffs lack stable links and exact execution times.",
+      "Access v1 / impact: Coverage remains provisional. Experiments, collection and literature claims remain reported rather than independently reproduced; no user implementation, deployment or acceptance inferred.",
+      "Access v1 / fallback: Exact returned shortlist title/message URL and room message ID/timestamp retained, alongside contextual handoff summaries. No conversation corpus acquisition or personal-workstation account access.",
+      "Access v1 / proposal: Reuse the existing compact handoff proposal: exact chat title/link/message ID, local activity date, local-only or commit state, verifier and next action. No new integration or permission change proposed.",
+      "Weekly Finance Audit Setup is included only as a discovered chat reference updated that day; its update timestamp alone does not establish dated research activity."
+    ]
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-11-14T13:11:20.509459Z",
+      "summary": "Initial provisional November 13 record of background experiments, specimen collection, literature synthesis and partial access coverage.",
+      "changed_ids": [
+        "journal:2026-11-13",
+        "source:50e566a6-b9ab-5875-b4ac-7f1fac7269b1",
+        "source:1395ec63-d31a-5810-b3a1-15a5323259e1",
+        "source:7e05ebf4-6120-50ca-958d-afee7aabc376",
+        "source:b89b5412-5825-5b59-a71a-69d441147232",
+        "source:4d086158-9a0e-56c9-827f-58eac51af1eb",
+        "claim:80a6dab2-9b0d-5edf-8e21-72f7fe3b1e2c",
+        "claim:674b248f-40e3-562f-a3e3-8992c0f58939",
+        "claim:488d381d-c6f7-585f-8682-b4ef91770a47",
+        "claim:bd85a104-9d5c-5f97-9205-f76f3dd85ae7",
+        "claim:a33c6c91-ca2f-596e-bd43-0d056742f736"
+      ]
+    }
+  ]
+}

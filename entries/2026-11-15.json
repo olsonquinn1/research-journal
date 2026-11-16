@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-11-15",
+  "date": "2026-11-15",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-11-16T14:40:33.630294Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "Sampled evidence indicates assistant background reproducibility testing and scientific-source collection. Quinn's own November 15 work style is not established; this does not imply inactivity.",
+    "source_ids": [
+      "source:d3572509-d5b9-53f0-8aeb-390338eef0c0",
+      "source:fff0d80e-5576-5ea1-9898-a3672a789a4c",
+      "source:614c8f80-fbf3-538e-8568-0a19dddd574b",
+      "source:7b0decab-d89a-59e7-b8e5-d064e1a0dc54"
+    ]
+  },
+  "project_tags": [
+    "physics-simulation",
+    "specimen-library"
+  ],
+  "sources": [
+    {
+      "id": "source:d3572509-d5b9-53f0-8aeb-390338eef0c0",
+      "chat_title": "Multi-pending relay reproducibility, 2026-11-15 (private experiment handoff, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Contextual project report; exact chat and message locators unavailable."
+    },
+    {
+      "id": "source:fff0d80e-5576-5ea1-9898-a3672a789a4c",
+      "chat_title": "Noisy relay timestep screen, 2026-11-15 evening (private experiment handoff, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Contextual project report; exact chat and message locators unavailable."
+    },
+    {
+      "id": "source:614c8f80-fbf3-538e-8568-0a19dddd574b",
+      "chat_title": "Kelvin\u2013Helmholtz: a tiny solver and a test that means something (private collection handoff, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Contextual project report; exact chat and message locators unavailable."
+    },
+    {
+      "id": "source:7b0decab-d89a-59e7-b8e5-d064e1a0dc54",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_94294a1b2da0819199d434c2ea962c2b",
+      "url": null,
+      "locator_limitation": "Verified room and message reference; no HTTPS conversation permalink returned."
+    }
+  ],
+  "activities": [],
+  "decisions": [],
+  "outcomes": [
+    {
+      "id": "claim:c4c406de-d252-50d4-bd18-25dfe6a50570",
+      "text": "Assistant background experiment reports all 36 refined endpoint cases passing partition comparisons, including 21 with multiple pending events and up to 288 pending events. Queue order and event metadata agreed; worst continuous-state discrepancy was 1.93e-13. This closes a finite multi-pending coverage gap, not generic scheduler correctness or physical validation. No canonical changes or deployment occurred.",
+      "occurred_at": null,
+      "project_tags": [
+        "physics-simulation"
+      ],
+      "source_ids": [
+        "source:d3572509-d5b9-53f0-8aeb-390338eef0c0"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant/project report read contextually; experiments and collection were not rerun or independently reproduced for this journal.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical record only; no new implementation, deployment or access authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Dated project report assigns work to November 15; exact execution time unestablished. Scheduled time is not substituted."
+    },
+    {
+      "id": "claim:65839b7b-7ef9-5e30-a341-670355958bc1",
+      "text": "Assistant background noisy-timestep screen reports 544 finite completed runs. Four noisy schedules showed no resolved monotonic trend in mean cycles or terminal state within the small sample, while zero-noise controls agreed. This is not convergence or equivalence proof: step-index noise changes the realization when caller partitions change. A common stochastic-path reference remains a proposed next test, not implemented. No deployment occurred.",
+      "occurred_at": null,
+      "project_tags": [
+        "physics-simulation"
+      ],
+      "source_ids": [
+        "source:fff0d80e-5576-5ea1-9898-a3672a789a4c"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant/project report read contextually; experiments and collection were not rerun or independently reproduced for this journal.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical record only; no new implementation, deployment or access authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Dated project report assigns work to November 15; exact execution time unestablished. Scheduled time is not substituted."
+    },
+    {
+      "id": "claim:dfd4e8fa-2ba0-52c7-8cea-421f496a8881",
+      "text": "Assistant passive collection reported two pinned source specimens and five papers on Kelvin\u2013Helmholtz verification. The compact finite-volume example uses sharp interfaces, unlike several smooth-profile benchmarks; visual similarity would not validate the same initial-value problem. Source provenance and paper access limitations were recorded. No collected code ran; workstation placement remained incomplete.",
+      "occurred_at": null,
+      "project_tags": [
+        "physics-simulation",
+        "specimen-library"
+      ],
+      "source_ids": [
+        "source:614c8f80-fbf3-538e-8568-0a19dddd574b"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant/project report read contextually; experiments and collection were not rerun or independently reproduced for this journal.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical record only; no new implementation, deployment or access authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Dated project report assigns work to November 15; exact execution time unestablished. Scheduled time is not substituted."
+    },
+    {
+      "id": "claim:8bccf246-45aa-588d-964b-b7115cb2e340",
+      "text": "Assistant shared a combined lattice-fluid and Kelvin\u2013Helmholtz specimen update covering four code specimens and eight papers across the two collections. It explicitly separated collected sources from executed experiments and noted that the private bundles were not yet on the workstation desktop. This is background assistance, not evidence of Quinn reviewing or accepting the material.",
+      "occurred_at": "2026-11-15T14:08:52.880427Z",
+      "project_tags": [
+        "physics-simulation",
+        "specimen-library"
+      ],
+      "source_ids": [
+        "source:7b0decab-d89a-59e7-b8e5-d064e1a0dc54"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant/project report read contextually; experiments and collection were not rerun or independently reproduced for this journal.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical record only; no new implementation, deployment or access authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "open_threads": [],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "November 15 America/New_York: three contextual project reports and one dated dot-room update. Partial bounded discovery, not all chats.",
+    "complete_chat_coverage_claimed": false,
+    "limitations": [
+      "No direct dated user activity established in this sample. Empty arrays mean nothing recorded, not that no activity occurred. Unrelated financial, health and account details excluded.",
+      "Access v1 / dates: Activity November 15, 2026 America/New_York, from November 15 05:00Z to November 16 05:00Z exclusive; retrieval November 16 UTC.",
+      "Access v1 / difficulty: Qualitatively moderate. Source dates and user activity versus assistant work required reconciliation; retrieval duration not measured.",
+      "Access v1 / accessible: Private repository metadata, README, schema, validator and prior entry; two saved-chat topic searches, contextual Moon Sweepers reading, recent dot-room messages and three local project handoffs.",
+      "Access v1 / friction: Topic searches retain unexhausted continuations and do not provide an exhaustive date-filtered inventory. Moon Sweepers recent messages were outside the target day. AGENTS.md and the not-yet-created daily entry returned 404. Project handoffs lack exact chat locators and execution timestamps.",
+      "Access v1 / impact: Provisional coverage; no exhaustive discovery, user acceptance, physical validation or deployed behavior inferred from assistant reports. The schema retains its existing discovery-method enum; actual contextual-tool discovery is described here.",
+      "Access v1 / fallback: Used bounded contextual project records and returned room references, without acquiring raw conversation archives or accessing a personal workstation account.",
+      "Access v1 / proposal: Reuse the existing compact handoff proposal: exact chat/title/message link, local event date, commit or local-only state, verifier, deployment state and next action. No access or integration change implemented."
+    ]
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-11-16T14:40:33.630294Z",
+      "summary": "Initial provisional November 15 record of background relay verification and fluid-specimen collection, with partial coverage and access notes.",
+      "changed_ids": [
+        "journal:2026-11-15",
+        "source:d3572509-d5b9-53f0-8aeb-390338eef0c0",
+        "source:fff0d80e-5576-5ea1-9898-a3672a789a4c",
+        "source:614c8f80-fbf3-538e-8568-0a19dddd574b",
+        "source:7b0decab-d89a-59e7-b8e5-d064e1a0dc54",
+        "claim:c4c406de-d252-50d4-bd18-25dfe6a50570",
+        "claim:65839b7b-7ef9-5e30-a341-670355958bc1",
+        "claim:dfd4e8fa-2ba0-52c7-8cea-421f496a8881",
+        "claim:8bccf246-45aa-588d-964b-b7115cb2e340"
+      ]
+    }
+  ]
+}

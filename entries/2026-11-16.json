@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-11-16",
+  "date": "2026-11-16",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-11-17T13:48:27.135225Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "Sampled evidence indicates assistant background numerical verification, source collection and privacy research, alongside a reporting-task failure. Quinn's own November 16 work style is not established; this does not imply inactivity.",
+    "source_ids": [
+      "source:cde9028c-ca27-503e-a533-c1de52e3b10c",
+      "source:5c117c97-6c4a-5bcc-9530-bed264cf75ac",
+      "source:bf454480-1ec7-57f0-b566-9571aace431d",
+      "source:69948a23-853d-5188-9cba-a9d0569b703e"
+    ]
+  },
+  "project_tags": [
+    "physics-simulation",
+    "specimen-library",
+    "meadoworb",
+    "research-tooling",
+    "privacy-research"
+  ],
+  "sources": [
+    {
+      "id": "source:cde9028c-ca27-503e-a533-c1de52e3b10c",
+      "chat_title": "Travel-integral verification, November 16 (private experiment handoff, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Contextual project report; exact chat and message locators unavailable."
+    },
+    {
+      "id": "source:5c117c97-6c4a-5bcc-9530-bed264cf75ac",
+      "chat_title": "Gravity verification: the energy diagnostic must match the force (private collection handoff, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Contextual project report; exact chat and message locators unavailable."
+    },
+    {
+      "id": "source:bf454480-1ec7-57f0-b566-9571aace431d",
+      "chat_title": "Discuss Moon Sweepers",
+      "chat_id": "6ae919eb-9810-83ea-86ca-12fa4cdf7b7b",
+      "message_id": "c543c356-d16d-4a51-aa7c-ef887098cf1c",
+      "url": "https://chatgpt.com/c/6ae919eb-9810-83ea-86ca-12fa4cdf7b7b?messageId=c543c356-d16d-4a51-aa7c-ef887098cf1c",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:69948a23-853d-5188-9cba-a9d0569b703e",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_fc2b162e18e88191a68bfb94e1ae9e85",
+      "url": null,
+      "locator_limitation": "Verified room and message reference; no HTTPS conversation permalink returned."
+    }
+  ],
+  "activities": [],
+  "decisions": [],
+  "outcomes": [
+    {
+      "id": "claim:a9a7f266-b45f-5f53-acdf-b261b2d1b87f",
+      "text": "Assistant background travel-integral experiment compared the fixed 64-midpoint rule to an independently implemented adaptive-Simpson reference. Initial long-edge error reached 0.332538%; a consumer-aware refinement to current radius-0.8 triads found at most 0.0316293% across 512 added cases, below the declared 0.1% screen. Refinement reduced error consistently with second order in these examples. Half-period reversal differences arose from route tie selection, not quadrature error, and cannot occur inside those triads. These are finite checks of a prescribed-lapse toy, not general relativity or deployed behavior. No canonical edit or deployment occurred.",
+      "occurred_at": null,
+      "project_tags": [
+        "physics-simulation"
+      ],
+      "source_ids": [
+        "source:cde9028c-ca27-503e-a533-c1de52e3b10c"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant/project report read contextually. This journal did not rerun the experiment or collection, diagnose the scheduled failure, or independently validate product claims.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical record only; no new implementation, deployment or access authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Dated project report assigns work to November 16; exact execution time unestablished. Scheduled time is not substituted."
+    },
+    {
+      "id": "claim:0a4a0ed0-21f8-5118-b49d-b52506a58fe8",
+      "text": "Assistant passive gravity collection reported two pinned source specimens and six papers. Static inspection found that the compact N-body demo uses softened forces but an unsoftened potential-energy diagnostic; this is a source mismatch, not measured energy drift. A matching-potential two-body oracle remains a proposal. No collected code ran or was incorporated into projects. Private bundle retained; managed workstation placement remained incomplete.",
+      "occurred_at": null,
+      "project_tags": [
+        "physics-simulation",
+        "specimen-library"
+      ],
+      "source_ids": [
+        "source:5c117c97-6c4a-5bcc-9530-bed264cf75ac"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant/project report read contextually. This journal did not rerun the experiment or collection, diagnose the scheduled failure, or independently validate product claims.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical record only; no new implementation, deployment or access authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Dated project report assigns work to November 16; exact execution time unestablished. Scheduled time is not substituted."
+    },
+    {
+      "id": "claim:52425ae6-5d9a-52b4-97ad-a749e6c008ac",
+      "text": "The saved Moon Sweepers conversation recorded a scheduled-task failure notice. The notice provides no diagnosis or evidence of a companion-deck refresh; no new game progress or deployment can be inferred.",
+      "occurred_at": "2026-11-16T08:11:04.774658Z",
+      "project_tags": [
+        "meadoworb",
+        "research-tooling"
+      ],
+      "source_ids": [
+        "source:bf454480-1ec7-57f0-b566-9571aace431d"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant/project report read contextually. This journal did not rerun the experiment or collection, diagnose the scheduled failure, or independently validate product claims.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical record only; no new implementation, deployment or access authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:c1963f81-d03b-56b1-9a88-ed75fb2330d0",
+      "text": "Assistant background privacy research reported a Google notice separating Gemini history and training controls, with inherited initial settings and a retention caveat. This records a research update, not verification of current account settings, user acceptance or an account change. The journal did not independently recheck the product-policy claims.",
+      "occurred_at": "2026-11-17T01:48:02.249331Z",
+      "project_tags": [
+        "privacy-research"
+      ],
+      "source_ids": [
+        "source:69948a23-853d-5188-9cba-a9d0569b703e"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant/project report read contextually. This journal did not rerun the experiment or collection, diagnose the scheduled failure, or independently validate product claims.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical record only; no new implementation, deployment or access authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "open_threads": [],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "November 16 America/New_York: two contextual project reports, one dated saved-chat notice and one dated dot-room update. Partial bounded discovery, not all chats.",
+    "complete_chat_coverage_claimed": false,
+    "limitations": [
+      "No direct dated user activity established in this sample. Empty arrays mean nothing recorded, not that no activity occurred. Unrelated personal account, financial and health details excluded.",
+      "Access v1 / dates: Activity November 16, 2026 America/New_York, from November 16 05:00Z to November 17 05:00Z exclusive; retrieval November 17 UTC. The 01:48Z November 17 room update belongs to November 16 local time; the 07:57Z specimen update belongs to November 17 and is excluded.",
+      "Access v1 / difficulty: Qualitatively moderate. Local-day assignment, research outcomes and assistant versus user activity required reconciliation; retrieval duration not measured.",
+      "Access v1 / accessible: Private repository metadata, README, schema, validator and prior entry; saved-chat topic search and contextual Moon Sweepers reading; recent dot-room messages and bounded local project handoffs.",
+      "Access v1 / friction: Topic search retains an unexhausted continuation and supplies no exhaustive date-filtered inventory. Project reports lack exact chat locators and execution timestamps. The not-yet-created daily entry returned 404. The saved failure notice supplied no technical cause.",
+      "Access v1 / impact: Provisional coverage. No exhaustive discovery, direct user work, physical validation, deployed state or successful deck refresh inferred. Existing discovery-method enum preserved; actual contextual-tool discovery described here.",
+      "Access v1 / fallback: Used bounded contextual project records and exact returned room/chat references without acquiring raw conversation archives or accessing a personal workstation account.",
+      "Access v1 / proposal: Reuse the existing compact handoff proposal: exact chat/title/message link, local event date, commit or local-only state, verifier, deployment state and next action. No access or integration change implemented."
+    ]
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-11-17T13:48:27.135225Z",
+      "summary": "Initial provisional November 16 record of background numerical verification, source collection, privacy research and reporting limitation.",
+      "changed_ids": [
+        "journal:2026-11-16",
+        "source:cde9028c-ca27-503e-a533-c1de52e3b10c",
+        "source:5c117c97-6c4a-5bcc-9530-bed264cf75ac",
+        "source:bf454480-1ec7-57f0-b566-9571aace431d",
+        "source:69948a23-853d-5188-9cba-a9d0569b703e",
+        "claim:a9a7f266-b45f-5f53-acdf-b261b2d1b87f",
+        "claim:0a4a0ed0-21f8-5118-b49d-b52506a58fe8",
+        "claim:52425ae6-5d9a-52b4-97ad-a749e6c008ac",
+        "claim:c1963f81-d03b-56b1-9a88-ed75fb2330d0"
+      ]
+    }
+  ]
+}

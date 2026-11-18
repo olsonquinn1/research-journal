@@ -1,0 +1,254 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-11-17",
+  "date": "2026-11-17",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-11-18T13:10:54.996Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "Accessible evidence suggests assistant-led numerical verification, specimen collection, source maintenance and monitoring. This is an interpretation of the sampled work, not Quinn's feelings or evidence of direct user activity that day.",
+    "source_ids": [
+      "source:nov17-pricing-report",
+      "source:nov17-blue-noise",
+      "source:nov17-interception",
+      "source:nov17-orbit-frame",
+      "source:nov17-portfolio",
+      "source:nov17-security"
+    ]
+  },
+  "project_tags": [
+    "specimen-jar",
+    "torus-relay",
+    "numerical-verification",
+    "portfolio",
+    "accessibility",
+    "ai-tooling",
+    "homelab",
+    "security-research"
+  ],
+  "sources": [
+    {
+      "id": "source:nov17-pricing-report",
+      "chat_title": "Monitor pricing changes",
+      "chat_id": "6ac526b0-d84c-83ea-9e4b-a565987ffc6c",
+      "message_id": "1746e1d4-1200-5b0d-ab1f-33a07132b861",
+      "url": "https://chatgpt.com/c/6ac526b0-d84c-83ea-9e4b-a565987ffc6c?messageId=1746e1d4-1200-5b0d-ab1f-33a07132b861",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:nov17-blue-noise",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_1285206f52908191845874093ebbb8ca",
+      "url": null,
+      "locator_limitation": "Exact room/message returned; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:nov17-interception",
+      "chat_title": "Moving-receiver interception reference check, November 17 (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated contextual project report; exact chat and message locators unavailable."
+    },
+    {
+      "id": "source:nov17-orbit-frame",
+      "chat_title": "Orbital station-keeping frame sensitivity, November 17 evening (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated contextual project report; exact chat and message locators unavailable."
+    },
+    {
+      "id": "source:nov17-portfolio",
+      "chat_title": "Portfolio maintenance — 2026-11-17 (repository record, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": "https://github.com/olsonquinn1/quinn-portfolio/commit/13c6735b526acfdc27382c15a9bb9cb2b1aa9f89",
+      "locator_limitation": "Verified repository commit and maintenance record; originating chat/message locators unavailable."
+    },
+    {
+      "id": "source:nov17-security",
+      "chat_title": "Bounded harness security review — 2026-11-17 19:00 UTC (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated contextual project report; exact chat and message locators unavailable."
+    }
+  ],
+  "activities": [],
+  "decisions": [],
+  "outcomes": [
+    {
+      "id": "claim:nov17-sampling",
+      "text": "Assistant background collection delivered blue-noise placement specimens and papers on variable-density sampling and point-cloud thinning. The report distinguished flat-plane spacing guarantees from sphere/torus behavior, stated code was not run, and left workstation delivery pending.",
+      "occurred_at": "2026-11-17T07:57:39.857248Z",
+      "project_tags": [
+        "specimen-jar"
+      ],
+      "source_ids": [
+        "source:nov17-blue-noise"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Assistant/project report read contextually; journal maintenance did not rerun experiments, independently validate reported findings or infer user participation.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new implementation, deployment or account authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:nov17-interception",
+      "text": "Assistant background numerical verification reported 972 moving-receiver interception cases agreeing with independent bracketed-delay and Kepler references within a predeclared 1e-8 tolerance. A near-signal-speed linear control exposed a finite-iteration limitation outside the tested production-like regime. This supports only tested initial-coast fixtures, not deployed behavior; no source change or deployment was reported.",
+      "occurred_at": null,
+      "project_tags": [
+        "torus-relay",
+        "numerical-verification"
+      ],
+      "source_ids": [
+        "source:nov17-interception"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Assistant/project report read contextually; journal maintenance did not rerun experiments, independently validate reported findings or infer user participation.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new implementation, deployment or account authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Report identifies November 17 activity but supplies no precise execution timestamp; no time fabricated."
+    },
+    {
+      "id": "claim:nov17-frame",
+      "text": "Assistant background OrbitFleet experiment reported strong caller-step sensitivity in controlled station-keeping scenarios. A boundary-splitting diagnostic reduced but did not remove differences; no converged reference or unique root cause was established. Static review highlighted possible kick/control event-order differences. Event-order and state tracing remain the immediate proposed follow-up, not an authorized production fix.",
+      "occurred_at": null,
+      "project_tags": [
+        "torus-relay",
+        "numerical-verification"
+      ],
+      "source_ids": [
+        "source:nov17-orbit-frame"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Assistant/project report read contextually; journal maintenance did not rerun experiments, independently validate reported findings or infer user participation.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new implementation, deployment or account authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Report identifies November 17 activity but supplies no precise execution timestamp; no time fabricated."
+    },
+    {
+      "id": "claim:nov17-portfolio",
+      "text": "Private portfolio commit 13c6735b526acfdc27382c15a9bb9cb2b1aa9f89 added Alt+Up/Down reordering for calculator modifiers and saved profiles, focus retention, status text, documentation and a regression test. Source changes were independently read. Maintenance reported browser and other tests passing after correcting a stale test assertion; this journal did not rerun them. The work was reported as private development only, with no main merge or hosting/deployment.",
+      "occurred_at": "2026-11-17T20:56:42Z",
+      "project_tags": [
+        "portfolio",
+        "accessibility"
+      ],
+      "source_ids": [
+        "source:nov17-portfolio"
+      ],
+      "evidence_class": "independently_verified",
+      "verification_note": "Fetched exact GitHub commit metadata and diff, confirming source changes exist. Test results are the maintenance author's report and were not rerun; deployment was not verified.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new implementation, deployment or account authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:nov17-pricing",
+      "text": "The assistant's pricing monitor reported the GPT-6.2 launch, lower Astra token costs and changed capacity/speed eligibility without a subscription list-price increase. This records the dated research update, not independent verification of vendor terms, a new user request on this date, or a subscription change.",
+      "occurred_at": "2026-11-17T18:22:19.289392Z",
+      "project_tags": [
+        "ai-tooling"
+      ],
+      "source_ids": [
+        "source:nov17-pricing-report"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Assistant/project report read contextually; journal maintenance did not rerun experiments, independently validate reported findings or infer user participation.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new implementation, deployment or account authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:nov17-security",
+      "text": "Assistant background security review reported unchanged HomeLab source heads and no results in five targeted incremental Gmail searches. No new actionable finding was identified; deployed enforcement and managed execution identity remained unverified. Selective negative results are not an account-safety assessment. No probes or security changes were reported.",
+      "occurred_at": "2026-11-17T19:05:13Z",
+      "project_tags": [
+        "homelab",
+        "security-research"
+      ],
+      "source_ids": [
+        "source:nov17-security"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Assistant/project report read contextually; journal maintenance did not rerun experiments, independently validate reported findings or infer user participation.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new implementation, deployment or account authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "open_threads": [],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "November 17 America/New_York: one dated saved-chat report, one dated dot-room specimen update, three bounded project reports and one verified repository commit/maintenance record. Partial contextual discovery, not all chats.",
+    "complete_chat_coverage_claimed": false,
+    "limitations": [
+      "No direct dated user activity established in this sample. Empty arrays mean nothing recorded, not that no activity occurred. Unrelated sensitive personal correspondence excluded.",
+      "Access v1 / dates: Activity November 17, 2026 America/New_York (05:00Z November 17 through 05:00Z November 18 exclusive); retrieval November 18 UTC. The November 18 07:58Z specimen message is outside this activity day.",
+      "Access v1 / difficulty: Qualitatively moderate. Exact message timestamps, source identity and assistant-versus-user attribution required reconciliation; retrieval duration not measured.",
+      "Access v1 / accessible: Private journal metadata, README, schema, validator and previous entry; two saved-chat topic searches/context reads; recent dot-room messages; bounded numerical/security project reports; private portfolio commit diff and maintenance record.",
+      "Access v1 / friction: Topic-based saved-chat search is not an exhaustive date inventory. Recent context was truncated for pricing history but the target day's report was complete. Room read reported partial coverage. Project reports lacked chat locators and exact experiment times. A first unscoped portfolio search returned unrelated repositories; owner-scoped refinement resolved the correct private repository.",
+      "Access v1 / impact: Provisional coverage; no exhaustive discovery, direct user activity, current runtime behavior or deployment inferred. Source commit existence verified separately from reported test outcomes. Existing discovery-method enum retained; actual contextual-tool discovery described here.",
+      "Access v1 / fallback: Read bounded contextual project reports and exact returned room/chat references, then used owner-scoped repository metadata to verify the portfolio source commit. No raw conversation corpus acquired or refreshed.",
+      "Access v1 / proposal: Reuse the established compact handoff proposal: exact chat/title/message link, local event date, commit or local-only status, verifier, deployment state and next action. No integration or access change implemented."
+    ]
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-11-18T13:10:54.996Z",
+      "summary": "Initial provisional November 17 record of background numerical verification, specimen collection, portfolio accessibility maintenance and monitoring.",
+      "changed_ids": [
+        "journal:2026-11-17",
+        "source:nov17-pricing-report",
+        "source:nov17-blue-noise",
+        "source:nov17-interception",
+        "source:nov17-orbit-frame",
+        "source:nov17-portfolio",
+        "source:nov17-security",
+        "claim:nov17-sampling",
+        "claim:nov17-interception",
+        "claim:nov17-frame",
+        "claim:nov17-portfolio",
+        "claim:nov17-pricing",
+        "claim:nov17-security"
+      ]
+    }
+  ]
+}

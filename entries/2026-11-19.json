@@ -1,0 +1,256 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-11-19",
+  "date": "2026-11-19",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-11-20T13:07:04.987Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "Accessible evidence suggests assistant-led numerical verification, diagnostic replay, specimen collection and monitoring. This describes the work sample, not Quinn's feelings or direct personal activity.",
+    "source_ids": [
+      "source:61a40378-f937-485e-9ce6-000000000001",
+      "source:61a40378-f937-485e-9ce6-000000000002",
+      "source:61a40378-f937-485e-9ce6-000000000003",
+      "source:61a40378-f937-485e-9ce6-000000000004",
+      "source:61a40378-f937-485e-9ce6-000000000005",
+      "source:61a40378-f937-485e-9ce6-000000000006"
+    ]
+  },
+  "project_tags": [
+    "specimen-jar",
+    "color-thing",
+    "torus-relay",
+    "numerical-verification",
+    "homelab",
+    "security-research",
+    "ai-tooling",
+    "inventory",
+    "supplier-research"
+  ],
+  "sources": [
+    {
+      "id": "source:61a40378-f937-485e-9ce6-000000000001",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_ffcea6ddf4d08191ae412b7a45f7d584",
+      "url": null,
+      "locator_limitation": "Exact room/message/timestamp read in the preceding journal pass; room-reading tools unavailable for refresh in this pass. No HTTPS permalink returned."
+    },
+    {
+      "id": "source:61a40378-f937-485e-9ce6-000000000002",
+      "chat_title": "Eccentric coast and controller refinement, Nov19 (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated project report read contextually; exact originating chat/message locators unavailable."
+    },
+    {
+      "id": "source:61a40378-f937-485e-9ce6-000000000003",
+      "chat_title": "Prescribed maneuver replay, Nov19 evening (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated project report read contextually; exact originating chat/message locators unavailable."
+    },
+    {
+      "id": "source:61a40378-f937-485e-9ce6-000000000004",
+      "chat_title": "Bounded harness security review — nominal 2026-11-20 01:00 UTC (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated project report read contextually; exact originating chat/message locators unavailable."
+    },
+    {
+      "id": "source:61a40378-f937-485e-9ce6-000000000005",
+      "chat_title": "Monitor pricing changes",
+      "chat_id": "6ac526b0-d84c-83ea-9e4b-a565987ffc6c",
+      "message_id": "b3200163-bf00-596a-b9f4-665ef7ea4540",
+      "url": "https://chatgpt.com/c/6ac526b0-d84c-83ea-9e4b-a565987ffc6c?messageId=b3200163-bf00-596a-b9f4-665ef7ea4540",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:61a40378-f937-485e-9ce6-000000000006",
+      "chat_title": "Local surplus watch — November 19, 2026 (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated project report read contextually; exact originating chat/message locators unavailable."
+    }
+  ],
+  "activities": [],
+  "decisions": [],
+  "outcomes": [
+    {
+      "id": "claim:75f47d96-7138-4f37-9d32-000000000001",
+      "text": "Assistant audio-mapping collection shared two pinned source selections and four papers for Color Thing, prioritizing delay embedding as an alternative to fixed frequency bands. The proposed comparison separates audio reconstruction from world state from visually distinct movement across contrasting tracks without retuning. The code and proposed test were not run.",
+      "occurred_at": "2026-11-19T08:08:42.485565Z",
+      "project_tags": [
+        "specimen-jar",
+        "color-thing"
+      ],
+      "source_ids": [
+        "source:61a40378-f937-485e-9ce6-000000000001"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant message or project report read contextually. Journal maintenance did not rerun experiments, security checks or market research, or independently verify reported vendor terms.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:75f47d96-7138-4f37-9d32-000000000002",
+      "text": "Assistant numerical refinement reported approximately fourfold reduction in sampled coast position error on halving ticks at three eccentricities, against an independently implemented reference for the same mathematical model. Controlled fixtures retained tick-size dependence and non-monotone branch/fuel changes. Reproducibility and coast convergence did not establish controller quality or accepted accuracy tolerances.",
+      "occurred_at": null,
+      "project_tags": [
+        "torus-relay",
+        "numerical-verification"
+      ],
+      "source_ids": [
+        "source:61a40378-f937-485e-9ce6-000000000002"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant message or project report read contextually. Journal maintenance did not rerun experiments, security checks or market research, or independently verify reported vendor terms.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Dated report identifies November 19 work but no precise execution time; none fabricated."
+    },
+    {
+      "id": "claim:75f47d96-7138-4f37-9d32-000000000003",
+      "text": "Assistant prescribed-maneuver replay froze control vectors and times from a fine reference run. Self-replay matched stored checkpoints, and replay deviations shrank with refinement, but replay was closer to the reference for one fixture and farther away for another. The result rejects a simple claim that removing threshold switching removes trajectory error. It is a diagnostic control, not a replacement controller; no canonical change or deployment occurred.",
+      "occurred_at": null,
+      "project_tags": [
+        "torus-relay",
+        "numerical-verification"
+      ],
+      "source_ids": [
+        "source:61a40378-f937-485e-9ce6-000000000003"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant message or project report read contextually. Journal maintenance did not rerun experiments, security checks or market research, or independently verify reported vendor terms.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Dated report identifies November 19 work but no precise execution time; none fabricated."
+    },
+    {
+      "id": "claim:75f47d96-7138-4f37-9d32-000000000004",
+      "text": "Assistant security review during November 19 Eastern evening reported unchanged HomeLab source heads and no results in five targeted incremental mail searches. Managed identity, Sentinel binding and deployed enforcement remained unverified. No live probes or security/account changes were performed; bounded negative searches are not account assurance.",
+      "occurred_at": "2026-11-20T00:57:04Z",
+      "project_tags": [
+        "homelab",
+        "security-research"
+      ],
+      "source_ids": [
+        "source:61a40378-f937-485e-9ce6-000000000004"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant message or project report read contextually. Journal maintenance did not rerun experiments, security checks or market research, or independently verify reported vendor terms.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:75f47d96-7138-4f37-9d32-000000000005",
+      "text": "The assistant pricing monitor reported Gemini 4 Neon availability on higher Copilot plans, compared token pricing with Carbon and recommended against upgrading the backup subscription solely for this model. This records the dated monitoring report, not independent vendor-term verification, a new user request or a subscription decision.",
+      "occurred_at": "2026-11-19T18:17:33.803859Z",
+      "project_tags": [
+        "ai-tooling"
+      ],
+      "source_ids": [
+        "source:61a40378-f937-485e-9ce6-000000000005"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant message or project report read contextually. Journal maintenance did not rerun experiments, security checks or market research, or independently verify reported vendor terms.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:75f47d96-7138-4f37-9d32-000000000006",
+      "text": "Assistant surplus research identified a nearby former KSU test-equipment lot as a potential bench lead, but models, condition, accessories, current bidding and transport burden remained insufficiently verified for a recommendation. No alert-ready bargain, bid, purchase or outreach was reported; the result is partial market screening.",
+      "occurred_at": null,
+      "project_tags": [
+        "inventory",
+        "supplier-research"
+      ],
+      "source_ids": [
+        "source:61a40378-f937-485e-9ce6-000000000006"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant message or project report read contextually. Journal maintenance did not rerun experiments, security checks or market research, or independently verify reported vendor terms.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Dated report identifies November 19 work but no precise execution time; none fabricated."
+    }
+  ],
+  "open_threads": [],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "November 19 America/New_York: dated pricing-chat report, previously read audio-specimen room update and four dated project reports. Partial contextual coverage, not a full chat inventory.",
+    "complete_chat_coverage_claimed": false,
+    "limitations": [
+      "No direct dated user activity established in this sample. Empty arrays mean nothing recorded, not that nothing occurred. Unrelated sensitive information excluded.",
+      "Access v1 / dates: Activity November 19 America/New_York (November 19 05:00Z through November 20 05:00Z exclusive); retrieval November 20 UTC, except the audio room message previously read November 19. The security review ending November 20 00:57Z belongs to November 19; later November 20 research is excluded.",
+      "Access v1 / difficulty: Qualitatively moderate. Local-date boundaries, reported-versus-verified evidence and missing room access required reconciliation. Duration not measured.",
+      "Access v1 / accessible: Private journal metadata, README, schema, validator, previous entry and tree; saved-chat topic search and pricing context; bounded orbital, audio, security and surplus project reports.",
+      "Access v1 / friction: Room-reading tools absent from available tool inventory. Topic search has an unexhausted continuation and is not exhaustive date discovery. Pricing context was truncated outside the complete target-day message. Project reports lack exact chat locators and experiment timestamps.",
+      "Access v1 / impact: Provisional coverage; no direct user activity, deployed fix, broad account safety or complete chat coverage inferred. Existing discovery-method enum retained; actual contextual-tool discovery described here.",
+      "Access v1 / fallback: Reused the exact audio message reference read during the prior pass and corroborated its collection content in the dated project report. Used bounded reports rather than repeating experiments or acquiring archives.",
+      "Access v1 / proposal: Continue the established compact handoff convention with exact chat/title/message link, local event time, source/deployment status, verifier and next action. No new integration or access change implemented."
+    ]
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-11-20T13:07:04.987Z",
+      "summary": "Initial provisional November 19 record of numerical refinement/replay, audio specimen research and monitoring.",
+      "changed_ids": [
+        "journal:2026-11-19",
+        "source:61a40378-f937-485e-9ce6-000000000001",
+        "source:61a40378-f937-485e-9ce6-000000000002",
+        "source:61a40378-f937-485e-9ce6-000000000003",
+        "source:61a40378-f937-485e-9ce6-000000000004",
+        "source:61a40378-f937-485e-9ce6-000000000005",
+        "source:61a40378-f937-485e-9ce6-000000000006",
+        "claim:75f47d96-7138-4f37-9d32-000000000001",
+        "claim:75f47d96-7138-4f37-9d32-000000000002",
+        "claim:75f47d96-7138-4f37-9d32-000000000003",
+        "claim:75f47d96-7138-4f37-9d32-000000000004",
+        "claim:75f47d96-7138-4f37-9d32-000000000005",
+        "claim:75f47d96-7138-4f37-9d32-000000000006"
+      ]
+    }
+  ]
+}

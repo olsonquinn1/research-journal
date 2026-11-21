@@ -1,0 +1,266 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-11-20",
+  "date": "2026-11-20",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-11-21T13:51:47.657Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "The sampled work was assistant-led numerical verification, source collection and monitoring. The experiments progressed from a conservative bound to an isolated consumer-path prototype. This is an interpretation of the evidence, not direct user activity.",
+    "source_ids": [
+      "source:2026-11-20-1",
+      "source:2026-11-20-2",
+      "source:2026-11-20-3",
+      "source:2026-11-20-4",
+      "source:2026-11-20-5",
+      "source:2026-11-20-6"
+    ]
+  },
+  "project_tags": [
+    "moon-sweepers",
+    "specimen-jar",
+    "physicssim",
+    "numerical-verification",
+    "torus-relay",
+    "homelab",
+    "security-research",
+    "inventory",
+    "supplier-research"
+  ],
+  "sources": [
+    {
+      "id": "source:2026-11-20-1",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_5f83962cc37c8191bf25aec47aaac0f3",
+      "url": null,
+      "locator_limitation": "Exact room and message ID verified; no HTTPS message permalink returned."
+    },
+    {
+      "id": "source:2026-11-20-2",
+      "chat_title": "Schedule weekly research shortlist",
+      "chat_id": "6ac526dd-9dc0-83e9-bac3-87d2283f6758",
+      "message_id": "2f18ef33-7e9f-5327-86a4-f036518b0d0b",
+      "url": "https://chatgpt.com/c/6ac526dd-9dc0-83e9-bac3-87d2283f6758?messageId=2f18ef33-7e9f-5327-86a4-f036518b0d0b",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-20-3",
+      "chat_title": "Acquisition-window ambiguity contract, Nov20 (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated project report; no originating chat or message locator available."
+    },
+    {
+      "id": "source:2026-11-20-4",
+      "chat_title": "Event-time geometry in the actual PacketNetwork receive path (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated project report; no originating chat or message locator available."
+    },
+    {
+      "id": "source:2026-11-20-5",
+      "chat_title": "Bounded harness security review: nominal 2026-11-21 01:00 UTC (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated project report; no originating chat or message locator available."
+    },
+    {
+      "id": "source:2026-11-20-6",
+      "chat_title": "Nov20 local surplus review (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated project report; no originating chat or message locator available."
+    },
+    {
+      "id": "source:2026-11-20-7",
+      "chat_title": "Weekly Finance Audit Setup",
+      "chat_id": "6ab62720-284c-83e9-bda3-d96b02e3bd59",
+      "message_id": "858e7db6-b13a-4b8c-9b1b-91dfb161252a",
+      "url": "https://chatgpt.com/c/6ab62720-284c-83e9-bda3-d96b02e3bd59?messageId=858e7db6-b13a-4b8c-9b1b-91dfb161252a",
+      "locator_limitation": "Dated assistant activity verified for chat coverage only; financial details are out of journal scope."
+    }
+  ],
+  "activities": [],
+  "decisions": [],
+  "outcomes": [
+    {
+      "id": "claim:2026-11-20-1",
+      "text": "Assistant collected a surface-distance specimen for hauling, distinguishing terrain-following distance from straight-line distance. The source review found that the distance solver needs rebuilding after terrain changes. A sphere benchmark was proposed, not run.",
+      "occurred_at": "2026-11-20T08:13:21.732009+00:00",
+      "project_tags": [
+        "moon-sweepers",
+        "specimen-jar"
+      ],
+      "source_ids": [
+        "source:2026-11-20-1"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant message or project report read contextually. No experiment, security probe, paper result or market check independently repeated for this journal.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-20-2",
+      "text": "Assistant's PhysicsSim shortlist covered hydrostatic balance across refinement seams, GPU-native finite-element verification, structure-preserving multiscale patch coupling and two-way fluid/grain coupling. It prioritized a hydrostatic-rest regression and derivative verification; it did not independently reproduce the papers or implement the tests.",
+      "occurred_at": "2026-11-20T13:05:40.929752Z",
+      "project_tags": [
+        "physicssim",
+        "numerical-verification"
+      ],
+      "source_ids": [
+        "source:2026-11-20-2"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant message or project report read contextually. No experiment, security probe, paper result or market check independently repeated for this journal.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-20-3",
+      "text": "Assistant synthetic reception-gate fixtures showed that a late poll can flip near-threshold classifications. A conservative speed-bound interval flagged ambiguous cases and agreed with the event-time oracle for every certified non-boundary fixture. The deliberately edge-heavy sample does not establish deployed packet-loss rates.",
+      "occurred_at": null,
+      "project_tags": [
+        "torus-relay",
+        "numerical-verification"
+      ],
+      "source_ids": [
+        "source:2026-11-20-3"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant message or project report read contextually. No experiment, security probe, paper result or market check independently repeated for this journal.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Dated report identifies November 20 activity, but exact event time was unavailable."
+    },
+    {
+      "id": "claim:2026-11-20-4",
+      "text": "Assistant isolated receive-path experiment reproduced 28 of 81 non-boundary classification flips in the poll-time baseline, versus zero for the arrival-time interpolation and analytic callbacks. This used a known smooth circular history and did not establish a production tie policy, maneuver/loss handling, or real delivery improvement. No canonical edit or deployment was reported.",
+      "occurred_at": null,
+      "project_tags": [
+        "torus-relay",
+        "numerical-verification"
+      ],
+      "source_ids": [
+        "source:2026-11-20-4"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant message or project report read contextually. No experiment, security probe, paper result or market check independently repeated for this journal.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Dated report identifies November 20 activity, but exact event time was unavailable."
+    },
+    {
+      "id": "claim:2026-11-20-5",
+      "text": "Assistant's Eastern-evening defensive review reported unchanged HomeLab source heads and no matches in five incremental targeted Gmail searches. Managed identity, deployed enforcement and audit provenance were not verified; no live tests or account changes were reported. The mail cutoff timestamps the observation, not verification of account safety.",
+      "occurred_at": "2026-11-21T01:02:48Z",
+      "project_tags": [
+        "homelab",
+        "security-research"
+      ],
+      "source_ids": [
+        "source:2026-11-20-5"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant message or project report read contextually. No experiment, security probe, paper result or market check independently repeated for this journal.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-20-6",
+      "text": "Assistant surplus screening did not establish a verified lab bargain. Rechecking a promising bench-equipment lot did not resolve exact contents, condition or live bidding; no bid, purchase or outreach occurred.",
+      "occurred_at": null,
+      "project_tags": [
+        "inventory",
+        "supplier-research"
+      ],
+      "source_ids": [
+        "source:2026-11-20-6"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant message or project report read contextually. No experiment, security probe, paper result or market check independently repeated for this journal.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Dated report identifies November 20 activity, but exact event time was unavailable."
+    }
+  ],
+  "open_threads": [],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "November 20 America/New_York: two dated saved-chat references (one metadata only), one dot-room update, and four dated project reports. Partial contextual review, not a full activity inventory.",
+    "complete_chat_coverage_claimed": false,
+    "limitations": [
+      "No dated direct user activity established in the sampled sources. Empty arrays mean nothing recorded, not no activity. Financial content and unrelated personal details excluded.",
+      "Access v1 / dates: Activity November 20 ET, November 20 05:00Z through November 21 05:00Z exclusive. Retrieval November 21 UTC. The security check's November 21 01:02Z mail cutoff is November 20 ET.",
+      "Access v1 / difficulty: Qualitatively moderate. Local dates and assistant versus user provenance needed reconciliation; duration not measured.",
+      "Access v1 / accessible: Private journal metadata, README, schema, validator and prior entry; targeted saved-chat search/context; recent dot-room context; bounded numerical, security and surplus reports.",
+      "Access v1 / friction: Dot-room context was partial. Topic search returned a continuation rather than a complete date inventory; some older or unrelated saved-chat context was truncated. Project reports lacked exact chat locators and most experiment times.",
+      "Access v1 / impact: No exhaustive discovery, deployment verification or direct user participation inferred. Existing discovery-method enum retained; actual contextual-tool use is described here.",
+      "Access v1 / fallback: Used exact dated chat/room references and project reports without collecting a conversation corpus or rerunning technical work.",
+      "Access v1 / proposal: Continue the established compact handoff convention with exact chat/title/message link, local event time, test evidence, verifier and deployment status. No access change implemented."
+    ]
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-11-21T13:51:47.657Z",
+      "summary": "Initial provisional November 20 record of event-time verification, research and monitoring.",
+      "changed_ids": [
+        "journal:2026-11-20",
+        "source:2026-11-20-1",
+        "source:2026-11-20-2",
+        "source:2026-11-20-3",
+        "source:2026-11-20-4",
+        "source:2026-11-20-5",
+        "source:2026-11-20-6",
+        "source:2026-11-20-7",
+        "claim:2026-11-20-1",
+        "claim:2026-11-20-2",
+        "claim:2026-11-20-3",
+        "claim:2026-11-20-4",
+        "claim:2026-11-20-5",
+        "claim:2026-11-20-6"
+      ]
+    }
+  ]
+}

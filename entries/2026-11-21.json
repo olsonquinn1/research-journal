@@ -1,0 +1,236 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-11-21",
+  "date": "2026-11-21",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-11-22T13:12:18.533Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "The sampled work was assistant-led numerical verification, accessibility maintenance and bounded monitoring. The Torus work combined two previously isolated timing checks. This is an interpretation of the sampled evidence, not direct user activity.",
+    "source_ids": [
+      "source:27810523-df01-4ff2-bb35-f6ff68b3fa61",
+      "source:21be4133-ecdd-4627-933c-e3b989b1b263",
+      "source:d7cc143c-1d4c-4c24-9da5-6033affd9fc6",
+      "source:44c89f8b-da92-4f77-b0bc-078b00721574",
+      "source:d4502ee7-df82-47aa-a049-2bc026b6c7d4",
+      "source:776130ec-00c3-419f-a366-162facec7fcb"
+    ]
+  },
+  "project_tags": [
+    "torus-relay",
+    "numerical-verification",
+    "portfolio",
+    "accessibility",
+    "homelab",
+    "security-research",
+    "inventory",
+    "supplier-research"
+  ],
+  "sources": [
+    {
+      "id": "source:27810523-df01-4ff2-bb35-f6ff68b3fa61",
+      "chat_title": "PacketNetwork arrival vs deadline ordering, Nov21 morning (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated contextual project report; no originating chat/message locator available."
+    },
+    {
+      "id": "source:21be4133-ecdd-4627-933c-e3b989b1b263",
+      "chat_title": "Moving-receiver geometry and deadline integration, Nov21 evening (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated contextual project report; no originating chat/message locator available."
+    },
+    {
+      "id": "source:d7cc143c-1d4c-4c24-9da5-6033affd9fc6",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_7ee44fa14d3881918d7297906c0e9e89",
+      "url": null,
+      "locator_limitation": "Exact room/message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:44c89f8b-da92-4f77-b0bc-078b00721574",
+      "chat_title": "Portfolio maintenance — 2026-11-21 (repository record, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": "https://github.com/olsonquinn1/quinn-portfolio/commit/474e781cce98c3773d3594d3e43e9cc847319f9f",
+      "locator_limitation": "Verified repository commit and maintenance record; originating chat locator unavailable."
+    },
+    {
+      "id": "source:d4502ee7-df82-47aa-a049-2bc026b6c7d4",
+      "chat_title": "Bounded harness security review: nominal 2026-11-22 01:00 UTC (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated contextual project report; no originating chat/message locator available."
+    },
+    {
+      "id": "source:776130ec-00c3-419f-a366-162facec7fcb",
+      "chat_title": "Local surplus watch — November 21, 2026 (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated contextual project report; no originating chat/message locator available."
+    }
+  ],
+  "activities": [],
+  "decisions": [],
+  "outcomes": [
+    {
+      "id": "claim:27810523-df01-4ff2-bb35-f6ff68b3fa61",
+      "text": "Assistant staged a receive-path test that separated deadline ordering from arrival geometry. A geometry-only correction still falsely decoded some late-symbol fixtures when the poll crossed both deadline and arrival. Ordering by eligible arrival fixed those cases under a proposed inclusive deadline rule; it did not establish the intended production policy.",
+      "occurred_at": null,
+      "project_tags": [
+        "torus-relay",
+        "numerical-verification"
+      ],
+      "source_ids": [
+        "source:27810523-df01-4ff2-bb35-f6ff68b3fa61"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read the dated project report; findings were not rerun or independently revalidated.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Project report identifies November 21 activity but supplies no exact execution time."
+    },
+    {
+      "id": "claim:21be4133-ecdd-4627-933c-e3b989b1b263",
+      "text": "Assistant reported that the combined event-time geometry and deadline prototype correctly classified all 24 staged runs per mode, versus six false and four missed decodes for the unchanged path. Arrival geometry alone fixed the misses, not all false decodes. The fixture exercised CRC and FEC with a smooth moving receiver; no source merge or deployment occurred. Decode timestamp is not availability before the next poll.",
+      "occurred_at": "2026-11-21T22:05:30.698657Z",
+      "project_tags": [
+        "torus-relay",
+        "numerical-verification"
+      ],
+      "source_ids": [
+        "source:21be4133-ecdd-4627-933c-e3b989b1b263",
+        "source:d7cc143c-1d4c-4c24-9da5-6033affd9fc6"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Fixture results are attributed to the dated project report. The timestamp identifies the corroborating room update, not experiment execution. No journal rerun.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [
+        "claim:27810523-df01-4ff2-bb35-f6ff68b3fa61"
+      ],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:44c89f8b-da92-4f77-b0bc-078b00721574",
+      "text": "Assistant portfolio maintenance committed a keyboard-focus fix after calculator list removal on the private development branch: focus now falls to a remaining control or the appropriate input. Documentation and a regression script were added. The GitHub commit and branch were verified; the maintenance record reported browser checks, which were not rerun here. Main and hosting changes were not reported.",
+      "occurred_at": "2026-11-21T20:25:50Z",
+      "project_tags": [
+        "portfolio",
+        "accessibility"
+      ],
+      "source_ids": [
+        "source:44c89f8b-da92-4f77-b0bc-078b00721574"
+      ],
+      "evidence_class": "independently_verified",
+      "verification_note": "GitHub commit/diff and development branch placement verified independently. Test results and no deployment are maintenance reports; this journal did not rerun checks.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:d4502ee7-df82-47aa-a049-2bc026b6c7d4",
+      "text": "Assistant defensive review reported unchanged default source heads and no matches in five targeted incremental mail searches. Managed execution identity, enforcement and audit provenance remain unverified. No live tests or security changes were reported.",
+      "occurred_at": "2026-11-22T00:57:15Z",
+      "project_tags": [
+        "homelab",
+        "security-research"
+      ],
+      "source_ids": [
+        "source:d4502ee7-df82-47aa-a049-2bc026b6c7d4"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read the dated report. Timestamp is its reported mail-search cutoff. No checks independently repeated.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:776130ec-00c3-419f-a366-162facec7fcb",
+      "text": "Assistant sampled local surplus listings without finding an alert-ready bargain. Live price, condition and accessories remained unresolved for the existing nearby test-equipment lead. No bid, purchase or contact was reported.",
+      "occurred_at": null,
+      "project_tags": [
+        "inventory",
+        "supplier-research"
+      ],
+      "source_ids": [
+        "source:776130ec-00c3-419f-a366-162facec7fcb"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read the dated project report; findings were not rerun or independently revalidated.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Project report identifies November 21 activity but supplies no exact execution time."
+    }
+  ],
+  "open_threads": [],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "November 21 America/New_York: one dated dot-room update, four project reports and a verified development-branch commit. Targeted saved-chat searches did not establish additional same-day activity. Coverage is partial.",
+    "complete_chat_coverage_claimed": false,
+    "limitations": [
+      "No dated direct user activity established in the sampled sources. Empty arrays do not mean no activity occurred.",
+      "Access v1 / dates: Activity November 21 05:00Z through November 22 05:00Z exclusive; retrieval November 22 UTC. The November 22 00:57Z security cutoff belongs to November 21 ET. Later voxel collection and the prior-day event notice were excluded.",
+      "Access v1 / difficulty: Qualitatively moderate. Required reconciling ET cutoffs, fixture versus deployed behavior, and branch versus runtime state. Duration not measured.",
+      "Access v1 / accessible: Private journal metadata, README, schema, validator and prior entry; targeted saved-chat queries; recent dot-room message; bounded numerical/security/surplus reports; private portfolio branch, commit and maintenance note.",
+      "Access v1 / friction: Topic search returned continuations rather than a full date inventory; room context was partial. Project reports lacked chat locators and some exact execution timestamps.",
+      "Access v1 / impact: No exhaustive chat coverage, user participation, tested current runtime or deployment inferred. Existing discovery-method enum retained; actual lookup methods described here.",
+      "Access v1 / fallback: Corroborated the Torus report with the exact room message and checked portfolio history on its known branch without repeating experiments or acquiring a corpus.",
+      "Access v1 / proposal: Continue the compact handoff convention with exact chat locator, local event time, commit or prototype status, verifier and deployment state. No access change implemented."
+    ]
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-11-22T13:12:18.533Z",
+      "summary": "Initial provisional November 21 record of Torus timing verification, portfolio accessibility maintenance and monitoring.",
+      "changed_ids": [
+        "journal:2026-11-21",
+        "source:27810523-df01-4ff2-bb35-f6ff68b3fa61",
+        "source:21be4133-ecdd-4627-933c-e3b989b1b263",
+        "source:d7cc143c-1d4c-4c24-9da5-6033affd9fc6",
+        "source:44c89f8b-da92-4f77-b0bc-078b00721574",
+        "source:d4502ee7-df82-47aa-a049-2bc026b6c7d4",
+        "source:776130ec-00c3-419f-a366-162facec7fcb",
+        "claim:27810523-df01-4ff2-bb35-f6ff68b3fa61",
+        "claim:21be4133-ecdd-4627-933c-e3b989b1b263",
+        "claim:44c89f8b-da92-4f77-b0bc-078b00721574",
+        "claim:d4502ee7-df82-47aa-a049-2bc026b6c7d4",
+        "claim:776130ec-00c3-419f-a366-162facec7fcb"
+      ]
+    }
+  ]
+}

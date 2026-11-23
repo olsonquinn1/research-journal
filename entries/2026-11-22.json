@@ -1,0 +1,293 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-11-22",
+  "date": "2026-11-22",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-11-23T13:32:56.759Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "Sampled work was assistant-led source collection, staged comparison of competing numerical policies and bounded monitoring. This describes the work sample, not Quinn's feelings or direct activity.",
+    "source_ids": [
+      "source:2026-11-22-voxel",
+      "source:2026-11-22-visibility",
+      "source:2026-11-22-conflict",
+      "source:2026-11-22-pricing",
+      "source:2026-11-22-security",
+      "source:2026-11-22-cobb",
+      "source:2026-11-22-surplus"
+    ]
+  },
+  "project_tags": [
+    "moon-sweepers",
+    "specimen-jar",
+    "torus-relay",
+    "numerical-verification",
+    "ai-tooling",
+    "homelab",
+    "security-research",
+    "public-records",
+    "local-research",
+    "inventory",
+    "supplier-research"
+  ],
+  "sources": [
+    {
+      "id": "source:2026-11-22-voxel",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_bf1656be3e888191b1d35fef4db09e42",
+      "url": null,
+      "locator_limitation": "Exact dot-room message reference returned; no HTTPS permalink available."
+    },
+    {
+      "id": "source:2026-11-22-visibility",
+      "chat_title": "Standalone Updates receipt order and causality, Nov22 (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated project report, not a chat; originating chat and message locators unavailable."
+    },
+    {
+      "id": "source:2026-11-22-conflict",
+      "chat_title": "Same-poll conflict policy comparison, Nov22 evening (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated project report, not a chat; originating chat and message locators unavailable."
+    },
+    {
+      "id": "source:2026-11-22-pricing",
+      "chat_title": "Monitor pricing changes",
+      "chat_id": "6ac526b0-d84c-83ea-9e4b-a565987ffc6c",
+      "message_id": "dbe3a701-e45c-55c2-b716-9a298a5f3eaf",
+      "url": "https://chatgpt.com/c/6ac526b0-d84c-83ea-9e4b-a565987ffc6c?messageId=dbe3a701-e45c-55c2-b716-9a298a5f3eaf",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-22-security",
+      "chat_title": "Bounded HomeLab defensive review: nominal 2026-11-23 01:00 UTC (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated project report, not a chat; originating chat and message locators unavailable."
+    },
+    {
+      "id": "source:2026-11-22-cobb",
+      "chat_title": "Cobb case monitor, 2026-11-22 (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated project report, not a chat; originating chat and message locators unavailable."
+    },
+    {
+      "id": "source:2026-11-22-surplus",
+      "chat_title": "Local surplus watch — November 22, 2026 (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated project report, not a chat; originating chat and message locators unavailable."
+    }
+  ],
+  "activities": [],
+  "decisions": [],
+  "outcomes": [
+    {
+      "id": "claim:2026-11-22-voxel",
+      "text": "Assistant collected a pinned Rust Surface Nets implementation and Frisken's paper for rebuilding terrain after voxel shaving. Proposed testing two edited chunks against one continuous mesh after shaving across their shared border. The test was not run and mixed-resolution seams remain a separate problem.",
+      "occurred_at": "2026-11-22T08:17:09.150196Z",
+      "project_tags": [
+        "moon-sweepers",
+        "specimen-jar"
+      ],
+      "source_ids": [
+        "source:2026-11-22-voxel"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read dated message or project report. Journal maintenance did not independently rerun tests, source collection or external checks.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-22-visibility",
+      "text": "Assistant scratch fixtures showed that Updates could promote then recall, or recall only, depending on flight-list order when hazard and pass reports became visible in one poll. No root action preceded visibility. A source review found no verified Galaxy PacketNetwork-to-Updates controller bridge, so this was a standalone consumer experiment and not a deployed fault.",
+      "occurred_at": null,
+      "project_tags": [
+        "torus-relay",
+        "numerical-verification"
+      ],
+      "source_ids": [
+        "source:2026-11-22-visibility"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read dated message or project report. Journal maintenance did not independently rerun tests, source collection or external checks.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Report identifies November 22 activity but no exact execution time; none fabricated."
+    },
+    {
+      "id": "claim:2026-11-22-conflict",
+      "text": "Assistant compared chronological arrival plus ID ties with same-poll hazard-first in 36 staged cases. Both removed tested insertion-order dependence; chronology sometimes promoted before recall, while hazard-first avoided queueing six rollout envelopes in the corresponding staged conflict. Neither backdated visibility or prevented effects from a hazard first visible next poll. These are scratch policies, not accepted requirements, integrated changes or live delivery evidence.",
+      "occurred_at": null,
+      "project_tags": [
+        "torus-relay",
+        "numerical-verification"
+      ],
+      "source_ids": [
+        "source:2026-11-22-conflict"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read dated message or project report. Journal maintenance did not independently rerun tests, source collection or external checks.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [
+        "claim:2026-11-22-visibility"
+      ],
+      "timestamp_limitation": "Report identifies November 22 activity but no exact execution time; none fabricated."
+    },
+    {
+      "id": "claim:2026-11-22-pricing",
+      "text": "Assistant pricing monitor reported an extension of the GPT-5.6 Sol promotional API rate through November 30 without a rate increase. It distinguished API billing from separately documented purchased ChatGPT credits. This is a dated monitor report, not a subscription change or independent vendor re-verification here.",
+      "occurred_at": "2026-11-22T17:39:41.875121Z",
+      "project_tags": [
+        "ai-tooling"
+      ],
+      "source_ids": [
+        "source:2026-11-22-pricing"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read dated message or project report. Journal maintenance did not independently rerun tests, source collection or external checks.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-22-security",
+      "text": "Assistant defensive review reported unchanged source heads and no matches in five targeted incremental mail searches. Managed execution identity, deployed enforcement and audit provenance remained unverified. No live test or change was reported; selective negative results do not establish account safety.",
+      "occurred_at": "2026-11-23T00:55:44Z",
+      "project_tags": [
+        "homelab",
+        "security-research"
+      ],
+      "source_ids": [
+        "source:2026-11-22-security"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read dated report; the timestamp is its reported mail-search cutoff, not a journal rerun.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-22-cobb",
+      "text": "Assistant local public-records monitoring did not establish the updated case status. The report recorded an HTTP 403 before the official search could be submitted, not evidence that status was unchanged. No record or account action occurred.",
+      "occurred_at": null,
+      "project_tags": [
+        "public-records",
+        "local-research"
+      ],
+      "source_ids": [
+        "source:2026-11-22-cobb"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read dated message or project report. Journal maintenance did not independently rerun tests, source collection or external checks.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Report identifies November 22 activity but no exact execution time; none fabricated."
+    },
+    {
+      "id": "claim:2026-11-22-surplus",
+      "text": "Assistant surplus screening found no newly verified alert-ready prospect. Live price, condition and accessories for the existing bench-equipment lead remained unverified; no outreach, bid or purchase was reported.",
+      "occurred_at": null,
+      "project_tags": [
+        "inventory",
+        "supplier-research"
+      ],
+      "source_ids": [
+        "source:2026-11-22-surplus"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read dated message or project report. Journal maintenance did not independently rerun tests, source collection or external checks.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Report identifies November 22 activity but no exact execution time; none fabricated."
+    }
+  ],
+  "open_threads": [],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "November 22 America/New_York: one dated saved-chat report, one dated dot-room update and five dated project reports. Targeted topic search, not a complete chat inventory.",
+    "complete_chat_coverage_claimed": false,
+    "limitations": [
+      "No dated direct user activity established in the sampled sources. Empty arrays mean nothing recorded, not that nothing occurred. Unrelated private content excluded.",
+      "Access v1 / dates: Activity November 22 05:00Z through November 23 05:00Z exclusive; retrieval November 23 UTC. The November 23 00:55Z review cutoff belongs to November 22 Eastern.",
+      "Access v1 / difficulty: Qualitatively moderate. Reconciled local dates, standalone versus integrated behavior, and reported versus verified conclusions. Duration not measured.",
+      "Access v1 / accessible: Private journal metadata, README, schema, validator and preceding entry; targeted saved-chat search and pricing context; recent dot-room update; bounded numerical, defensive, public-records and surplus reports.",
+      "Access v1 / friction: Topic search has a continuation and is not exhaustive date discovery. Room context was partial. Pricing context was truncated outside the complete target-day message. Project reports lack exact originating chat locators and most exact work times.",
+      "Access v1 / impact: No exhaustive coverage, direct user participation, accepted product policy or current deployment inferred. Existing discovery-method enum retained; actual contextual-tool methods documented here.",
+      "Access v1 / fallback: Used exact returned chat and room messages plus bounded report evidence; did not acquire a conversation corpus or rerun external checks.",
+      "Access v1 / proposal: Continue the established compact handoff proposal with exact chat/message link, local event time, prototype/commit status, verifier and deployment state. No access or integration change implemented."
+    ]
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-11-23T13:32:56.759Z",
+      "summary": "Initial provisional November 22 record of voxel meshing, Updates conflict fixtures and monitoring.",
+      "changed_ids": [
+        "journal:2026-11-22",
+        "source:2026-11-22-voxel",
+        "source:2026-11-22-visibility",
+        "source:2026-11-22-conflict",
+        "source:2026-11-22-pricing",
+        "source:2026-11-22-security",
+        "source:2026-11-22-cobb",
+        "source:2026-11-22-surplus",
+        "claim:2026-11-22-voxel",
+        "claim:2026-11-22-visibility",
+        "claim:2026-11-22-conflict",
+        "claim:2026-11-22-pricing",
+        "claim:2026-11-22-security",
+        "claim:2026-11-22-cobb",
+        "claim:2026-11-22-surplus"
+      ]
+    }
+  ]
+}

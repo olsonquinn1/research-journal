@@ -1,0 +1,297 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-11-24",
+  "date": "2026-11-24",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-11-25T13:17:32.993Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "Sampled work shows assistant-led source verification, numerical experiments, implementation and report planning. This is an interpretation of the sample, not Quinn's feelings or direct activity.",
+    "source_ids": [
+      "source:2026-11-24-photo",
+      "source:2026-11-24-rng",
+      "source:2026-11-24-regrowth",
+      "source:2026-11-24-portfolio",
+      "source:2026-11-24-deck",
+      "source:2026-11-24-sensing",
+      "source:2026-11-24-security"
+    ]
+  },
+  "project_tags": [
+    "historical-archives",
+    "provenance",
+    "moon-sweepers",
+    "physicssim",
+    "specimen-jar",
+    "numerical-verification",
+    "portfolio",
+    "research-governance",
+    "sensing",
+    "research-discovery",
+    "homelab",
+    "security-research"
+  ],
+  "sources": [
+    {
+      "id": "source:2026-11-24-photo",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_4d94162ce1d08191a617bcf9220ba358",
+      "url": null,
+      "locator_limitation": "Exact dot-room message reference returned; no HTTPS message permalink available."
+    },
+    {
+      "id": "source:2026-11-24-rng",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_5fe749e77bf081918346ce9580bd19d9",
+      "url": null,
+      "locator_limitation": "Exact dot-room message reference returned; no HTTPS message permalink available."
+    },
+    {
+      "id": "source:2026-11-24-regrowth",
+      "chat_title": "Coupled regrowth experiment, November 24 evening (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated project evidence relayed by the coordinating assistant; originating chat/message locator unavailable."
+    },
+    {
+      "id": "source:2026-11-24-portfolio",
+      "chat_title": "Portfolio maintenance — 2026-11-24 (repository record, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": "https://github.com/olsonquinn1/quinn-portfolio/commit/17f7e45c6b9155a6447055158dde717ac56a73cf",
+      "locator_limitation": "Public or repository source locator available; originating chat and message IDs not available."
+    },
+    {
+      "id": "source:2026-11-24-deck",
+      "chat_title": "MEADOWORB evidence-table handoff, November 24 (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated project evidence relayed by the coordinating assistant; originating chat/message locator unavailable."
+    },
+    {
+      "id": "source:2026-11-24-sensing",
+      "chat_title": "KSU Computing Showcase, Fall 2026 draft program (public source, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": "https://campus.kennesaw.edu/colleges-departments/ccse/events/computing-showcase/fa26-cday-program.php",
+      "locator_limitation": "Public or repository source locator available; originating chat and message IDs not available."
+    },
+    {
+      "id": "source:2026-11-24-security",
+      "chat_title": "Bounded HomeLab defensive review, nominal 2026-11-25 01:00 UTC (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated project evidence relayed by the coordinating assistant; originating chat/message locator unavailable."
+    }
+  ],
+  "activities": [],
+  "decisions": [],
+  "outcomes": [
+    {
+      "id": "claim:2026-11-24-photo",
+      "text": "Assistant located a photograph of the St. James Hotel in a Davenport album published in 1890. The image shows the hotel signage on both sides of the corner. Publication year does not establish the photograph date. Family identifiers and private links are excluded.",
+      "occurred_at": "2026-11-24T07:47:12.853138Z",
+      "project_tags": [
+        "historical-archives",
+        "provenance"
+      ],
+      "source_ids": [
+        "source:2026-11-24-photo"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant evidence read or relayed. The journal did not repeat experiments or external checks.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical record only; no operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-24-rng",
+      "text": "Assistant shared a specimen built around addressable random draws, with pinned Random123 code and reference vectors, an OpenRAND preprint and a proposed worker-order shuffle test. No collected code was run; stable random draws alone do not establish deterministic replay.",
+      "occurred_at": "2026-11-24T08:17:03.165629Z",
+      "project_tags": [
+        "moon-sweepers",
+        "physicssim",
+        "specimen-jar"
+      ],
+      "source_ids": [
+        "source:2026-11-24-rng"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant evidence read or relayed. The journal did not repeat experiments or external checks.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical record only; no operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-24-regrowth",
+      "text": "Assistant synthetic regrowth fixtures reported stable event sets, random draws and states in all 32 staged, addressed trials. Immediate addressed trials changed eligibility and outputs despite stable draws for shared addresses; a staged shared stream changed draws first. The same-runtime rerun matched. These are fixture results, not game behavior, GPU verification or integration.",
+      "occurred_at": null,
+      "project_tags": [
+        "moon-sweepers",
+        "physicssim",
+        "numerical-verification"
+      ],
+      "source_ids": [
+        "source:2026-11-24-regrowth"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant evidence read or relayed. The journal did not repeat experiments or external checks.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical record only; no operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [
+        "claim:2026-11-24-rng"
+      ],
+      "timestamp_limitation": "Reported November 24 work; exact experiment execution time unavailable."
+    },
+    {
+      "id": "claim:2026-11-24-portfolio",
+      "text": "Assistant maintenance changed the calculator's simulated reports to retain totals instead of unused per-trial samples. Fixture records report zero sample appends with unchanged outputs and random-draw counts. GitHub source commit and private dev branch placement were verified; browser checks could not launch and performance was not independently measured.",
+      "occurred_at": "2026-11-24T20:39:56Z",
+      "project_tags": [
+        "portfolio",
+        "numerical-verification"
+      ],
+      "source_ids": [
+        "source:2026-11-24-portfolio"
+      ],
+      "evidence_class": "independently_verified",
+      "verification_note": "Verified commit metadata, changed files and private development branch in GitHub. Tests are attributed to the maintenance record, not journal reruns.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical record only; no operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-24-deck",
+      "text": "Assistant-only companion-report planning proposed a timestamped evidence table. No game or companion deck change was reported.",
+      "occurred_at": "2026-11-24T19:40:00Z",
+      "project_tags": [
+        "moon-sweepers",
+        "research-governance"
+      ],
+      "source_ids": [
+        "source:2026-11-24-deck"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Coordinating assistant supplied minute-level handoff timestamp; displayed seconds are not measured.",
+      "stage": "proposal",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical record only; no operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-24-sensing",
+      "text": "Assistant background research identified two sensing references: mapping contours to points with hidden-region completion as a proposed extension, and simulated active-viewpoint selection under occlusion. This was contextual research, not attendance, user participation or hardware validation.",
+      "occurred_at": "2026-11-25T01:48:00Z",
+      "project_tags": [
+        "sensing",
+        "research-discovery"
+      ],
+      "source_ids": [
+        "source:2026-11-24-sensing"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Coordinating assistant supplied minute-level handoff timestamp; displayed seconds are not measured.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical record only; no operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-24-security",
+      "text": "Assistant defensive review was reported to find unchanged default source heads and no new result in bounded mail filters. Deployed behavior was not tested and account assurance is not inferred.",
+      "occurred_at": "2026-11-25T00:57:58Z",
+      "project_tags": [
+        "homelab",
+        "security-research"
+      ],
+      "source_ids": [
+        "source:2026-11-24-security"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Dated assistant evidence read or relayed. The journal did not repeat experiments or external checks.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical record only; no operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "open_threads": [],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "November 24 Eastern: two room updates, one connector-verified private development commit and four bounded contextual handoffs. No additional dated saved chat established through targeted search; coverage is partial.",
+    "complete_chat_coverage_claimed": false,
+    "limitations": [
+      "No direct user activity established in the sample. Personal finances and unrelated private details omitted.",
+      "Access v1 / dates: Activity November 24 05:00Z through November 25 05:00Z exclusive; retrieved November 25 UTC. Early-UTC review and sensing handoff are in scope; later November 25 specimens and archive updates are not.",
+      "Access v1 / difficulty: Qualitatively moderate; activity timezone and assistant-versus-user provenance required reconciliation. Duration not measured.",
+      "Access v1 / accessible: Private journal schema, validator, README and prior files; room context; saved-chat topic search; portfolio branch, commit and maintenance record; bounded dated handoffs.",
+      "Access v1 / friction: Room context was partial, topic discovery carried continuation without a complete date inventory, and no usable execution environment was available to reread original scratch evidence or run Python.",
+      "Access v1 / impact: Reported results remain distinct from verified source changes. No deployment, hardware result or complete chat inventory inferred. Existing discovery-method enum retained.",
+      "Access v1 / fallback: Used dated handoffs and exact connector references. Validated against the repository schema and semantic constraints in memory, with Markdown generation cross-checked against exact previous output. No raw corpus was acquired.",
+      "Access v1 / proposal: Continue the compact per-project handoff convention with exact locator, local event time, source/prototype status, verifier and deployment status. No new access or integration implemented."
+    ]
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-11-25T13:17:32.993Z",
+      "summary": "Initial provisional November 24 record of archival evidence, addressed RNG, bounded research and portfolio maintenance.",
+      "changed_ids": [
+        "journal:2026-11-24",
+        "source:2026-11-24-photo",
+        "source:2026-11-24-rng",
+        "source:2026-11-24-regrowth",
+        "source:2026-11-24-portfolio",
+        "source:2026-11-24-deck",
+        "source:2026-11-24-sensing",
+        "source:2026-11-24-security",
+        "claim:2026-11-24-photo",
+        "claim:2026-11-24-rng",
+        "claim:2026-11-24-regrowth",
+        "claim:2026-11-24-portfolio",
+        "claim:2026-11-24-deck",
+        "claim:2026-11-24-sensing",
+        "claim:2026-11-24-security"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,698 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-11-25",
+  "date": "2026-11-25",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-11-26T13:27:36.537Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "Quinn's sampled work mixed operational troubleshooting and workspace organization with exploratory simulation questions. Dot and native assistants separately contributed technical research, staged tests and reported follow-through. This is an interpretation of sampled evidence, not a complete account.",
+    "source_ids": [
+      "source:2026-11-25-terms",
+      "source:2026-11-25-brief",
+      "source:2026-11-25-takeout",
+      "source:2026-11-25-diagnose",
+      "source:2026-11-25-restored",
+      "source:2026-11-25-mcp",
+      "source:2026-11-25-repo-move",
+      "source:2026-11-25-repo-layout",
+      "source:2026-11-25-regrow-request",
+      "source:2026-11-25-regrow-result",
+      "source:2026-11-25-torus-request",
+      "source:2026-11-25-torus-result",
+      "source:2026-11-25-meadow-request",
+      "source:2026-11-25-meadow-result",
+      "source:2026-11-25-metering",
+      "source:2026-11-25-lot",
+      "source:2026-11-25-heat",
+      "source:2026-11-25-boundary",
+      "source:2026-11-25-specimen"
+    ]
+  },
+  "project_tags": [
+    "data-portability",
+    "research-governance",
+    "archive-sync",
+    "homelab",
+    "workspace",
+    "cellular-automata",
+    "specimen-jar",
+    "torus-relay",
+    "moon-sweepers",
+    "ai-tooling",
+    "inventory",
+    "copper-works",
+    "physicssim",
+    "numerical-verification"
+  ],
+  "sources": [
+    {
+      "id": "source:2026-11-25-terms",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_45214b18bbd48191a9bf9adcd3780f79",
+      "url": null,
+      "locator_limitation": "Exact dot-room message returned; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-25-brief",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_3fcbc38269588191bb4e160954d003fa",
+      "url": null,
+      "locator_limitation": "Exact dot-room message returned; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-25-takeout",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_2793b511fb2c8191ab005e275fe92f08",
+      "url": null,
+      "locator_limitation": "Exact dot-room message returned; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-25-diagnose",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_a9b54c67b2a481919c9177322124c543",
+      "url": null,
+      "locator_limitation": "Exact dot-room message returned; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-25-restored",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_31c69604798c8191ac7f4eb0c567cfce",
+      "url": null,
+      "locator_limitation": "Exact dot-room message returned; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-25-mcp",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_ed3706f00e248191925d57188cde09d1",
+      "url": null,
+      "locator_limitation": "Exact dot-room message returned; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-25-repo-move",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_0c32715b191c8191ba8bbff5bdd06288",
+      "url": null,
+      "locator_limitation": "Exact dot-room message returned; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-25-repo-layout",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_907da63714ac8191b18c03b6281bc292",
+      "url": null,
+      "locator_limitation": "Exact dot-room message returned; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-25-regrow-request",
+      "chat_title": "Explain Regrow 8 CPU",
+      "chat_id": "6b07468d-c338-83e9-acdc-39a87190f947",
+      "message_id": "080e4427-5386-4690-a6ed-383034f01c80",
+      "url": "https://chatgpt.com/c/6b07468d-c338-83e9-acdc-39a87190f947?messageId=080e4427-5386-4690-a6ed-383034f01c80",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-25-regrow-result",
+      "chat_title": "Explain Regrow 8 CPU",
+      "chat_id": "6b07468d-c338-83e9-acdc-39a87190f947",
+      "message_id": "2c762968-cd12-5fd8-b331-d4464cd03693",
+      "url": "https://chatgpt.com/c/6b07468d-c338-83e9-acdc-39a87190f947?messageId=2c762968-cd12-5fd8-b331-d4464cd03693",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-25-torus-request",
+      "chat_title": "Status update torus work",
+      "chat_id": "6b0757f9-c9bc-83ea-be98-668fbfeef2f5",
+      "message_id": "2fa53694-4d4e-41c0-bc47-3c29ae57857b",
+      "url": "https://chatgpt.com/c/6b0757f9-c9bc-83ea-be98-668fbfeef2f5?messageId=2fa53694-4d4e-41c0-bc47-3c29ae57857b",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-25-torus-result",
+      "chat_title": "Status update torus work",
+      "chat_id": "6b0757f9-c9bc-83ea-be98-668fbfeef2f5",
+      "message_id": "8d05d8e2-7da4-5397-b8ea-aca71b0d3cca",
+      "url": "https://chatgpt.com/c/6b0757f9-c9bc-83ea-be98-668fbfeef2f5?messageId=8d05d8e2-7da4-5397-b8ea-aca71b0d3cca",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-25-meadow-request",
+      "chat_title": "Discuss Moon Sweepers",
+      "chat_id": "6ae919eb-9810-83ea-86ca-12fa4cdf7b7b",
+      "message_id": "1c2f98ab-7618-4173-b787-8d3854d93e06",
+      "url": "https://chatgpt.com/c/6ae919eb-9810-83ea-86ca-12fa4cdf7b7b?messageId=1c2f98ab-7618-4173-b787-8d3854d93e06",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-25-meadow-result",
+      "chat_title": "Discuss Moon Sweepers",
+      "chat_id": "6ae919eb-9810-83ea-86ca-12fa4cdf7b7b",
+      "message_id": "68124558-85fd-578c-aa8d-a7ad2a4491c9",
+      "url": "https://chatgpt.com/c/6ae919eb-9810-83ea-86ca-12fa4cdf7b7b?messageId=68124558-85fd-578c-aa8d-a7ad2a4491c9",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-25-metering",
+      "chat_title": "Monitor pricing changes",
+      "chat_id": "6ac526b0-d84c-83ea-9e4b-a565987ffc6c",
+      "message_id": "44997996-757e-509b-808f-3f5e4eb0af72",
+      "url": "https://chatgpt.com/c/6ac526b0-d84c-83ea-9e4b-a565987ffc6c?messageId=44997996-757e-509b-808f-3f5e4eb0af72",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-25-lot",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_509ce982e6bc8191aebaeb9e0f10073a",
+      "url": null,
+      "locator_limitation": "Exact dot-room message returned; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-25-heat",
+      "chat_title": "November 25 PhysicsSim scratch: heat verification with two references (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated project report; originating chat/message locator unavailable."
+    },
+    {
+      "id": "source:2026-11-25-boundary",
+      "chat_title": "PhysicsSim scratch reference: boundary correctness at every RK stage (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated project report; originating chat/message locator unavailable."
+    },
+    {
+      "id": "source:2026-11-25-specimen",
+      "chat_title": "PhysicsSim: diagnose solver errors with a known answer (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated project report; originating chat/message locator unavailable."
+    }
+  ],
+  "activities": [
+    {
+      "id": "claim:2026-11-25-terms",
+      "text": "Quinn requested a short review of Google terms, Takeout, California considerations and vulnerability-reporting rules for the zero-trust workflow.",
+      "occurred_at": "2026-11-25T19:05:04.711304Z",
+      "project_tags": [
+        "data-portability",
+        "research-governance"
+      ],
+      "source_ids": [
+        "source:2026-11-25-terms"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": "Read the dated user message. Requested work and reported actions do not independently establish completion.",
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Historical request confined to the work described in the source; not a new root instruction.",
+        "source_ids": [
+          "source:2026-11-25-terms"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-25-diagnose",
+      "text": "Quinn reported starting Desktop Commander and asked Dot to use it for diagnostics.",
+      "occurred_at": "2026-11-25T20:44:34.647478Z",
+      "project_tags": [
+        "archive-sync",
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-11-25-diagnose"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": "Read the dated user message. Requested work and reported actions do not independently establish completion.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-25-repo-move",
+      "text": "Quinn reported moving repos formerly on the desktop into Desktop/Repos, now the shared workspace. Dot did not perform the migration.",
+      "occurred_at": "2026-11-25T23:55:23.109435Z",
+      "project_tags": [
+        "homelab",
+        "workspace"
+      ],
+      "source_ids": [
+        "source:2026-11-25-repo-move"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": "Read the dated user message. Requested work and reported actions do not independently establish completion.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-25-regrow-request",
+      "text": "Quinn asked to connect the Regrow-8 specimen to existing cellular automata work.",
+      "occurred_at": "2026-11-25T21:19:45.852000Z",
+      "project_tags": [
+        "cellular-automata",
+        "specimen-jar"
+      ],
+      "source_ids": [
+        "source:2026-11-25-regrow-request"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": "Read the dated user message. Requested work and reported actions do not independently establish completion.",
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Historical request confined to the work described in the source; not a new root instruction.",
+        "source_ids": [
+          "source:2026-11-25-regrow-request"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-25-torus-request",
+      "text": "Quinn asked the native assistant to run its proposed Torus pass on costs of prediction and communicating evidence before a council decision.",
+      "occurred_at": "2026-11-26T01:05:13.966000Z",
+      "project_tags": [
+        "torus-relay",
+        "research-governance"
+      ],
+      "source_ids": [
+        "source:2026-11-25-torus-request"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": "Read the dated user message. Requested work and reported actions do not independently establish completion.",
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Historical request confined to the work described in the source; not a new root instruction.",
+        "source_ids": [
+          "source:2026-11-25-torus-request"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-25-meadow-request",
+      "text": "Quinn requested a MEADOWORB status report.",
+      "occurred_at": "2026-11-26T04:33:36.626000Z",
+      "project_tags": [
+        "moon-sweepers"
+      ],
+      "source_ids": [
+        "source:2026-11-25-meadow-request"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": "Read the dated user message. Requested work and reported actions do not independently establish completion.",
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Historical request confined to the work described in the source; not a new root instruction.",
+        "source_ids": [
+          "source:2026-11-25-meadow-request"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "decisions": [
+    {
+      "id": "claim:2026-11-25-repo-layout",
+      "text": "Quinn clarified that C:/ws is mostly for agents and Desktop/Repos/e is Dot's folder within the shared workspace. This records layout, not new access permission.",
+      "occurred_at": "2026-11-25T23:57:13.536464Z",
+      "project_tags": [
+        "homelab",
+        "workspace"
+      ],
+      "source_ids": [
+        "source:2026-11-25-repo-layout"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": "Read the dated user message. Requested work and reported actions do not independently establish completion.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "claim:2026-11-25-brief",
+      "text": "Dot delivered a brief distinguishing operator-controlled data export, offline import approval, applicable terms and responsible reporting. No account settings, formal submission or claim filing were reported.",
+      "occurred_at": "2026-11-25T19:07:34.298970Z",
+      "project_tags": [
+        "data-portability",
+        "research-governance"
+      ],
+      "source_ids": [
+        "source:2026-11-25-brief"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read the dated assistant message or bounded project report. The journal did not repeat experiments, provision infrastructure or independently verify runs.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-25-takeout",
+      "text": "Dot provided the official Google Takeout procedure and recommended preserving encrypted originals before a separately approved import. Export initiation, delivery and download are unverified.",
+      "occurred_at": "2026-11-25T19:33:54.032327Z",
+      "project_tags": [
+        "data-portability",
+        "research-governance"
+      ],
+      "source_ids": [
+        "source:2026-11-25-takeout"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read the dated assistant message or bounded project report. The journal did not repeat experiments, provision infrastructure or independently verify runs.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-25-restored",
+      "text": "Dot reported restoring the Windows Archive Sync forward and verifying workstation loopback health and UI. A legacy startup launcher had occupied the port using a denied forwarding lane. The old shortcut and server access rules were unchanged, so recurrence at sign-in remains possible.",
+      "occurred_at": "2026-11-25T23:04:29.330193Z",
+      "project_tags": [
+        "archive-sync",
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-11-25-restored"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read the dated assistant message or bounded project report. The journal did not repeat experiments, provision infrastructure or independently verify runs.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-25-mcp",
+      "text": "Dot reported the active OpenAI Secure MCP tunnel logged 401 invalid_api_key. That is separate from Archive Sync and the earlier external probe's 429. The tunnel credential was not changed and recovery was not verified.",
+      "occurred_at": "2026-11-25T20:46:12.409164Z",
+      "project_tags": [
+        "archive-sync",
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-11-25-mcp"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read the dated assistant message or bounded project report. The journal did not repeat experiments, provision infrastructure or independently verify runs.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-25-regrow-result",
+      "text": "The native assistant reported a 31-cell Rule 90 crossover: wire repair preserved the pattern, but loss of live memory changed its subsequent state trajectory even with correct transitions. This is a native-chat report, not a root integration or independent journal reproduction.",
+      "occurred_at": "2026-11-25T21:23:19.278870Z",
+      "project_tags": [
+        "cellular-automata",
+        "specimen-jar"
+      ],
+      "source_ids": [
+        "source:2026-11-25-regrow-result"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read the dated assistant message or bounded project report. The journal did not repeat experiments, provision infrastructure or independently verify runs.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-25-torus-result",
+      "text": "The native assistant reported Mother Bear relay and council simulations in which routing conditions changed how much evidence arrived before a vote. It described private site publication as still in progress; deployed behavior and the numerical results were not verified by this journal.",
+      "occurred_at": "2026-11-26T01:15:42.685854Z",
+      "project_tags": [
+        "torus-relay",
+        "research-governance"
+      ],
+      "source_ids": [
+        "source:2026-11-25-torus-result"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read the dated assistant message or bounded project report. The journal did not repeat experiments, provision infrastructure or independently verify runs.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-25-meadow-result",
+      "text": "The native assistant summarized the previously documented harvesting and hauling loop and toy experiment. This was a status report about earlier work, not new validation, gameplay feedback or deployment on November 25.",
+      "occurred_at": "2026-11-26T04:34:00.918931Z",
+      "project_tags": [
+        "moon-sweepers"
+      ],
+      "source_ids": [
+        "source:2026-11-25-meadow-result"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read the dated assistant message or bounded project report. The journal did not repeat experiments, provision infrastructure or independently verify runs.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-25-metering",
+      "text": "Native monitor reported GitHub Copilot cloud sandbox metering had started. This is a service-terms report, not an observed personal charge or account action.",
+      "occurred_at": "2026-11-25T18:15:58.486121Z",
+      "project_tags": [
+        "ai-tooling"
+      ],
+      "source_ids": [
+        "source:2026-11-25-metering"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read the dated assistant message or bounded project report. The journal did not repeat experiments, provision infrastructure or independently verify runs.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-25-lot",
+      "text": "Dot checked a KSU surplus bench-equipment listing and recommended inspection because the condition, probes and accessories were unconfirmed. No bid, purchase or seller outreach occurred.",
+      "occurred_at": "2026-11-25T15:16:23.281165Z",
+      "project_tags": [
+        "inventory",
+        "copper-works"
+      ],
+      "source_ids": [
+        "source:2026-11-25-lot"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read the dated assistant message or bounded project report. The journal did not repeat experiments, provision infrastructure or independently verify runs.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-25-heat",
+      "text": "Standalone CPU heat fixtures reported approximately second-order spatial and temporal refinement against separate continuum and semidiscrete oracles. The continuum comparison masked temporal improvement at fixed grid, and the wrong-source-sign control failed to converge. No canonical solver or GPU was verified.",
+      "occurred_at": null,
+      "project_tags": [
+        "physicssim",
+        "numerical-verification"
+      ],
+      "source_ids": [
+        "source:2026-11-25-heat"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read the dated assistant message or bounded project report. The journal did not repeat experiments, provision infrastructure or independently verify runs.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Dated report identifies November 25 activity but does not give an exact execution timestamp."
+    },
+    {
+      "id": "claim:2026-11-25-boundary",
+      "text": "A second standalone CPU fixture reported near-second-order interior convergence with correct midpoint boundary data and near-first-order with stale midpoint data, despite both variants having exact final boundary values. No canonical changes, GPU result or integration was reported.",
+      "occurred_at": null,
+      "project_tags": [
+        "physicssim",
+        "numerical-verification"
+      ],
+      "source_ids": [
+        "source:2026-11-25-boundary"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read the dated assistant message or bounded project report. The journal did not repeat experiments, provision infrastructure or independently verify runs.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Dated report identifies November 25 activity but does not give an exact execution timestamp."
+    },
+    {
+      "id": "claim:2026-11-25-specimen",
+      "text": "Assistant collected a passive manufactured-solutions reading specimen, separating code verification from physical-model validation. Downloaded source was not executed; the standalone fixtures were separately authored.",
+      "occurred_at": null,
+      "project_tags": [
+        "physicssim",
+        "specimen-jar"
+      ],
+      "source_ids": [
+        "source:2026-11-25-specimen"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Read the dated assistant message or bounded project report. The journal did not repeat experiments, provision infrastructure or independently verify runs.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_requested",
+        "scope": "Historical journal record only; no new operational authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Dated report identifies November 25 activity but does not give an exact execution timestamp."
+    }
+  ],
+  "open_threads": [],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "November 25 America/New_York: dated dot-room conversations, four date-confirmed native chats and three bounded PhysicsSim reports. This remains partial coverage.",
+    "complete_chat_coverage_claimed": false,
+    "limitations": [
+      "Unrelated personal information, raw logs, secrets and finance were excluded. Native-chat directions are historical evidence rather than new root tasks.",
+      "Access v1 / dates: Activity November 25 05:00Z through November 26 05:00Z exclusive; retrieval November 26 UTC. Torus and MEADOWORB discussion after UTC midnight is in scope; later November 26 messages were not included.",
+      "Access v1 / difficulty: Qualitatively moderate. The day boundary and source attribution required reconciliation; duration not measured.",
+      "Access v1 / accessible: Private journal and prior entry; bounded dot-room history and keyword search; native saved-chat context; dated PhysicsSim collection and experiment reports.",
+      "Access v1 / friction: Recent room context was partial, prompting date-filtered targeted queries. Topic discovery was not a complete date inventory. Project reports lacked originating chat locators and execution timestamps.",
+      "Access v1 / impact: No complete chat coverage, Takeout completion, renewed Secure MCP reachability or current native-site deployment inferred. Existing discovery-method enum retained.",
+      "Access v1 / fallback: Linked exact returned native messages and used date-filtered room references; used bounded experiment reports without repeating them or acquiring an archive.",
+      "Access v1 / proposal: Continue compact handoffs that record exact chat locator, local event time, observed verification and deployment state. No integration or permission change implemented."
+    ]
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-11-26T13:27:36.537Z",
+      "summary": "Initial provisional November 25 record of user research, Archive Sync diagnostics and independent assistant verification fixtures.",
+      "changed_ids": [
+        "journal:2026-11-25",
+        "source:2026-11-25-terms",
+        "source:2026-11-25-brief",
+        "source:2026-11-25-takeout",
+        "source:2026-11-25-diagnose",
+        "source:2026-11-25-restored",
+        "source:2026-11-25-mcp",
+        "source:2026-11-25-repo-move",
+        "source:2026-11-25-repo-layout",
+        "source:2026-11-25-regrow-request",
+        "source:2026-11-25-regrow-result",
+        "source:2026-11-25-torus-request",
+        "source:2026-11-25-torus-result",
+        "source:2026-11-25-meadow-request",
+        "source:2026-11-25-meadow-result",
+        "source:2026-11-25-metering",
+        "source:2026-11-25-lot",
+        "source:2026-11-25-heat",
+        "source:2026-11-25-boundary",
+        "source:2026-11-25-specimen",
+        "claim:2026-11-25-terms",
+        "claim:2026-11-25-diagnose",
+        "claim:2026-11-25-repo-move",
+        "claim:2026-11-25-regrow-request",
+        "claim:2026-11-25-torus-request",
+        "claim:2026-11-25-meadow-request",
+        "claim:2026-11-25-repo-layout",
+        "claim:2026-11-25-brief",
+        "claim:2026-11-25-takeout",
+        "claim:2026-11-25-restored",
+        "claim:2026-11-25-mcp",
+        "claim:2026-11-25-regrow-result",
+        "claim:2026-11-25-torus-result",
+        "claim:2026-11-25-meadow-result",
+        "claim:2026-11-25-metering",
+        "claim:2026-11-25-lot",
+        "claim:2026-11-25-heat",
+        "claim:2026-11-25-boundary",
+        "claim:2026-11-25-specimen"
+      ]
+    }
+  ]
+}

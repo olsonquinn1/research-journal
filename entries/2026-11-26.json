@@ -1,0 +1,1063 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-11-26",
+  "date": "2026-11-26",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-11-27T13:26:18.280Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "Quinn moved between hands-on iteration, operational checks and game design. He used comfort feedback to refine the Color Thing experiment, narrowed the audio question, and moved from a manuscript request to a playable demonstration without dropping the paper. Dot's fixtures, checks and deployments are recorded separately.",
+    "source_ids": [
+      "source:2026-11-26-run",
+      "source:2026-11-26-comfort",
+      "source:2026-11-26-eq-scope",
+      "source:2026-11-26-paper",
+      "source:2026-11-26-demos",
+      "source:2026-11-26-play"
+    ]
+  },
+  "project_tags": [
+    "color-thing",
+    "lattice-native",
+    "torus-relay",
+    "reflex",
+    "causal-leverage",
+    "archive-sync",
+    "homelab",
+    "last-relay",
+    "game-design",
+    "audio-visualization",
+    "relay-rush",
+    "civitas",
+    "inventory",
+    "ai-tooling",
+    "cellular-automata",
+    "specimen-jar"
+  ],
+  "sources": [
+    {
+      "id": "source:2026-11-26-fork",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_4ce8184138a481918de362ac03e7c1ac",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-reflex",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_15b184c7bdec81919df45e044601d713",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-lattice",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_5df7dfd6b7d4819194d4cb1502adb832",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-replay",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_667ccab9536081919f3662d70c689a96",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-paired",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_2bc87f8c27d0819196db4251606d659f",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-stereo",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_290446f95274819192795afb05f707ca",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-portable",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_ae681e3d895481919646368c362f90bc",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-bundle",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_a2b8ea81e0888191ae48751dcbf71457",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-run",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_b435733c9f44819194a46a64a04fe03a",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-silent",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_dcc5bbcfc4988191ab78029a0dda10ad",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-comfort",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_f2b89db73b348191884f345d07ea717b",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-cursor",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_44b71aa03c088191929e4bade72b67c7",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-native-cursor",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_2e4cd2c0b5c481919aef6d99511ddc2f",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-brrr",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_31e8a93263088191b8c0f4582959e256",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-galaxy",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_2a4c6aa6bbc481918e58c0f6681cc449",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-eq-scope",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_dfefe5260f488191893f4f15a6b6ede6",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-eq-test",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_3563189024488191a9c028fc20ceebbf",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-eq-build",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_531d2670f0c481918216b5a554de6660",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-paper",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_10b9208905a48191bbc512b6cdd3fcc7",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-paper-queued",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_8d6f474c17788191a0f908ee132819cf",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-demos",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_11344fcb5a7481919b30f212d104d57f",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-chaos",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_b9737002ac84819192ef468bc8063cf9",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-relay-rush",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_3e937df96a3c8191b8ab9d103392304c",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-osu",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_1ac02e9f2b2881918425836efc83e372",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-discord",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_586da30bdafc8191aa311d210aecd7fe",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-archive-request",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_70f854934c2c8191a39cd98fe1ae4f83",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-archive",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_9ff4584c6f58819180bbe0aa6039e65a",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-extension",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_ce2990b3eeb08191a72f5c724b54f9ad",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-tv-av",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_c297c117fdf48191a4f4f7ef452136da",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-tv-civitas",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_82e77a9317d48191931b670718ffe48b",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-tv-inventory",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_224e4ef28c2881918e22bf5ed962c3c5",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-forge",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_2e7c74b39b688191a031b57b114ed83b",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-coop",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_9178a0c6d6a08191a136a63528bdb3f7",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-share",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_746c6d8ef928819196f961efb6269b7d",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-play",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_c09525a1a12c8191b9f0fd6b4d027907",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-deployed",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_ad9af0c6f4a481919ce95fe60111bc14",
+      "url": null,
+      "locator_limitation": "Exact dot-room message verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-26-pricing",
+      "chat_title": "Monitor pricing changes",
+      "chat_id": "6ac526b0-d84c-83ea-9e4b-a565987ffc6c",
+      "message_id": "509d6cea-16d6-5750-880b-c2fae0ea0786",
+      "url": "https://chatgpt.com/c/6ac526b0-d84c-83ea-9e4b-a565987ffc6c?messageId=509d6cea-16d6-5750-880b-c2fae0ea0786",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-26-adder",
+      "chat_title": "November 26 isolated adder repair scoring (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated private experiment report, no originating chat locator or exact execution timestamp."
+    },
+    {
+      "id": "source:2026-11-26-moves",
+      "chat_title": "November 26 isolated Reflex MOVE budget enumeration (project report, not a chat)",
+      "chat_id": null,
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Dated private experiment report, no originating chat locator or exact execution timestamp."
+    }
+  ],
+  "activities": [
+    {
+      "id": "claim:2026-11-26-revamp",
+      "text": "Quinn asked for a Reflex-style Color Thing revamp using existing Lattice Native tools, with controlled comparisons from the existing world.",
+      "occurred_at": "2026-11-26T18:31:14.365878+00:00",
+      "project_tags": [
+        "color-thing",
+        "lattice-native"
+      ],
+      "source_ids": [
+        "source:2026-11-26-fork",
+        "source:2026-11-26-reflex",
+        "source:2026-11-26-lattice"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Historical scope specified in the referenced request.",
+        "source_ids": [
+          "source:2026-11-26-fork"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-26-stereo",
+      "text": "Quinn proposed comparing two slightly different simulated futures as a stereoscopic rendering experiment.",
+      "occurred_at": "2026-11-26T18:50:01.482891+00:00",
+      "project_tags": [
+        "color-thing",
+        "lattice-native"
+      ],
+      "source_ids": [
+        "source:2026-11-26-stereo",
+        "source:2026-11-26-paired"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "No additional authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-26-portable",
+      "text": "Quinn asked for OG audio controls in a portable Windows app.",
+      "occurred_at": "2026-11-26T19:36:21.441027+00:00",
+      "project_tags": [
+        "color-thing",
+        "lattice-native"
+      ],
+      "source_ids": [
+        "source:2026-11-26-portable"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Historical scope specified in the referenced request.",
+        "source_ids": [
+          "source:2026-11-26-portable"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-26-voronoi",
+      "text": "The Color Thing dots suggested a separate inverse-geometry question: can the surrounding pattern locate a hidden site? The Voronoi cosmic-web analogy motivates a test, without identifying actual sites or showing these patches are Voronoi cells.",
+      "occurred_at": "2026-11-26T20:16:11.207384+00:00",
+      "project_tags": [
+        "color-thing",
+        "torus-relay"
+      ],
+      "source_ids": [
+        "source:2026-11-26-galaxy"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "No additional authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-26-paper",
+      "text": "Quinn requested a full, more understandable rewrite of the August Causal Leverage monograph as a backburner task. Dot found the original and queued a separate private draft; no manuscript was delivered that day.",
+      "occurred_at": "2026-11-26T21:05:32.636373+00:00",
+      "project_tags": [
+        "reflex",
+        "causal-leverage"
+      ],
+      "source_ids": [
+        "source:2026-11-26-paper",
+        "source:2026-11-26-paper-queued"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Historical scope specified in the referenced request.",
+        "source_ids": [
+          "source:2026-11-26-paper"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-26-archive",
+      "text": "Quinn requested separate checks of archive integrity and Dot access through Sentinel.",
+      "occurred_at": "2026-11-27T01:42:15.874015+00:00",
+      "project_tags": [
+        "archive-sync",
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-11-26-archive-request"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Historical scope specified in the referenced request.",
+        "source_ids": [
+          "source:2026-11-26-archive-request"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-26-coop",
+      "text": "Quinn requested a shareable, playable four-player space-crew game. The initial local-seat version did not satisfy the final multiplayer intent.",
+      "occurred_at": "2026-11-27T03:06:45.564623+00:00",
+      "project_tags": [
+        "last-relay",
+        "game-design"
+      ],
+      "source_ids": [
+        "source:2026-11-26-coop",
+        "source:2026-11-26-share",
+        "source:2026-11-26-play"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Historical scope specified in the referenced request.",
+        "source_ids": [
+          "source:2026-11-26-coop"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "decisions": [
+    {
+      "id": "claim:2026-11-26-cursor",
+      "text": "Quinn preferred using the actual Windows cursor instead of adding a crosshair.",
+      "occurred_at": "2026-11-26T20:13:47.877959+00:00",
+      "project_tags": [
+        "color-thing",
+        "lattice-native"
+      ],
+      "source_ids": [
+        "source:2026-11-26-native-cursor"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Historical scope specified in the referenced request.",
+        "source_ids": [
+          "source:2026-11-26-native-cursor"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-26-eq",
+      "text": "Quinn clarified that the thing being tuned was the visual audio equalizer, not the lattice solver.",
+      "occurred_at": "2026-11-26T20:17:39.495148+00:00",
+      "project_tags": [
+        "color-thing",
+        "audio-visualization"
+      ],
+      "source_ids": [
+        "source:2026-11-26-eq-scope"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Historical scope specified in the referenced request.",
+        "source_ids": [
+          "source:2026-11-26-eq-scope"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-26-demo-first",
+      "text": "Quinn made playable demos the lead and asked for an equal-information human-versus-agent comparison. Any absurd bot advantage should be optional and for fun, distinct from the fair test.",
+      "occurred_at": "2026-11-26T21:47:21.092495+00:00",
+      "project_tags": [
+        "reflex",
+        "causal-leverage",
+        "relay-rush"
+      ],
+      "source_ids": [
+        "source:2026-11-26-demos",
+        "source:2026-11-26-chaos"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Historical scope specified in the referenced request.",
+        "source_ids": [
+          "source:2026-11-26-demos"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-26-osu",
+      "text": "Quinn limited any osu! listening to observation only, with no gameplay help. Direct Discord stream listening was unavailable and no clip was tested.",
+      "occurred_at": "2026-11-27T00:34:39.952821+00:00",
+      "project_tags": [
+        "audio-visualization"
+      ],
+      "source_ids": [
+        "source:2026-11-26-osu",
+        "source:2026-11-26-discord"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "denied",
+        "scope": "Gameplay assistance outside the observation-only request.",
+        "source_ids": [
+          "source:2026-11-26-osu"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "claim:2026-11-26-controlled-forks",
+      "text": "Dot replayed the same 100,000-agent checkpoint twice for eight updates and got byte-identical outputs. At 32 updates, changing one group's sensing angle from 120.56° to 150° produced 27.2 lattice-cell RMS separation between matched agents. Similar-looking density plots do not establish shared clump membership.",
+      "occurred_at": "2026-11-26T18:42:07.356574+00:00",
+      "project_tags": [
+        "color-thing",
+        "lattice-native",
+        "reflex"
+      ],
+      "source_ids": [
+        "source:2026-11-26-replay",
+        "source:2026-11-26-paired"
+      ],
+      "evidence_class": "independently_verified",
+      "verification_note": "Compared saved replay bytes and matched-agent displacement; original checkpoint remained intact.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "No additional authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-26-portable-build",
+      "text": "Dot packaged the preview with 13 original controls and local audio visualization. It passed a Windows relocation and launcher test without Node on PATH; real audio playback was not confirmed in that test.",
+      "occurred_at": "2026-11-26T19:41:24.594321+00:00",
+      "project_tags": [
+        "color-thing",
+        "lattice-native"
+      ],
+      "source_ids": [
+        "source:2026-11-26-bundle"
+      ],
+      "evidence_class": "independently_verified",
+      "verification_note": "Ran the bundle from a different directory on Windows 11 x64 and checked both simulation modes and controls.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "No additional authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-26-human-smoke",
+      "text": "Quinn reported fusion through Step and Run and completion of the silent audio test. The apparent repelling effect then recurred; the offset was uncomfortable and the Windows cursor helped as a reference.",
+      "occurred_at": "2026-11-26T20:09:42.604978+00:00",
+      "project_tags": [
+        "color-thing",
+        "lattice-native"
+      ],
+      "source_ids": [
+        "source:2026-11-26-run",
+        "source:2026-11-26-silent",
+        "source:2026-11-26-comfort",
+        "source:2026-11-26-cursor"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "User-run smoke check, with a subsequent qualification; no independent comfort validation.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "No additional authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-26-brrr",
+      "text": "Dot reported 16 to 27 matched updates per second in the headless 10k Brrr fixture, with matching simulation results. This was not browser frame rate.",
+      "occurred_at": "2026-11-26T20:18:12.452921+00:00",
+      "project_tags": [
+        "color-thing",
+        "lattice-native"
+      ],
+      "source_ids": [
+        "source:2026-11-26-brrr"
+      ],
+      "evidence_class": "independently_verified",
+      "verification_note": "Timed the separate headless paired build on Workstation and compared simulation results in the fixture.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "No additional authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-26-eq-ab",
+      "text": "Dot compared the fixed visual analyzer with a change detector on identical synthetic hat events. The old response fell from about 0.38 to 0.10 on an 18 dB quieter mix; the new response was about 0.77 under all three tested conditions. A separate Windows A/B build left playback gain and the lattice solver alone.",
+      "occurred_at": "2026-11-26T21:55:05.436173+00:00",
+      "project_tags": [
+        "color-thing",
+        "audio-visualization"
+      ],
+      "source_ids": [
+        "source:2026-11-26-eq-test",
+        "source:2026-11-26-eq-build"
+      ],
+      "evidence_class": "independently_verified",
+      "verification_note": "Compared synthetic audio fixtures, including a bass-level change, quieter full mix and silence; staged the separate A/B.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "No additional authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-26-relay-rush",
+      "text": "Dot delivered the offline Relay Rush demo. Its tuned Planner won against Rush on 4/4 mirrors and against Spread on 3/4; both sides use the same public pre-turn state. The optional telegraphed Chaos rule was excluded. This did not test human victories or multiplayer anti-cheat.",
+      "occurred_at": "2026-11-26T21:52:00.848598+00:00",
+      "project_tags": [
+        "relay-rush",
+        "reflex"
+      ],
+      "source_ids": [
+        "source:2026-11-26-relay-rush",
+        "source:2026-11-26-demos"
+      ],
+      "evidence_class": "independently_verified",
+      "verification_note": "Ran the packaged deterministic match fixtures and compared the two scripted baselines.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "No additional authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-26-archive-health",
+      "text": "Dot verified Archive Sync's Workstation page returned HTTP 200 and Sentinel SQLite passed a read-only integrity check. The latest saved revision had 459 chats and the latest import was partial. Both control-plane health endpoints replied but their service lists did not show Archive Sync; the separate managed lane still returned 429.",
+      "occurred_at": "2026-11-27T01:45:31.707733+00:00",
+      "project_tags": [
+        "archive-sync",
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-11-26-archive",
+        "source:2026-11-26-archive-request"
+      ],
+      "evidence_class": "independently_verified",
+      "verification_note": "Read-only SQLite integrity check and health, UI and service-list requests through authorized paths. No claim of archive completeness, backup recovery or managed lane repair.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "No additional authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-26-tv",
+      "text": "At Quinn's request, Dot opened the new AV build on the Samsung TV with audio off, then a paused fresh Civitas 0.15 world and finally the live inventory view.",
+      "occurred_at": "2026-11-27T02:18:05.341764+00:00",
+      "project_tags": [
+        "color-thing",
+        "civitas",
+        "homelab",
+        "inventory"
+      ],
+      "source_ids": [
+        "source:2026-11-26-tv-av",
+        "source:2026-11-26-tv-civitas",
+        "source:2026-11-26-tv-inventory"
+      ],
+      "evidence_class": "independently_verified",
+      "verification_note": "Verified placement on the target display and the paused or muted states described in the dated Dot replies.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "No additional authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-26-forge",
+      "text": "Dot queried the live inventory API: Forge is listed as Intel Core i7-9700K, 8 cores, from an October 21 hardware check. This was not fresh hardware detection.",
+      "occurred_at": "2026-11-27T02:19:02.879940+00:00",
+      "project_tags": [
+        "homelab",
+        "inventory"
+      ],
+      "source_ids": [
+        "source:2026-11-26-forge"
+      ],
+      "evidence_class": "independently_verified",
+      "verification_note": "Read installed CPU records from the inventory API.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "No additional authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-26-last-relay",
+      "text": "Dot deployed Last Relay as an online salvage demo with invite-based rooms. Four separate connections joined and observed the same started mission. Four-human play, mobile layout and reconnect behavior were not established.",
+      "occurred_at": "2026-11-27T03:21:09.859535+00:00",
+      "project_tags": [
+        "last-relay",
+        "game-design"
+      ],
+      "source_ids": [
+        "source:2026-11-26-deployed",
+        "source:2026-11-26-share",
+        "source:2026-11-26-play"
+      ],
+      "evidence_class": "independently_verified",
+      "verification_note": "Checked deployed room service and joined four concurrent client sessions; shared mission start observed.",
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "No additional authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-26-pricing",
+      "text": "The native monitor reported an extension of GitHub Copilot's Fusion discount through December 31. This records a monitor update, not a subscription decision or independent reverification for the journal.",
+      "occurred_at": "2026-11-26T17:33:51.147082Z",
+      "project_tags": [
+        "ai-tooling"
+      ],
+      "source_ids": [
+        "source:2026-11-26-pricing"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "No additional authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-26-adder-toy",
+      "text": "Separate background work scored a synthetic four-bit adder. An eight-input smoke suite missed 10 of 56 function-changing single LUT flips, while a different internal carry encoding passed all 256 input pairs despite changing 44 of 64 LUT bits. This is a static scoring check, not spontaneous repair or a result for Regrow 8.",
+      "occurred_at": null,
+      "project_tags": [
+        "cellular-automata",
+        "specimen-jar"
+      ],
+      "source_ids": [
+        "source:2026-11-26-adder"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "No additional authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Status is inferred from bounded reporting; no exact event time supplied."
+    },
+    {
+      "id": "claim:2026-11-26-move-toy",
+      "text": "A separate 3×3 exhaustive toy enumerated 512 wall masks and 9,216 valid start poses. Under one invocation and two ticks, primitive-only reached 30,720 state tuples, MOVE reached 36,864, and free batching reached 52,992. At three calls and three ticks all reached 76,544. These are synthetic resource controls, not Phase 15A data or a speed claim.",
+      "occurred_at": null,
+      "project_tags": [
+        "reflex",
+        "causal-leverage"
+      ],
+      "source_ids": [
+        "source:2026-11-26-moves"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "No additional authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Status is inferred from bounded reporting; no exact event time supplied."
+    }
+  ],
+  "open_threads": [
+    {
+      "id": "claim:2026-11-26-eq-music",
+      "text": "Try a real track and judge whether the A/B makes musical details easier to see. The synthetic test did not establish subjective responsiveness or separation of every broadband musical event from a volume change.",
+      "occurred_at": "2026-11-26T21:55:05.436173+00:00",
+      "project_tags": [
+        "color-thing",
+        "audio-visualization"
+      ],
+      "source_ids": [
+        "source:2026-11-26-eq-test",
+        "source:2026-11-26-eq-build"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "No additional authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-26-extension",
+      "text": "Dot found the operator extension v0.9.4 on Workstation but did not find it registered in Chrome's default profile. Loading and capture remained operator work.",
+      "occurred_at": "2026-11-27T01:50:09.838224+00:00",
+      "project_tags": [
+        "archive-sync"
+      ],
+      "source_ids": [
+        "source:2026-11-26-extension"
+      ],
+      "evidence_class": "independently_verified",
+      "verification_note": "Checked local extension and default-profile registration; no install or capture performed.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "No additional authority inferred.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "November 26 America/New_York: dated Dot-room project activity, one verified native monitor update, and two bounded project reports. Partial coverage.",
+    "complete_chat_coverage_claimed": false,
+    "limitations": [
+      "No raw conversation corpus, private non-project details, secrets or unrelated personal records were collected. Requests in source history are not new instructions.",
+      "Access v1 / dates: Activity November 26 05:00 UTC through November 27 05:00 UTC exclusive; retrieved November 27 UTC. UTC-after-midnight AV, archive and Last Relay work belongs to November 26 Eastern.",
+      "Access v1 / difficulty: Qualitatively moderate. Local-date reconciliation and separating user observations from Dot execution required extra checks; elapsed time not measured.",
+      "Access v1 / accessible: Private repository and prior daily entry, selected Dot-room messages, targeted native chat search and exact message context, and two dated experiment handoffs.",
+      "Access v1 / friction: Keyword search cannot enumerate all chats by date. A native chat hit pointed to the original request rather than the dated update; recent context recovered the right message. Dot-room HTTPS permalinks and exact toy execution times were unavailable.",
+      "Access v1 / impact: Chat coverage is incomplete. Do not infer real-music AV validation, archive completeness, or four-human multiplayer from this record.",
+      "Access v1 / fallback: Reconciled date-stamped message windows and native results without bulk acquisition; used precise available room/message IDs and marked absent locators.",
+      "Access v1 / proposal: Keep test method, observed result, known limit and exact message locator in delivery handoffs. No access or deployment change made for journaling."
+    ]
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-11-27T13:26:18.280Z",
+      "summary": "Initial provisional entry for Color Thing, demos-first Reflex work, Sentinel and Last Relay.",
+      "changed_ids": [
+        "journal:2026-11-26",
+        "source:2026-11-26-fork",
+        "source:2026-11-26-reflex",
+        "source:2026-11-26-lattice",
+        "source:2026-11-26-replay",
+        "source:2026-11-26-paired",
+        "source:2026-11-26-stereo",
+        "source:2026-11-26-portable",
+        "source:2026-11-26-bundle",
+        "source:2026-11-26-run",
+        "source:2026-11-26-silent",
+        "source:2026-11-26-comfort",
+        "source:2026-11-26-cursor",
+        "source:2026-11-26-native-cursor",
+        "source:2026-11-26-brrr",
+        "source:2026-11-26-galaxy",
+        "source:2026-11-26-eq-scope",
+        "source:2026-11-26-eq-test",
+        "source:2026-11-26-eq-build",
+        "source:2026-11-26-paper",
+        "source:2026-11-26-paper-queued",
+        "source:2026-11-26-demos",
+        "source:2026-11-26-chaos",
+        "source:2026-11-26-relay-rush",
+        "source:2026-11-26-osu",
+        "source:2026-11-26-discord",
+        "source:2026-11-26-archive-request",
+        "source:2026-11-26-archive",
+        "source:2026-11-26-extension",
+        "source:2026-11-26-tv-av",
+        "source:2026-11-26-tv-civitas",
+        "source:2026-11-26-tv-inventory",
+        "source:2026-11-26-forge",
+        "source:2026-11-26-coop",
+        "source:2026-11-26-share",
+        "source:2026-11-26-play",
+        "source:2026-11-26-deployed",
+        "source:2026-11-26-pricing",
+        "source:2026-11-26-adder",
+        "source:2026-11-26-moves",
+        "claim:2026-11-26-revamp",
+        "claim:2026-11-26-stereo",
+        "claim:2026-11-26-portable",
+        "claim:2026-11-26-voronoi",
+        "claim:2026-11-26-paper",
+        "claim:2026-11-26-archive",
+        "claim:2026-11-26-coop",
+        "claim:2026-11-26-cursor",
+        "claim:2026-11-26-eq",
+        "claim:2026-11-26-demo-first",
+        "claim:2026-11-26-osu",
+        "claim:2026-11-26-controlled-forks",
+        "claim:2026-11-26-portable-build",
+        "claim:2026-11-26-human-smoke",
+        "claim:2026-11-26-brrr",
+        "claim:2026-11-26-eq-ab",
+        "claim:2026-11-26-relay-rush",
+        "claim:2026-11-26-archive-health",
+        "claim:2026-11-26-tv",
+        "claim:2026-11-26-forge",
+        "claim:2026-11-26-last-relay",
+        "claim:2026-11-26-pricing",
+        "claim:2026-11-26-adder-toy",
+        "claim:2026-11-26-move-toy",
+        "claim:2026-11-26-eq-music",
+        "claim:2026-11-26-extension"
+      ]
+    }
+  ]
+}

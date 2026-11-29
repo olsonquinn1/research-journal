@@ -1,0 +1,372 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-11-28",
+  "date": "2026-11-28",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-11-29T13:55:11.907Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "The visible work combined hands-on recovery and testing with visual exploration. Quinn drove the archive batches and specified live Torus controls; Dot performed the service checks, build work and verification. The Pico work was feasibility research only.",
+    "source_ids": [
+      "source:2026-11-28-archive",
+      "source:2026-11-28-torus-first",
+      "source:2026-11-28-torus-later",
+      "source:2026-11-28-doom-ask"
+    ]
+  },
+  "project_tags": [
+    "homelab",
+    "archive-sync",
+    "archive-atlas",
+    "color-thing",
+    "lattice-native",
+    "pico-bench"
+  ],
+  "sources": [
+    {
+      "id": "source:2026-11-28-archive",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": null,
+      "url": null,
+      "locator_limitation": "Voice request and dated aggregate service receipts were supplied; exact room message and HTTPS permalink for the archive segment were not recovered."
+    },
+    {
+      "id": "source:2026-11-28-torus-first",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_07419f6ba0c88191a4b41483c7c66104",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-28-torus-later",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_7082a3f37b988191879e0bfced1f58dd",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-28-torus-editor",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_fb41e20bbb1c8191b8977c8f043ca877",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-28-doom-ask",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_9956953012cc8191a7847e1ed9c23765",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-28-doom-reply",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_6dda565e56a881919675639b5948f1e1",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-28-native-readonly",
+      "chat_title": "Check Google Home",
+      "chat_id": "6b0af4d5-6898-83ea-984e-e2b567fdfbed",
+      "message_id": "48a6df06-c13d-40f7-8859-ecb7fe51d19c",
+      "url": "https://chatgpt.com/c/6b0af4d5-6898-83ea-984e-e2b567fdfbed?messageId=48a6df06-c13d-40f7-8859-ecb7fe51d19c",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-28-native-pass",
+      "chat_title": "Check Google Home",
+      "chat_id": "6b0af4d5-6898-83ea-984e-e2b567fdfbed",
+      "message_id": "4bd3b105-8a29-4582-8209-eb5078e9fa6f",
+      "url": "https://chatgpt.com/c/6b0af4d5-6898-83ea-984e-e2b567fdfbed?messageId=4bd3b105-8a29-4582-8209-eb5078e9fa6f",
+      "locator_limitation": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "claim:2026-11-28-archive-operator",
+      "text": "Quinn loaded the unpacked Archive Sync extension, resumed a saved capture, then prepared a fresh 20-chat batch and asked to bring up the research timeline viewer.",
+      "occurred_at": null,
+      "project_tags": [
+        "homelab",
+        "archive-sync",
+        "archive-atlas"
+      ],
+      "source_ids": [
+        "source:2026-11-28-archive"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Operator-owned capture and upload; this does not grant continuing access.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": "Audio excerpts and receipts establish the day and sequence; exact times for all operator clicks were not recovered."
+    },
+    {
+      "id": "claim:2026-11-28-torus-controls",
+      "text": "Quinn chose a 2-million-agent Torus run with Sparse Line Search and displacement, refined the Height Deposit control, and explored Left Bias and shading while using the separate Control Desk.",
+      "occurred_at": "2026-11-28T20:21:50.848673Z",
+      "project_tags": [
+        "color-thing",
+        "lattice-native"
+      ],
+      "source_ids": [
+        "source:2026-11-28-torus-first",
+        "source:2026-11-28-torus-later"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "requested",
+        "scope": "Adjust the existing Workstation preview and explore controls.",
+        "source_ids": [
+          "source:2026-11-28-torus-first",
+          "source:2026-11-28-torus-later"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-28-pico-question",
+      "text": "Quinn asked whether Doom could run on a Pico W.",
+      "occurred_at": "2026-11-28T22:29:09.575687Z",
+      "project_tags": [
+        "pico-bench"
+      ],
+      "source_ids": [
+        "source:2026-11-28-doom-ask"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Research feasibility only.",
+        "source_ids": [
+          "source:2026-11-28-doom-ask"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "decisions": [
+    {
+      "id": "claim:2026-11-28-read-only",
+      "text": "In the separate Check Google Home conversation, Quinn directed the assistant to continue its access-path investigation read-only.",
+      "occurred_at": "2026-11-28T17:33:08.072515Z",
+      "project_tags": [
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-11-28-native-readonly"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "explicitly_authorized",
+        "scope": "Read-only status and connection documentation in that investigation; no credential or configuration change.",
+        "source_ids": [
+          "source:2026-11-28-native-readonly"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "claim:2026-11-28-archive-batch",
+      "text": "Sentinel processed the saved batch: 13 new chats, two changed, five unchanged. The archive moved from 459 to 472 at revision 5. The limited temporary upload exception was reverted and local health rechecked.",
+      "occurred_at": "2026-11-28T17:53:29.809211Z",
+      "project_tags": [
+        "homelab",
+        "archive-sync"
+      ],
+      "source_ids": [
+        "source:2026-11-28-archive"
+      ],
+      "evidence_class": "independently_verified",
+      "verification_note": "Checked terminal run and revision metadata and confirmed original policy and health afterward. These are aggregate results, not full-archive coverage.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Records the scoped event, not additional authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-28-archive-idempotence",
+      "text": "Sentinel accepted the fresh 20-chat batch and reported all unchanged. The two operator exports had matching parsed chat states despite differing capture metadata and URL order. Archive Atlas opened locally; the authenticated in-tab revision label was not checked.",
+      "occurred_at": "2026-11-28T18:02:06.839247Z",
+      "project_tags": [
+        "archive-sync",
+        "archive-atlas"
+      ],
+      "source_ids": [
+        "source:2026-11-28-archive"
+      ],
+      "evidence_class": "independently_verified",
+      "verification_note": "Terminal ingestion receipt pins the claim time; subsequent local export comparison and viewer opening occurred the same day. Only aggregate evidence is included here.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Records the scoped event, not additional authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-28-home-pass",
+      "text": "The native thread reported that Sentinel returned to Pass and passwordless root was disabled again after a temporary window.",
+      "occurred_at": "2026-11-28T17:32:47.652458Z",
+      "project_tags": [
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-11-28-native-pass"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": "Checked the dated report, not the live target in this journal pass.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Records the scoped event, not additional authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-28-torus-editor",
+      "text": "Dot rebuilt the last verified 2-million-agent preview and staged a separate local GLSL appearance editor with a Shading Smoothness slider and unchanged 65,536-triangle mesh. The editor compiles before switching and retains a working shader on error. This was a candidate, not a public deployment or a replacement of the running simulation.",
+      "occurred_at": "2026-11-29T02:19:23.357176Z",
+      "project_tags": [
+        "color-thing",
+        "lattice-native"
+      ],
+      "source_ids": [
+        "source:2026-11-28-torus-later",
+        "source:2026-11-28-torus-editor"
+      ],
+      "evidence_class": "independently_verified",
+      "verification_note": "Verified native Windows build, focused control tests and offscreen shader linking. Interactive Windows evaluation of the new candidate remains unverified.",
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Records the scoped event, not additional authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-28-doom-feasibility",
+      "text": "Dot distinguished the RP2040 Doom port from the Pico 2 W display path and flagged the Inland controller mismatch. No hardware was flashed or tested.",
+      "occurred_at": "2026-11-28T22:29:29.382262Z",
+      "project_tags": [
+        "pico-bench"
+      ],
+      "source_ids": [
+        "source:2026-11-28-doom-ask",
+        "source:2026-11-28-doom-reply"
+      ],
+      "evidence_class": "independently_verified",
+      "verification_note": "Verified the dated reply and its limits, not a working port on Quinn's hardware.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Records the scoped event, not additional authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "open_threads": [
+    {
+      "id": "claim:2026-11-28-torus-review",
+      "text": "Try the separate editor after preserving the active simulation, and verify the visual changes on Workstation. Recursive simulation GLSL was discussed but not part of the delivered editor.",
+      "occurred_at": "2026-11-29T02:19:23.357176Z",
+      "project_tags": [
+        "color-thing",
+        "lattice-native"
+      ],
+      "source_ids": [
+        "source:2026-11-28-torus-later",
+        "source:2026-11-28-torus-editor"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_requested",
+        "scope": "No new graphical test, recursive shader change, or rollout authorized in this journal.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "Partial coverage of November 28 Eastern activity from dated Dot exchanges, a native Check Google Home conversation, and scoped archive and Torus result metadata. No complete chat inventory.",
+    "limitations": [
+      "Access v1 / dates: Activity November 28 05:00 UTC to November 29 05:00 UTC exclusive; evidence retrieved November 29 UTC. The 02:19 UTC Torus handoff belongs to November 28 Eastern. Later credential rotation, CAD and MEADOWORB work belong to November 29 Eastern.",
+      "Access v1 / difficulty: Qualitatively moderate; reconciling two archive receipts and a follow-up Torus call across midnight UTC took separate source checks. No elapsed time recorded.",
+      "Access v1 / accessible: Private journal repository, exact selected Dot messages, bounded native conversation search and context, and scoped service and build result metadata.",
+      "Access v1 / friction: Date-filtered keyword search in the Dot room returned no matches for known exchanges; exact message lookup recovered selected sources. Native keyword discovery was partial and could not enumerate all chats by date. Archive voice message locators were not recovered.",
+      "Access v1 / impact: No exhaustive chat claim. Aggregate archive counts do not prove capture completeness; no graphical validation of the new Torus editor or Pico execution established. Personal account details omitted.",
+      "Access v1 / fallback: Used exact dated room messages and matching terminal result metadata, and kept native statements separate from fresh verification. No transcript export or conversation corpus acquired.",
+      "Access v1 / proposal: Include a stable per-run locator with project handoffs, local time, test scope and deployment status. No new integration or access change requested."
+    ],
+    "complete_chat_coverage_claimed": false
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-11-29T13:55:11.907Z",
+      "summary": "Initial provisional entry for the archive batches, Torus walkthrough and editor candidate, and Pico feasibility question.",
+      "changed_ids": [
+        "journal:2026-11-28",
+        "source:2026-11-28-archive",
+        "source:2026-11-28-torus-first",
+        "source:2026-11-28-torus-later",
+        "source:2026-11-28-torus-editor",
+        "source:2026-11-28-doom-ask",
+        "source:2026-11-28-doom-reply",
+        "source:2026-11-28-native-readonly",
+        "source:2026-11-28-native-pass",
+        "claim:2026-11-28-archive-operator",
+        "claim:2026-11-28-torus-controls",
+        "claim:2026-11-28-pico-question",
+        "claim:2026-11-28-read-only",
+        "claim:2026-11-28-archive-batch",
+        "claim:2026-11-28-archive-idempotence",
+        "claim:2026-11-28-home-pass",
+        "claim:2026-11-28-torus-editor",
+        "claim:2026-11-28-doom-feasibility",
+        "claim:2026-11-28-torus-review"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,871 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-11-29",
+  "date": "2026-11-29",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-11-30T13:49:41.259Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "The visible day alternated between hands-on lab setup and game testing, a concrete development handoff, and short CAD and physics explorations. Quinn supplied interactive feedback and decisions; the implementation and automated checks are attributed separately.",
+    "source_ids": [
+      "source:2026-11-29-phone-owner",
+      "source:2026-11-29-meadow-brief",
+      "source:2026-11-29-cad-request",
+      "source:2026-11-29-torus",
+      "source:2026-11-29-maul-request"
+    ]
+  },
+  "project_tags": [
+    "homelab",
+    "cad",
+    "meadow-orb",
+    "streaming",
+    "physics",
+    "lattice-native"
+  ],
+  "sources": [
+    {
+      "id": "source:2026-11-29-key-owner",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_10fe0503940c81919b9c5fd696efaca3",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-key-result",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_affa0309a3f08191bc76d29a7902f10b",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-forge-wifi",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_bae9d4597d98819199beef8342f9ab53",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-forge-approval",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_e6de89cb8aa0819194b793231658f937",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-forge-proxy",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_18fd22c811508191bdd9bd126bf036c3",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-node-first",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_7074bd4899388191a445fee7ddb4aa4f",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-node-diagnostic",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_6d93fe9d045c81919154e75a1df2b15b",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-node-smoke",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_a4d61294d4548191adcde732225ad58b",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-forge-classify",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_239d65dc6d508191962939db0cd4da57",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-music",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_7af45a8c4b248191a284613bad99f4e5",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-forge-stream",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_d82f780da6388191b45a07a498ad59ec",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-media",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_30b2a3d93f8c8191b215d05415cbd547",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-phone-owner",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_e343e99cc68c819196d23935ba1907c5",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-phone-result",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_9bcdade8e9688191a13522971779946e",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-moonlight",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_bad710f52d848191ab0cf21623d491a7",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-wired",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_effbb207dae081919ed9496ab63c25fb",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-maul-request",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_6fe64cdab488819188acaffab1d793a6",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-maul-key",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_a4b2dc8ae6908191a0836d37e901a497",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-maul-card",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_6ac3f3f9faf48191a10fbf21ee2b59ea",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-handoff",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_e5680ebca28c819191a4b232a9f73ce7",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-handoff-result",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_67b229051ae88191a49a5fb25ec419c1",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-dashboard",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_e521cd33cdcc8191b00b42882027f002",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-grafana",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_87a60cc8fc60819186ca14a7d1b2fe67",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-29-meadow-brief",
+      "chat_title": "Continue Meadow Orb Development",
+      "chat_id": "6b0ca710-1fc4-83ea-9a18-84578a435f9b",
+      "message_id": "3f183dc1-bd8f-4749-bfd7-68955f5810d2",
+      "url": "https://chatgpt.com/c/6b0ca710-1fc4-83ea-9a18-84578a435f9b?messageId=3f183dc1-bd8f-4749-bfd7-68955f5810d2",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-29-willow-camp",
+      "chat_title": "Continue Meadow Orb Development",
+      "chat_id": "6b0ca710-1fc4-83ea-9a18-84578a435f9b",
+      "message_id": "5e12c26a-74b1-5579-9c6d-c75c4805bdf0",
+      "url": "https://chatgpt.com/c/6b0ca710-1fc4-83ea-9a18-84578a435f9b?messageId=5e12c26a-74b1-5579-9c6d-c75c4805bdf0",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-29-old-deck",
+      "chat_title": "Discuss Moon Sweepers",
+      "chat_id": "6ae919eb-9810-83ea-86ca-12fa4cdf7b7b",
+      "message_id": "b56193c3-13aa-5e2b-b9d3-aba450fa951b",
+      "url": "https://chatgpt.com/c/6ae919eb-9810-83ea-86ca-12fa4cdf7b7b?messageId=b56193c3-13aa-5e2b-b9d3-aba450fa951b",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-29-dish",
+      "chat_title": "Satellite Dish Light Scattering",
+      "chat_id": "6b0c4692-5d94-83ea-9714-337b15548ce0",
+      "message_id": "5a72a67e-5d10-4f70-b23d-9204682a2c49",
+      "url": "https://chatgpt.com/c/6b0c4692-5d94-83ea-9714-337b15548ce0?messageId=5a72a67e-5d10-4f70-b23d-9204682a2c49",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-29-dish-answer",
+      "chat_title": "Satellite Dish Light Scattering",
+      "chat_id": "6b0c4692-5d94-83ea-9714-337b15548ce0",
+      "message_id": "b6547e9e-0e42-59a8-975c-c8651f705dd9",
+      "url": "https://chatgpt.com/c/6b0c4692-5d94-83ea-9714-337b15548ce0?messageId=b6547e9e-0e42-59a8-975c-c8651f705dd9",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-29-cad-request",
+      "chat_title": "Design Cat Bed Heating",
+      "chat_id": "6af01320-09bc-83ea-8812-057d58eb4395",
+      "message_id": "901fe393-2ca1-4c83-a5cb-c2babdb6bd94",
+      "url": "https://chatgpt.com/c/6af01320-09bc-83ea-8812-057d58eb4395?messageId=901fe393-2ca1-4c83-a5cb-c2babdb6bd94",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-29-cad-result",
+      "chat_title": "Design Cat Bed Heating",
+      "chat_id": "6af01320-09bc-83ea-8812-057d58eb4395",
+      "message_id": "954f201f-28de-5040-b165-e1cdfbe54576",
+      "url": "https://chatgpt.com/c/6af01320-09bc-83ea-8812-057d58eb4395?messageId=954f201f-28de-5040-b165-e1cdfbe54576",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-29-gravity",
+      "chat_title": "Explain quantum gravity paper",
+      "chat_id": "6b0cc17f-0c0c-83e8-ae03-fdfc23f922fe",
+      "message_id": "a913dc07-8ce1-4895-997b-b0a30c410f4c",
+      "url": "https://chatgpt.com/c/6b0cc17f-0c0c-83e8-ae03-fdfc23f922fe?messageId=a913dc07-8ce1-4895-997b-b0a30c410f4c",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-29-causal",
+      "chat_title": "Explain quantum gravity paper",
+      "chat_id": "6b0cc17f-0c0c-83e8-ae03-fdfc23f922fe",
+      "message_id": "c38771ed-dbb9-431c-a8f7-d1d4d6caafd5",
+      "url": "https://chatgpt.com/c/6b0cc17f-0c0c-83e8-ae03-fdfc23f922fe?messageId=c38771ed-dbb9-431c-a8f7-d1d4d6caafd5",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-29-causal-reply",
+      "chat_title": "Explain quantum gravity paper",
+      "chat_id": "6b0cc17f-0c0c-83e8-ae03-fdfc23f922fe",
+      "message_id": "4f37f2d2-695e-5bc8-bcb8-98eb77a41d2e",
+      "url": "https://chatgpt.com/c/6b0cc17f-0c0c-83e8-ae03-fdfc23f922fe?messageId=4f37f2d2-695e-5bc8-bcb8-98eb77a41d2e",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-29-torus",
+      "chat_title": "Compare Torus Physics",
+      "chat_id": "6b0cc65e-7aa8-83e8-8a00-1fece44b5141",
+      "message_id": "28043995-91ea-4981-9892-84fa8f8ed9b7",
+      "url": "https://chatgpt.com/c/6b0cc65e-7aa8-83e8-8a00-1fece44b5141?messageId=28043995-91ea-4981-9892-84fa8f8ed9b7",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-29-torus-reply",
+      "chat_title": "Compare Torus Physics",
+      "chat_id": "6b0cc65e-7aa8-83e8-8a00-1fece44b5141",
+      "message_id": "fd444f4a-758c-5be2-bb5f-4f4614cde2a7",
+      "url": "https://chatgpt.com/c/6b0cc65e-7aa8-83e8-8a00-1fece44b5141?messageId=fd444f4a-758c-5be2-bb5f-4f4614cde2a7",
+      "locator_limitation": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "claim:2026-11-29-rotate",
+      "text": "Quinn replaced the temporary Sentinel tunnel credential with a restricted tunnels read/use key. The old key had not been revoked in the recorded exchange.",
+      "occurred_at": "2026-11-29T11:13:35.621387+00:00",
+      "project_tags": [
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-11-29-key-owner",
+        "source:2026-11-29-key-result"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-29-cad",
+      "text": "Quinn requested an aesthetic-first, preliminary CAD design of a tower-top cat bed.",
+      "occurred_at": "2026-11-29T11:19:16.367000Z",
+      "project_tags": [
+        "cad"
+      ],
+      "source_ids": [
+        "source:2026-11-29-cad-request"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Preliminary CAD and presentation in the workbench, not physical fabrication.",
+        "source_ids": [
+          "source:2026-11-29-cad-request"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-29-optics",
+      "text": "Quinn asked whether a raised center in a dish could scatter light outward and still receive momentum. The discussion distinguished redirected light from net axial force; it was a concept, not a measured reflector.",
+      "occurred_at": "2026-11-29T15:37:42.859000Z",
+      "project_tags": [
+        "physics"
+      ],
+      "source_ids": [
+        "source:2026-11-29-dish",
+        "source:2026-11-29-dish-answer"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-29-touch-feel",
+      "text": "Quinn found Android video laggy but touch control responsive and satisfying while watching the Workstation display, suggesting phone-as-controller rather than phone-as-viewer.",
+      "occurred_at": "2026-11-29T17:22:41.138997+00:00",
+      "project_tags": [
+        "meadow-orb",
+        "streaming"
+      ],
+      "source_ids": [
+        "source:2026-11-29-phone-owner",
+        "source:2026-11-29-phone-result"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-29-pairing-patch",
+      "text": "Quinn shared terminal output showing the custom Moonlight pairing-name patch applied to the laptop checkout. This is not proof that the patched binary built, launched, or changed a new pairing.",
+      "occurred_at": "2026-11-29T20:19:10.116361+00:00",
+      "project_tags": [
+        "homelab",
+        "streaming"
+      ],
+      "source_ids": [
+        "source:2026-11-29-moonlight"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-29-meadow-handoff",
+      "text": "Quinn asked for a copyable handoff and used a new Meadow Orb conversation. Its brief specified Workstation for play, Forge for heavy tests, separate play/build/benchmark results, cheap local and shared crew logic, and resource strategies that can burn out.",
+      "occurred_at": "2026-11-29T22:28:38.408000Z",
+      "project_tags": [
+        "meadow-orb"
+      ],
+      "source_ids": [
+        "source:2026-11-29-handoff",
+        "source:2026-11-29-handoff-result",
+        "source:2026-11-29-meadow-brief"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-29-grafana-problem",
+      "text": "Quinn could open Grafana but saw no data, and asked for the monitoring to work.",
+      "occurred_at": "2026-11-29T22:39:19.769605+00:00",
+      "project_tags": [
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-11-29-dashboard"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-29-causal-shape",
+      "text": "In a quantum-gravity discussion Quinn questioned the use of a symmetric causal-diamond picture for anisotropic astronomical settings. The response separated a region's causal definition from its shape and pointed to curvature scale. No new simulation test was reported.",
+      "occurred_at": "2026-11-30T00:24:30.440000Z",
+      "project_tags": [
+        "physics"
+      ],
+      "source_ids": [
+        "source:2026-11-29-gravity",
+        "source:2026-11-29-causal",
+        "source:2026-11-29-causal-reply"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-29-torus-metric",
+      "text": "Quinn asked for a flat-versus-curved torus physics comparison. The reply gave an equal-speed inner/outer-rim lap-time example and formulated the distinction as a change in metric, not just in rendering. No engine change was reported.",
+      "occurred_at": "2026-11-30T00:42:13.599000Z",
+      "project_tags": [
+        "physics",
+        "lattice-native"
+      ],
+      "source_ids": [
+        "source:2026-11-29-torus",
+        "source:2026-11-29-torus-reply"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "decisions": [
+    {
+      "id": "claim:2026-11-29-forge-boundary",
+      "text": "Quinn approved the project-scoped Forge proxy and Wi-Fi monitoring and required traffic classification against known functionality before Node workload approval.",
+      "occurred_at": "2026-11-29T13:35:09.854561+00:00",
+      "project_tags": [
+        "homelab",
+        "meadow-orb"
+      ],
+      "source_ids": [
+        "source:2026-11-29-forge-approval",
+        "source:2026-11-29-forge-classify"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "explicitly_authorized",
+        "scope": "The proposed Meadow Orb proxy and monitoring on Forge only.",
+        "source_ids": [
+          "source:2026-11-29-forge-approval"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-29-music-direction",
+      "text": "Quinn asked for larger terrain and a soundtrack that changes with the world: acoustic for nature, electronic for industry, and heavier guitar music for conflict.",
+      "occurred_at": "2026-11-29T15:47:27.848741+00:00",
+      "project_tags": [
+        "meadow-orb"
+      ],
+      "source_ids": [
+        "source:2026-11-29-music"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "claim:2026-11-29-tunnel",
+      "text": "Dot reported a successful Sentinel-to-Workstation tunnel call after the change. The check was for this route, not proof that every client can retire its fallback.",
+      "occurred_at": "2026-11-29T11:19:46.515767+00:00",
+      "project_tags": [
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-11-29-key-owner",
+        "source:2026-11-29-key-result"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-29-cad-preview",
+      "text": "The CAD conversation reported Forge Hearth open on Workstation with 28 selectable parts, editable dimensions, and an exploded view. Thermal behavior and dimensions were provisional; no physical test was established.",
+      "occurred_at": "2026-11-29T12:07:37.854529Z",
+      "project_tags": [
+        "cad"
+      ],
+      "source_ids": [
+        "source:2026-11-29-cad-request",
+        "source:2026-11-29-cad-result"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-29-forge-controls",
+      "text": "Dot reported disabling Forge Wi-Fi while preserving wired access, and smoke-tested the job-scoped proxy against approved health traffic and denied paths. The initial Node smoke test withheld the result on three unclassified denials.",
+      "occurred_at": "2026-11-29T13:47:07.760428+00:00",
+      "project_tags": [
+        "homelab",
+        "meadow-orb"
+      ],
+      "source_ids": [
+        "source:2026-11-29-forge-wifi",
+        "source:2026-11-29-forge-proxy",
+        "source:2026-11-29-node-first"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-29-node-result",
+      "text": "A diagnostic attributed the three denials to blocked Linux async I/O setup calls, not sockets. A later one-shot smoke test reportedly passed without relaxing the OS restrictions. This was not the full benchmark or approval for arbitrary network traffic.",
+      "occurred_at": "2026-11-29T14:41:16.857997+00:00",
+      "project_tags": [
+        "homelab",
+        "meadow-orb"
+      ],
+      "source_ids": [
+        "source:2026-11-29-node-diagnostic",
+        "source:2026-11-29-node-smoke"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-29-observatory",
+      "text": "Dot reported placing a short devlog and companion slides together in the private Meadow Orb Observatory. The older Moon Sweepers conversation separately reported a blocked evidence refresh and unchanged deck in its own check.",
+      "occurred_at": "2026-11-29T15:42:50.677179+00:00",
+      "project_tags": [
+        "meadow-orb"
+      ],
+      "source_ids": [
+        "source:2026-11-29-media",
+        "source:2026-11-29-old-deck"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-29-transport",
+      "text": "Dot reported a bounded Forge-to-Workstation view-only run: 480 frames in 60 seconds, in order and checksum-matched. This tested CPU terrain video transport, not GPU occupancy, graphics performance, or remote gameplay.",
+      "occurred_at": "2026-11-29T15:53:03.856694+00:00",
+      "project_tags": [
+        "meadow-orb",
+        "streaming"
+      ],
+      "source_ids": [
+        "source:2026-11-29-music",
+        "source:2026-11-29-forge-stream"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-29-maul-identity",
+      "text": "Dot reported a bidirectional wired path and verified Maul's one-time signature on Workstation. The receipt verified the requests-only identity, not enrollment, a receiver, or Wi-Fi access.",
+      "occurred_at": "2026-11-29T21:32:52.486403+00:00",
+      "project_tags": [
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-11-29-wired",
+        "source:2026-11-29-maul-key"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-29-grafana-restored",
+      "text": "Dot reported that InfluxDB was still ingesting and Grafana's plugin was hitting the Grafana service task limit. After the scoped adjustment, three dashboard queries returned 45 recent points each. This restored Sentinel panels, not all-device collectors.",
+      "occurred_at": "2026-11-29T22:44:00.869346+00:00",
+      "project_tags": [
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-11-29-dashboard",
+        "source:2026-11-29-grafana"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-29-willow",
+      "text": "The new conversation reported a separate Willow Camp 005 save and ready screen and automated settlement/browser tests. For seed 44 only, rushed logging led early, managed logging led by week 96 with fewer hungry weeks, and wild forage sustained that crew in the model. Owner play and GPU occupancy are not established.",
+      "occurred_at": "2026-11-29T23:00:39.296412Z",
+      "project_tags": [
+        "meadow-orb"
+      ],
+      "source_ids": [
+        "source:2026-11-29-meadow-brief",
+        "source:2026-11-29-willow-camp"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "open_threads": [
+    {
+      "id": "claim:2026-11-29-maul-visibility",
+      "text": "Quinn did not see Maul in the Cockpit authority tab. Dot reported staging a display-only Not enrolled card with disabled controls; release through the owner-managed Sentinel path remained pending.",
+      "occurred_at": "2026-11-29T21:38:05.936947+00:00",
+      "project_tags": [
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-11-29-maul-request",
+        "source:2026-11-29-maul-card"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "Partial November 29 Eastern coverage from selected exact Dot exchanges and six named native chats. The schema's discovery label is fixed; actual discovery used bounded contextual reads.",
+    "limitations": [
+      "Access v1 / dates: Activity November 29 05:00 UTC to November 30 05:00 UTC exclusive; evidence retrieved November 30 UTC. The causal-region and torus discussions just after UTC midnight belong to November 29 Eastern. Later Frogg and portfolio work falls outside the window.",
+      "Access v1 / difficulty: Qualitatively moderate. Relevant work was split between the Dot room, an existing project chat, a new handoff, and standalone questions; no elapsed time is claimed.",
+      "Access v1 / accessible: Private journal repository, selected exact Dot messages, and targeted read-only native chat results with message timestamps and links.",
+      "Access v1 / friction: Date-filtered room keyword search returned no matches for known activity; exact message reads worked. Native search is keyword-based and does not inventory the day. The selected execution environment was unavailable for Python validation.",
+      "Access v1 / impact: Not an exhaustive conversation list. Linked project responses document reported outcomes, not independent reruns, hands-on play, thermal performance or full device enrollment.",
+      "Access v1 / fallback: Used exact dated message windows and native conversation reads, then checked schema, semantic constraints, and rendered Markdown against the previous stored entry via the GitHub connector. No raw corpus or SQLite artifact was copied.",
+      "Access v1 / proposal: Preserve a small dated handoff with exact chat and test references, separate from raw archives. This is a proposal, not authority to create an integration."
+    ],
+    "complete_chat_coverage_claimed": false
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-11-30T13:49:41.259Z",
+      "summary": "Initial partial entry for lab and Meadow Orb development, media tests, CAD, and physics explorations.",
+      "changed_ids": [
+        "journal:2026-11-29",
+        "source:2026-11-29-key-owner",
+        "source:2026-11-29-key-result",
+        "source:2026-11-29-forge-wifi",
+        "source:2026-11-29-forge-approval",
+        "source:2026-11-29-forge-proxy",
+        "source:2026-11-29-node-first",
+        "source:2026-11-29-node-diagnostic",
+        "source:2026-11-29-node-smoke",
+        "source:2026-11-29-forge-classify",
+        "source:2026-11-29-music",
+        "source:2026-11-29-forge-stream",
+        "source:2026-11-29-media",
+        "source:2026-11-29-phone-owner",
+        "source:2026-11-29-phone-result",
+        "source:2026-11-29-moonlight",
+        "source:2026-11-29-wired",
+        "source:2026-11-29-maul-request",
+        "source:2026-11-29-maul-key",
+        "source:2026-11-29-maul-card",
+        "source:2026-11-29-handoff",
+        "source:2026-11-29-handoff-result",
+        "source:2026-11-29-dashboard",
+        "source:2026-11-29-grafana",
+        "source:2026-11-29-meadow-brief",
+        "source:2026-11-29-willow-camp",
+        "source:2026-11-29-old-deck",
+        "source:2026-11-29-dish",
+        "source:2026-11-29-dish-answer",
+        "source:2026-11-29-cad-request",
+        "source:2026-11-29-cad-result",
+        "source:2026-11-29-gravity",
+        "source:2026-11-29-causal",
+        "source:2026-11-29-causal-reply",
+        "source:2026-11-29-torus",
+        "source:2026-11-29-torus-reply",
+        "claim:2026-11-29-rotate",
+        "claim:2026-11-29-cad",
+        "claim:2026-11-29-touch-feel",
+        "claim:2026-11-29-pairing-patch",
+        "claim:2026-11-29-meadow-handoff",
+        "claim:2026-11-29-grafana-problem",
+        "claim:2026-11-29-optics",
+        "claim:2026-11-29-causal-shape",
+        "claim:2026-11-29-torus-metric",
+        "claim:2026-11-29-forge-boundary",
+        "claim:2026-11-29-music-direction",
+        "claim:2026-11-29-tunnel",
+        "claim:2026-11-29-forge-controls",
+        "claim:2026-11-29-node-result",
+        "claim:2026-11-29-cad-preview",
+        "claim:2026-11-29-observatory",
+        "claim:2026-11-29-transport",
+        "claim:2026-11-29-maul-identity",
+        "claim:2026-11-29-willow",
+        "claim:2026-11-29-grafana-restored",
+        "claim:2026-11-29-maul-visibility"
+      ]
+    }
+  ]
+}

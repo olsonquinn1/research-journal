@@ -1,0 +1,573 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-11-30",
+  "date": "2026-11-30",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-12-01T13:57:26.925Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "The visible day mixed hands-on project steering and troubleshooting with short, model-oriented explorations. Quinn set practical constraints for a save edit and a Forge build, then asked for simulations or explanations in several separate research chats.",
+    "source_ids": [
+      "source:2026-11-30-frogg-request",
+      "source:2026-11-30-frogg-choice",
+      "source:2026-11-30-tumble-forge",
+      "source:2026-11-30-noise",
+      "source:2026-11-30-candle-sim",
+      "source:2026-11-30-dish-request"
+    ]
+  },
+  "project_tags": [
+    "chemistry",
+    "color-thing",
+    "homelab",
+    "kerbal-space-program",
+    "meadow-orb",
+    "optics",
+    "physics-sim",
+    "portfolio",
+    "replit"
+  ],
+  "sources": [
+    {
+      "id": "source:2026-11-30-frogg-request",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_f3f3b3022a84819185caa24a46085889",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-30-frogg-inspection",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_5b44ec026bf481919a0bc36a6903c676",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-30-frogg-choice",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_17a4b8b166548191a009948fbac3c38e",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-30-frogg-edit",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_8515eed81f348191ad28c8a3afb7e19a",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-30-fieldwork",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_8bc6162619848191923e5b6d29fa5179",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-30-spine",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_c235fde4ae5c8191b4330e9697f1259f",
+      "url": null,
+      "locator_limitation": "Exact room and message IDs verified; HTTPS permalink unavailable."
+    },
+    {
+      "id": "source:2026-11-30-maul-request",
+      "chat_title": "Trace Maul Registration",
+      "chat_id": "6b0d5dc3-bf1c-83ea-a290-703c9296417b",
+      "message_id": "a0c43b7f-8abf-4926-b4b7-043bd2d9d43f",
+      "url": "https://chatgpt.com/c/6b0d5dc3-bf1c-83ea-a290-703c9296417b?messageId=a0c43b7f-8abf-4926-b4b7-043bd2d9d43f",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-30-maul-trace",
+      "chat_title": "Trace Maul Registration",
+      "chat_id": "6b0d5dc3-bf1c-83ea-a290-703c9296417b",
+      "message_id": "2d759644-6a45-5d14-9954-1706d06dd35a",
+      "url": "https://chatgpt.com/c/6b0d5dc3-bf1c-83ea-a290-703c9296417b?messageId=2d759644-6a45-5d14-9954-1706d06dd35a",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-30-tumble-forge",
+      "chat_title": "Tumblebug Derby Design",
+      "chat_id": "6b0d5dfa-717c-83ea-a836-d82160a373e8",
+      "message_id": "2d8b1372-e947-43d9-a7a5-9b9bd84d39cf",
+      "url": "https://chatgpt.com/c/6b0d5dfa-717c-83ea-a836-d82160a373e8?messageId=2d8b1372-e947-43d9-a7a5-9b9bd84d39cf",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-30-tumble-fallback",
+      "chat_title": "Tumblebug Derby Design",
+      "chat_id": "6b0d5dfa-717c-83ea-a836-d82160a373e8",
+      "message_id": "576c7f53-8c8b-44d8-b8d9-a11abee827b3",
+      "url": "https://chatgpt.com/c/6b0d5dfa-717c-83ea-a836-d82160a373e8?messageId=576c7f53-8c8b-44d8-b8d9-a11abee827b3",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-30-tumble-restart",
+      "chat_title": "Tumblebug Derby Design",
+      "chat_id": "6b0d5dfa-717c-83ea-a836-d82160a373e8",
+      "message_id": "b2069a96-3388-4d19-9e16-8ae84839363f",
+      "url": "https://chatgpt.com/c/6b0d5dfa-717c-83ea-a836-d82160a373e8?messageId=b2069a96-3388-4d19-9e16-8ae84839363f",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-30-tumble-result",
+      "chat_title": "Tumblebug Derby Design",
+      "chat_id": "6b0d5dfa-717c-83ea-a836-d82160a373e8",
+      "message_id": "f28fc31f-b359-5a2d-a8cd-1c48d4a29063",
+      "url": "https://chatgpt.com/c/6b0d5dfa-717c-83ea-a836-d82160a373e8?messageId=f28fc31f-b359-5a2d-a8cd-1c48d4a29063",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-30-replit",
+      "chat_title": "Check Replit backups",
+      "chat_id": "6b0d508e-c1e0-83ea-b470-9157eee73844",
+      "message_id": "1b51b45b-1ef9-413b-b9f8-b14159449bab",
+      "url": "https://chatgpt.com/c/6b0d508e-c1e0-83ea-b470-9157eee73844?messageId=1b51b45b-1ef9-413b-b9f8-b14159449bab",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-30-chem",
+      "chat_title": "Lithium Hydroxide Overview",
+      "chat_id": "6b0dc25c-fa04-83ea-a76d-603fd2ff1675",
+      "message_id": "66228bea-8e6c-4b63-904e-af6df7ed4f63",
+      "url": "https://chatgpt.com/c/6b0dc25c-fa04-83ea-a76d-603fd2ff1675?messageId=66228bea-8e6c-4b63-904e-af6df7ed4f63",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-30-dish-request",
+      "chat_title": "Satellite Dish Light Scattering",
+      "chat_id": "6b0c4692-5d94-83ea-9714-337b15548ce0",
+      "message_id": "af5a6b81-d136-4240-9db3-0028229bb487",
+      "url": "https://chatgpt.com/c/6b0c4692-5d94-83ea-9714-337b15548ce0?messageId=af5a6b81-d136-4240-9db3-0028229bb487",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-30-dish-sim",
+      "chat_title": "Satellite Dish Light Scattering",
+      "chat_id": "6b0c4692-5d94-83ea-9714-337b15548ce0",
+      "message_id": "cd318871-eb74-51d2-8f44-4620ec6af076",
+      "url": "https://chatgpt.com/c/6b0c4692-5d94-83ea-9714-337b15548ce0?messageId=cd318871-eb74-51d2-8f44-4620ec6af076",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-30-candle",
+      "chat_title": "Candle Lens Alignment Experiment",
+      "chat_id": "6b0de907-f244-83ea-abb6-36eb8dd488b5",
+      "message_id": "7e1095b2-7396-4437-949a-e8e23ceab93b",
+      "url": "https://chatgpt.com/c/6b0de907-f244-83ea-abb6-36eb8dd488b5?messageId=7e1095b2-7396-4437-949a-e8e23ceab93b",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-30-candle-ring",
+      "chat_title": "Candle Lens Alignment Experiment",
+      "chat_id": "6b0de907-f244-83ea-abb6-36eb8dd488b5",
+      "message_id": "3e56d4b8-7e2e-418e-9cf0-234cece1415f",
+      "url": "https://chatgpt.com/c/6b0de907-f244-83ea-abb6-36eb8dd488b5?messageId=3e56d4b8-7e2e-418e-9cf0-234cece1415f",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-30-candle-sim",
+      "chat_title": "Candle Lens Alignment Experiment",
+      "chat_id": "6b0de907-f244-83ea-abb6-36eb8dd488b5",
+      "message_id": "eaf7b17f-8a33-4f05-bd11-34f65771c554",
+      "url": "https://chatgpt.com/c/6b0de907-f244-83ea-abb6-36eb8dd488b5?messageId=eaf7b17f-8a33-4f05-bd11-34f65771c554",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-11-30-noise",
+      "chat_title": "Compare Noise Colors",
+      "chat_id": "6b0dec71-eadc-83ea-b808-20cc43590735",
+      "message_id": "87cae8b5-1354-499d-8592-f41b6606591c",
+      "url": "https://chatgpt.com/c/6b0dec71-eadc-83ea-b808-20cc43590735?messageId=87cae8b5-1354-499d-8592-f41b6606591c",
+      "locator_limitation": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "claim:2026-11-30-save-review",
+      "text": "Quinn provided a Frogg multiplayer archive and limited the review primarily to the save data, not the server software.",
+      "occurred_at": "2026-11-30T10:49:18.848469+00:00",
+      "project_tags": [
+        "kerbal-space-program"
+      ],
+      "source_ids": [
+        "source:2026-11-30-frogg-request"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Review the supplied save data only.",
+        "source_ids": [
+          "source:2026-11-30-frogg-request"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-30-maul",
+      "text": "Quinn asked to trace why Maul was absent from the authority tab.",
+      "occurred_at": "2026-11-30T11:28:07.223000Z",
+      "project_tags": [
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-11-30-maul-request"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Trace the registration issue; no permission grant inferred.",
+        "source_ids": [
+          "source:2026-11-30-maul-request"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-30-tumblebug-route",
+      "text": "Quinn chose Forge for the Tumblebug work, temporarily made Desktop Commander available, and reported a requested Sentinel tunnel restart. His goal was to leave Desktop Commander closed for development.",
+      "occurred_at": "2026-11-30T11:44:11.033218Z",
+      "project_tags": [
+        "homelab",
+        "meadow-orb"
+      ],
+      "source_ids": [
+        "source:2026-11-30-tumble-forge",
+        "source:2026-11-30-tumble-fallback",
+        "source:2026-11-30-tumble-restart"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-30-dish",
+      "text": "Quinn asked to model the thrust trade-off from a raised-center reflector. The native response reported an idealized ray/reflection simulation, not a physical measurement.",
+      "occurred_at": "2026-11-30T20:42:09.932000Z",
+      "project_tags": [
+        "optics",
+        "physics-sim"
+      ],
+      "source_ids": [
+        "source:2026-11-30-dish-request",
+        "source:2026-11-30-dish-sim"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-30-candle",
+      "text": "Quinn developed a candle-and-lens alignment thought experiment into an n-wick ring limit and requested a lattice or lens simulation. Later physical experiments and Space creation belong to the next local day.",
+      "occurred_at": "2026-11-30T21:33:20.214000Z",
+      "project_tags": [
+        "optics",
+        "physics-sim"
+      ],
+      "source_ids": [
+        "source:2026-11-30-candle",
+        "source:2026-11-30-candle-ring",
+        "source:2026-11-30-candle-sim"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-30-noise",
+      "text": "Quinn explored the difference between white, pink, brown, and blue noise, including how Brownian motion relates to spectral color.",
+      "occurred_at": "2026-11-30T21:37:14.112000Z",
+      "project_tags": [
+        "physics-sim",
+        "color-thing"
+      ],
+      "source_ids": [
+        "source:2026-11-30-noise"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-30-chem",
+      "text": "Quinn asked for a general overview of lithium hydroxide and its uses.",
+      "occurred_at": "2026-11-30T18:37:29.523000Z",
+      "project_tags": [
+        "chemistry"
+      ],
+      "source_ids": [
+        "source:2026-11-30-chem"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "decisions": [
+    {
+      "id": "claim:2026-11-30-save-copy",
+      "text": "After seeing the spare-seat recommendation for Wenfurt, Quinn approved the proposed seat assignment. The change was scoped to a copy.",
+      "occurred_at": "2026-11-30T11:15:39.873300+00:00",
+      "project_tags": [
+        "kerbal-space-program"
+      ],
+      "source_ids": [
+        "source:2026-11-30-frogg-choice",
+        "source:2026-11-30-frogg-edit"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "explicitly_authorized",
+        "scope": "One Kerbal seat assignment in a copy of the supplied save.",
+        "source_ids": [
+          "source:2026-11-30-frogg-choice"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "claim:2026-11-30-save-delivery",
+      "text": "Dot reported validating and delivering a Universe copy with Wenfurt Kerman assigned to the Arf¨N¨Bark Sattelite’s empty pod. The original and live server were untouched; the result was not tested in-game.",
+      "occurred_at": "2026-11-30T11:16:32.613344+00:00",
+      "project_tags": [
+        "kerbal-space-program"
+      ],
+      "source_ids": [
+        "source:2026-11-30-frogg-inspection",
+        "source:2026-11-30-frogg-edit"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-30-portfolio",
+      "text": "Dot delivered the private Fieldwork preview: interactive torus winding, a real Color-Thing capture, and links to project demos. Launch paths and layouts were reported checked. The public site was not changed.",
+      "occurred_at": "2026-11-30T06:21:31.505717+00:00",
+      "project_tags": [
+        "portfolio",
+        "color-thing"
+      ],
+      "source_ids": [
+        "source:2026-11-30-fieldwork"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-30-maul-source",
+      "text": "The native trace reported that the checked-in host registry omitted Maul and that an in-memory manifest-only test yielded a disabled card. This was a source and local-test result, not live enrollment.",
+      "occurred_at": "2026-11-30T11:31:30.510794Z",
+      "project_tags": [
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-11-30-maul-trace"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-30-tumblebug",
+      "text": "The Meadow Orb worker reported building Tumblebug Derby on Forge with Desktop Commander closed, delivering a prototype and source. It reported 31 automated tests and a headless CPU run of 3,072 beetles across 128 courses at 0.98 ms median and 2.92 ms p95 per tick. Browser preview timed out; hands-on rendered play and GPU performance were not established.",
+      "occurred_at": "2026-11-30T18:31:21.815510Z",
+      "project_tags": [
+        "meadow-orb"
+      ],
+      "source_ids": [
+        "source:2026-11-30-tumble-result"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "open_threads": [
+    {
+      "id": "claim:2026-11-30-telemetry",
+      "text": "Dot proposed moving device telemetry forward after confirming Sentinel Grafana queries. A second node’s fresh CPU data and visible staleness remain acceptance checks; run and authority telemetry remained parked. A live Maul Not enrolled card was also still a checkpoint, not an access grant.",
+      "occurred_at": "2026-11-30T16:29:14.610871+00:00",
+      "project_tags": [
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-11-30-spine",
+        "source:2026-11-30-maul-trace"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-11-30-replit",
+      "text": "Quinn asked which projects need backups ahead of the December 26 Replit plan change. The native request establishes intent, not completed backups.",
+      "occurred_at": "2026-11-30T10:31:46.923000Z",
+      "project_tags": [
+        "replit"
+      ],
+      "source_ids": [
+        "source:2026-11-30-replit"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "Partial November 30 Eastern coverage from selected Dot messages and seven named native chats. Bounded discovery cannot inventory the day.",
+    "limitations": [
+      "Access v1 / dates: Activity November 30 05:00 UTC to December 1 05:00 UTC exclusive; evidence retrieved December 1 UTC. The standalone Optical Simulation Lab work occurred December 1 Eastern and is not counted here.",
+      "Access v1 / accessible: Private journal, targeted native conversation context with exact timestamps and HTTPS message links, and selected Dot messages via exact IDs.",
+      "Access v1 / difficulty and friction: Qualitatively moderate. Similar optics titles confused title search; a distinctive phrase identified the original experiment. The selected execution environment was unavailable for canonical Python and SQLite commands.",
+      "Access v1 / impact: Native discovery is keyword-based and does not cover every possible conversation. Dot room windows were sampled and lack verified HTTPS permalinks. Native assistant outcomes are reports, not independent runtime tests.",
+      "Access v1 / fallback: Exact conversation context and Dot message reads, plus connector-side schema and semantic checks and renderer parity against the previous day. No conversation archive acquired.",
+      "Access v1 / proposal: Retain dated, exact handoff references separate from raw archives so later journal reconciliation can distinguish proposals, local tests, and deployments."
+    ],
+    "complete_chat_coverage_claimed": false
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-12-01T13:57:26.925Z",
+      "summary": "Initial partial entry covering the Frogg save, Fieldwork, HomeLab, Tumblebug, backup planning, optics, noise, and chemistry.",
+      "changed_ids": [
+        "journal:2026-11-30",
+        "source:2026-11-30-frogg-request",
+        "source:2026-11-30-frogg-inspection",
+        "source:2026-11-30-frogg-choice",
+        "source:2026-11-30-frogg-edit",
+        "source:2026-11-30-fieldwork",
+        "source:2026-11-30-spine",
+        "source:2026-11-30-maul-request",
+        "source:2026-11-30-maul-trace",
+        "source:2026-11-30-tumble-forge",
+        "source:2026-11-30-tumble-fallback",
+        "source:2026-11-30-tumble-restart",
+        "source:2026-11-30-tumble-result",
+        "source:2026-11-30-replit",
+        "source:2026-11-30-chem",
+        "source:2026-11-30-dish-request",
+        "source:2026-11-30-dish-sim",
+        "source:2026-11-30-candle",
+        "source:2026-11-30-candle-ring",
+        "source:2026-11-30-candle-sim",
+        "source:2026-11-30-noise",
+        "claim:2026-11-30-save-review",
+        "claim:2026-11-30-maul",
+        "claim:2026-11-30-tumblebug-route",
+        "claim:2026-11-30-dish",
+        "claim:2026-11-30-candle",
+        "claim:2026-11-30-noise",
+        "claim:2026-11-30-chem",
+        "claim:2026-11-30-save-copy",
+        "claim:2026-11-30-save-delivery",
+        "claim:2026-11-30-portfolio",
+        "claim:2026-11-30-maul-source",
+        "claim:2026-11-30-tumblebug",
+        "claim:2026-11-30-telemetry",
+        "claim:2026-11-30-replit"
+      ]
+    }
+  ]
+}

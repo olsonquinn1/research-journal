@@ -1,0 +1,563 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-12-01",
+  "date": "2026-12-01",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-12-02T13:47:54.210Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "The visible day leaned toward exploratory prototyping: a physical optics observation fed a simulation, a small DIY post became a search seed, and a photo of an old PC turned into a digital-twin idea. Lab upkeep ran alongside those experiments.",
+    "source_ids": [
+      "source:2026-12-01-ceiling",
+      "source:2026-12-01-curved-card",
+      "source:2026-12-01-optics",
+      "source:2026-12-01-reflex-search",
+      "source:2026-12-01-twin",
+      "source:2026-12-01-forge-off"
+    ]
+  },
+  "project_tags": [
+    "digital-twins",
+    "electronics",
+    "games",
+    "hardware",
+    "homelab",
+    "meadow-orb",
+    "optics",
+    "physics-sim",
+    "reflex",
+    "tooling"
+  ],
+  "sources": [
+    {
+      "id": "source:2026-12-01-optics",
+      "chat_title": "Create Optical Simulation Page",
+      "chat_id": "6b0ea2cc-166c-83ea-8b97-74d674ce962c",
+      "message_id": "5fd46b6a-e819-4698-82e8-3ca26e6dc9bd",
+      "url": "https://chatgpt.com/c/6b0ea2cc-166c-83ea-8b97-74d674ce962c?messageId=5fd46b6a-e819-4698-82e8-3ca26e6dc9bd",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-01-optics-reply",
+      "chat_title": "Create Optical Simulation Page",
+      "chat_id": "6b0ea2cc-166c-83ea-8b97-74d674ce962c",
+      "message_id": "e4516e2e-12da-5a81-9a7c-8ef6731c0099",
+      "url": "https://chatgpt.com/c/6b0ea2cc-166c-83ea-8b97-74d674ce962c?messageId=e4516e2e-12da-5a81-9a7c-8ef6731c0099",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-01-reflex-search",
+      "chat_title": "Examine Post Scrape Info",
+      "chat_id": "6b0e64dd-0834-83e9-a6ce-ee2b4fba93a7",
+      "message_id": "20b00d68-4dc9-4c18-a7c3-2e85084a7be1",
+      "url": "https://chatgpt.com/c/6b0e64dd-0834-83e9-a6ce-ee2b4fba93a7?messageId=20b00d68-4dc9-4c18-a7c3-2e85084a7be1",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-01-reflex-search-reply",
+      "chat_title": "Examine Post Scrape Info",
+      "chat_id": "6b0e64dd-0834-83e9-a6ce-ee2b4fba93a7",
+      "message_id": "7b104189-5d8b-5152-9bc2-2c6d9765e63e",
+      "url": "https://chatgpt.com/c/6b0e64dd-0834-83e9-a6ce-ee2b4fba93a7?messageId=7b104189-5d8b-5152-9bc2-2c6d9765e63e",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-01-gpu-rumor",
+      "chat_title": "Fact Check RTX 60 Schedule",
+      "chat_id": "6b0ed8e7-b118-83ea-99a6-949281de5898",
+      "message_id": "d316b0a1-de08-4238-8444-d641f1b91e8c",
+      "url": "https://chatgpt.com/c/6b0ed8e7-b118-83ea-99a6-949281de5898?messageId=d316b0a1-de08-4238-8444-d641f1b91e8c",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-01-gpu-rumor-reply",
+      "chat_title": "Fact Check RTX 60 Schedule",
+      "chat_id": "6b0ed8e7-b118-83ea-99a6-949281de5898",
+      "message_id": "e04638e8-1316-5340-b178-3c8d63446dcb",
+      "url": "https://chatgpt.com/c/6b0ed8e7-b118-83ea-99a6-949281de5898?messageId=e04638e8-1316-5340-b178-3c8d63446dcb",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-01-ceiling",
+      "chat_title": "Create Optical Simulation Page",
+      "chat_id": "6b0ea2cc-166c-83ea-8b97-74d674ce962c",
+      "message_id": "d4d1f502-bce4-4938-b724-348671827fa4",
+      "url": "https://chatgpt.com/c/6b0ea2cc-166c-83ea-8b97-74d674ce962c?messageId=d4d1f502-bce4-4938-b724-348671827fa4",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-01-curved-card",
+      "chat_title": "Create Optical Simulation Page",
+      "chat_id": "6b0ea2cc-166c-83ea-8b97-74d674ce962c",
+      "message_id": "b6196651-1248-404d-9aed-05c695c577d1",
+      "url": "https://chatgpt.com/c/6b0ea2cc-166c-83ea-8b97-74d674ce962c?messageId=b6196651-1248-404d-9aed-05c695c577d1",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-01-stereo",
+      "chat_title": "Create Optical Simulation Page",
+      "chat_id": "6b0ea2cc-166c-83ea-8b97-74d674ce962c",
+      "message_id": "9d25e2cb-88c0-410d-80cb-11a26de86216",
+      "url": "https://chatgpt.com/c/6b0ea2cc-166c-83ea-8b97-74d674ce962c?messageId=9d25e2cb-88c0-410d-80cb-11a26de86216",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-01-stereo-reply",
+      "chat_title": "Create Optical Simulation Page",
+      "chat_id": "6b0ea2cc-166c-83ea-8b97-74d674ce962c",
+      "message_id": "b0f96cf1-7e0d-5247-a658-13e3d09100ff",
+      "url": "https://chatgpt.com/c/6b0ea2cc-166c-83ea-8b97-74d674ce962c?messageId=b0f96cf1-7e0d-5247-a658-13e3d09100ff",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-01-reflector-array",
+      "chat_title": "Create Optical Simulation Page",
+      "chat_id": "6b0ea2cc-166c-83ea-8b97-74d674ce962c",
+      "message_id": "802be8e6-dc4b-41e2-918f-756b0e4484bb",
+      "url": "https://chatgpt.com/c/6b0ea2cc-166c-83ea-8b97-74d674ce962c?messageId=802be8e6-dc4b-41e2-918f-756b0e4484bb",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-01-reflector-reply",
+      "chat_title": "Create Optical Simulation Page",
+      "chat_id": "6b0ea2cc-166c-83ea-8b97-74d674ce962c",
+      "message_id": "c3952049-898e-5ec6-b6c2-496ef3933efd",
+      "url": "https://chatgpt.com/c/6b0ea2cc-166c-83ea-8b97-74d674ce962c?messageId=c3952049-898e-5ec6-b6c2-496ef3933efd",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-01-pricing-watch",
+      "chat_title": "Monitor pricing changes",
+      "chat_id": "6ac526b0-d84c-83ea-9e4b-a565987ffc6c",
+      "message_id": "08c4ef47-b2cc-581e-afc8-7341aa7f086c",
+      "url": "https://chatgpt.com/c/6ac526b0-d84c-83ea-9e4b-a565987ffc6c?messageId=08c4ef47-b2cc-581e-afc8-7341aa7f086c",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-01-twin",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_881237995278819198ee70f89e9320d8",
+      "url": null,
+      "locator_limitation": "Room and message IDs verified in chat search; no verified HTTPS permalink."
+    },
+    {
+      "id": "source:2026-12-01-gpu-pair",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_74ba8bf2c1ec8191a3ed0e70441f11a8",
+      "url": null,
+      "locator_limitation": "Room and message IDs verified in chat search; no verified HTTPS permalink."
+    },
+    {
+      "id": "source:2026-12-01-gpu-pair-advice",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_48fbd687a6148191af988cee3e55e59a",
+      "url": null,
+      "locator_limitation": "Room and message IDs verified in chat search; no verified HTTPS permalink."
+    },
+    {
+      "id": "source:2026-12-01-forge-power-on",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_90d9c3312fec81919ceb2f5fc1039aa1",
+      "url": null,
+      "locator_limitation": "Room and message IDs verified in chat search; no verified HTTPS permalink."
+    },
+    {
+      "id": "source:2026-12-01-forge-recovered",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_e12f43e5289c8191a7b04737365feaa5",
+      "url": null,
+      "locator_limitation": "Room and message IDs verified in chat search; no verified HTTPS permalink."
+    },
+    {
+      "id": "source:2026-12-01-forge-timeout",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_3f08290dcb60819193e7184069947485",
+      "url": null,
+      "locator_limitation": "Room and message IDs verified in chat search; no verified HTTPS permalink."
+    },
+    {
+      "id": "source:2026-12-01-forge-off",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_1550cfcef0f08191b231d392367d565f",
+      "url": null,
+      "locator_limitation": "Room and message IDs verified in chat search; no verified HTTPS permalink."
+    },
+    {
+      "id": "source:2026-12-01-game-agent",
+      "chat_title": "Dot conversation",
+      "chat_id": "7a552833ab10819ea07949b9b8b52e55",
+      "message_id": "Sentinel_a93ad6cb486c8191bf0ec55d99878324",
+      "url": null,
+      "locator_limitation": "Room and message IDs verified in chat search; no verified HTTPS permalink."
+    }
+  ],
+  "activities": [
+    {
+      "id": "claim:2026-12-01-optics",
+      "text": "Quinn requested an interactive optics lab for a ring of wicks approaching continuous illumination, with controllable lens geometry and alignment.",
+      "occurred_at": "2026-12-01T10:34:51.850000Z",
+      "project_tags": [
+        "optics",
+        "physics-sim"
+      ],
+      "source_ids": [
+        "source:2026-12-01-optics"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-01-physical-optics",
+      "text": "Quinn reported projecting the candle onto the ceiling and seeing crescent-like shapes when he curved a white card. These were observations, not controlled measurements.",
+      "occurred_at": "2026-12-01T11:53:30.993000Z",
+      "project_tags": [
+        "optics"
+      ],
+      "source_ids": [
+        "source:2026-12-01-ceiling",
+        "source:2026-12-01-curved-card"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-01-stereo",
+      "text": "Quinn proposed adding stereo and four interleaved, differently polarized views, then extended the thought experiment to a cluster of shaped reflectors inside a cavity.",
+      "occurred_at": "2026-12-01T12:06:42.379000Z",
+      "project_tags": [
+        "optics",
+        "physics-sim"
+      ],
+      "source_ids": [
+        "source:2026-12-01-stereo",
+        "source:2026-12-01-reflector-array"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-01-scrape",
+      "text": "Quinn requested a bounded Reflex-style exploration from a public DIY sensing post, following the post to the maker and related ideas.",
+      "occurred_at": "2026-12-01T06:10:49.018000Z",
+      "project_tags": [
+        "reflex",
+        "electronics"
+      ],
+      "source_ids": [
+        "source:2026-12-01-reflex-search",
+        "source:2026-12-01-reflex-search-reply"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-01-rtx-rumor",
+      "text": "Quinn asked to verify a rumored GPU schedule. The native response distinguished the report from an officially confirmed product launch window.",
+      "occurred_at": "2026-12-01T14:25:42.620000Z",
+      "project_tags": [
+        "hardware"
+      ],
+      "source_ids": [
+        "source:2026-12-01-gpu-rumor",
+        "source:2026-12-01-gpu-rumor-reply"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-01-legacy-twin",
+      "text": "Quinn proposed a 32-bit twin of a possible old gaming desktop and explored adding two modern GPUs. The hardware suffix and original loadout are unconfirmed; retro software, original hardware, and multi-GPU compute are separate tests.",
+      "occurred_at": "2026-12-01T23:54:49.574849+00:00",
+      "project_tags": [
+        "hardware",
+        "digital-twins"
+      ],
+      "source_ids": [
+        "source:2026-12-01-twin",
+        "source:2026-12-01-gpu-pair",
+        "source:2026-12-01-gpu-pair-advice"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "decisions": [
+    {
+      "id": "claim:2026-12-01-forge-off",
+      "text": "After turning Forge back on earlier, Quinn said he intentionally powered it off for the night. Treat the overnight outage as planned, not an incident.",
+      "occurred_at": "2026-12-02T01:02:45.514223+00:00",
+      "project_tags": [
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-12-01-forge-off",
+        "source:2026-12-01-forge-power-on"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "claim:2026-12-01-optics-page",
+      "text": "The native chat reported creating the optics Space and a simulation page; this is a reported delivery, not an independent check of the page.",
+      "occurred_at": "2026-12-01T11:29:42.718018Z",
+      "project_tags": [
+        "optics",
+        "physics-sim"
+      ],
+      "source_ids": [
+        "source:2026-12-01-optics-reply"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-01-stereo-model",
+      "text": "The native chat reported a polarized stereo bench that separated registration from focus. A later 2D model suggested a brighter mirrored cavity need not produce a stronger normalized motion cue. Neither result established physical performance.",
+      "occurred_at": "2026-12-01T12:16:37.890969Z",
+      "project_tags": [
+        "optics",
+        "physics-sim"
+      ],
+      "source_ids": [
+        "source:2026-12-01-stereo-reply",
+        "source:2026-12-01-reflector-reply"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-01-pricing-monitor",
+      "text": "The standing subscription monitor reported consequential service changes; the discussion was a notification, not a new monitoring setup or purchase.",
+      "occurred_at": "2026-12-01T18:20:52.764468Z",
+      "project_tags": [
+        "tooling"
+      ],
+      "source_ids": [
+        "source:2026-12-01-pricing-watch"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-01-forge-recovery",
+      "text": "Dot reported that the wired connection recovered earlier, the Wi-Fi radio remained blocked, proxy baseline checks matched, and driver warnings could not be read. The later SSH timeout did not observe Forge state; Quinn confirmed the planned shutdown.",
+      "occurred_at": "2026-12-01T13:48:13.151231+00:00",
+      "project_tags": [
+        "homelab",
+        "meadow-orb"
+      ],
+      "source_ids": [
+        "source:2026-12-01-forge-recovered",
+        "source:2026-12-01-forge-timeout",
+        "source:2026-12-01-forge-off"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-01-agent-contest",
+      "text": "Dot surfaced the Generalist Gaming Agents contest as a possible comparison for playable Reflex demos and suggested a bounded practice test. No entry, benchmark, or Quinn decision was observed.",
+      "occurred_at": "2026-12-01T19:38:52.396596+00:00",
+      "project_tags": [
+        "reflex",
+        "games"
+      ],
+      "source_ids": [
+        "source:2026-12-01-game-agent"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "open_threads": [
+    {
+      "id": "claim:2026-12-01-legacy-next",
+      "text": "No twin build or multi-GPU test was requested or performed in the visible exchange. Identify the original hardware and decide whether the first milestone should be a playable period game or observable 32-bit behavior.",
+      "occurred_at": "2026-12-01T23:54:49.574849+00:00",
+      "project_tags": [
+        "hardware",
+        "digital-twins"
+      ],
+      "source_ids": [
+        "source:2026-12-01-twin",
+        "source:2026-12-01-gpu-pair-advice"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "Partial December 1 Eastern coverage from four named native chats and the private Dot conversation. Targeted search does not enumerate the day.",
+    "limitations": [
+      "Access v1 / dates: Activity December 1 05:00 UTC to December 2 05:00 UTC exclusive; retrieved December 2 Eastern. The late Forge shutdown report is in-day; the December 2 morning portfolio redesign, force paths, and microscopy are out-of-day.",
+      "Access v1 / difficulty: Moderate; bounded title and room keyword queries, followed by exact context reads. Elapsed discovery time was not measured.",
+      "Access v1 / accessible: Exact message context for optics, the public-post study, GPU fact-check, and pricing watch, plus exact Dot room IDs for hardware and HomeLab discussions.",
+      "Access v1 / friction: The pricing title search first anchored on an October message; latest context identified the December 1 update. A separate current chat update can contain older turns; individual timestamps controlled inclusion.",
+      "Access v1 / impact: Unindexed or unqueried conversations may be missing. Native test and delivery statements are reported outcomes; raw archives and live runtimes were not inspected.",
+      "Access v1 / fallback: Used returned message timestamps and deep links, and exact room/message IDs when a verified HTTPS permalink was unavailable.",
+      "Access v1 / proposal: Keep one dated, exact handoff per project with source link and separate proposal, build, test, and deployment status."
+    ],
+    "complete_chat_coverage_claimed": false
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-12-02T13:47:54.210Z",
+      "summary": "Initial partial December 1 entry covering optics, Reflex exploration, hardware, HomeLab, and standing tool monitoring.",
+      "changed_ids": [
+        "journal:2026-12-01",
+        "source:2026-12-01-optics",
+        "source:2026-12-01-optics-reply",
+        "source:2026-12-01-reflex-search",
+        "source:2026-12-01-reflex-search-reply",
+        "source:2026-12-01-gpu-rumor",
+        "source:2026-12-01-gpu-rumor-reply",
+        "source:2026-12-01-ceiling",
+        "source:2026-12-01-curved-card",
+        "source:2026-12-01-stereo",
+        "source:2026-12-01-stereo-reply",
+        "source:2026-12-01-reflector-array",
+        "source:2026-12-01-reflector-reply",
+        "source:2026-12-01-pricing-watch",
+        "source:2026-12-01-twin",
+        "source:2026-12-01-gpu-pair",
+        "source:2026-12-01-gpu-pair-advice",
+        "source:2026-12-01-forge-power-on",
+        "source:2026-12-01-forge-recovered",
+        "source:2026-12-01-forge-timeout",
+        "source:2026-12-01-forge-off",
+        "source:2026-12-01-game-agent",
+        "claim:2026-12-01-optics",
+        "claim:2026-12-01-physical-optics",
+        "claim:2026-12-01-stereo",
+        "claim:2026-12-01-scrape",
+        "claim:2026-12-01-rtx-rumor",
+        "claim:2026-12-01-legacy-twin",
+        "claim:2026-12-01-forge-off",
+        "claim:2026-12-01-optics-page",
+        "claim:2026-12-01-stereo-model",
+        "claim:2026-12-01-pricing-monitor",
+        "claim:2026-12-01-forge-recovery",
+        "claim:2026-12-01-agent-contest",
+        "claim:2026-12-01-legacy-next"
+      ]
+    }
+  ]
+}

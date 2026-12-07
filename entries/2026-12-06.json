@@ -1,0 +1,1325 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-12-06",
+  "date": "2026-12-06",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-12-07T13:16:33.378Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "The discoverable work leaned toward hands-on iteration and visual controls: Quinn tested live audio behavior, compared world branches, requested better inspection tools and made the labs easier to browse.",
+    "source_ids": [
+      "source:2026-12-06-488aca2e-eaae-4565-9eea-493d27af8ada",
+      "source:2026-12-06-617e44d7-e494-4d19-8d54-0d828e619d7f",
+      "source:2026-12-06-752fe50d-ca97-4028-92ad-eaefec86b996",
+      "source:2026-12-06-91bfde5a-fb17-4c97-9b17-c880bddf763b",
+      "source:2026-12-06-e951f5a2-28bd-48ee-ad7a-62e068323cab"
+    ]
+  },
+  "project_tags": [
+    "audio",
+    "civitas",
+    "color-thing",
+    "electronics",
+    "field-labs",
+    "hardware",
+    "homelab",
+    "lattice",
+    "meadow-orb",
+    "portfolio",
+    "raspberry-pi",
+    "terrain",
+    "tooling",
+    "visualization",
+    "voxel-wilds"
+  ],
+  "sources": [
+    {
+      "id": "source:2026-12-06-36248382-cbf4-43b2-9bec-48ef9121e123",
+      "chat_title": "View Camera Tracking Hardware",
+      "chat_id": "6b151e50-f1a0-83ea-b412-49345c622a84",
+      "message_id": "36248382-cbf4-43b2-9bec-48ef9121e123",
+      "url": "https://chatgpt.com/c/6b151e50-f1a0-83ea-b412-49345c622a84?messageId=36248382-cbf4-43b2-9bec-48ef9121e123",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-56fd05a9-ca3a-41ea-a891-495d2692dde6",
+      "chat_title": "View Camera Tracking Hardware",
+      "chat_id": "6b151e50-f1a0-83ea-b412-49345c622a84",
+      "message_id": "56fd05a9-ca3a-41ea-a891-495d2692dde6",
+      "url": "https://chatgpt.com/c/6b151e50-f1a0-83ea-b412-49345c622a84?messageId=56fd05a9-ca3a-41ea-a891-495d2692dde6",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-4faef365-d90f-4ef7-b645-47f78a67d133",
+      "chat_title": "View Camera Tracking Hardware",
+      "chat_id": "6b151e50-f1a0-83ea-b412-49345c622a84",
+      "message_id": "4faef365-d90f-4ef7-b645-47f78a67d133",
+      "url": "https://chatgpt.com/c/6b151e50-f1a0-83ea-b412-49345c622a84?messageId=4faef365-d90f-4ef7-b645-47f78a67d133",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-705079ed-42b6-410e-a46e-1a780a07c4a7",
+      "chat_title": "View Camera Tracking Hardware",
+      "chat_id": "6b151e50-f1a0-83ea-b412-49345c622a84",
+      "message_id": "705079ed-42b6-410e-a46e-1a780a07c4a7",
+      "url": "https://chatgpt.com/c/6b151e50-f1a0-83ea-b412-49345c622a84?messageId=705079ed-42b6-410e-a46e-1a780a07c4a7",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-661e0dd9-631c-5270-8678-b9132d10b06e",
+      "chat_title": "View Camera Tracking Hardware",
+      "chat_id": "6b151e50-f1a0-83ea-b412-49345c622a84",
+      "message_id": "661e0dd9-631c-5270-8678-b9132d10b06e",
+      "url": "https://chatgpt.com/c/6b151e50-f1a0-83ea-b412-49345c622a84?messageId=661e0dd9-631c-5270-8678-b9132d10b06e",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-f0446399-ae6c-44af-b990-78fe18746878",
+      "chat_title": "Organize HTML Labs",
+      "chat_id": "6b1574ee-3d2c-83ea-9b41-9d80249a9dfd",
+      "message_id": "f0446399-ae6c-44af-b990-78fe18746878",
+      "url": "https://chatgpt.com/c/6b1574ee-3d2c-83ea-9b41-9d80249a9dfd?messageId=f0446399-ae6c-44af-b990-78fe18746878",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-aeb463ca-ba20-40bb-bb46-6574b3ff2efd",
+      "chat_title": "Organize HTML Labs",
+      "chat_id": "6b1574ee-3d2c-83ea-9b41-9d80249a9dfd",
+      "message_id": "aeb463ca-ba20-40bb-bb46-6574b3ff2efd",
+      "url": "https://chatgpt.com/c/6b1574ee-3d2c-83ea-9b41-9d80249a9dfd?messageId=aeb463ca-ba20-40bb-bb46-6574b3ff2efd",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-0d280e46-94d6-4538-8b5c-829a27d38435",
+      "chat_title": "Organize HTML Labs",
+      "chat_id": "6b1574ee-3d2c-83ea-9b41-9d80249a9dfd",
+      "message_id": "0d280e46-94d6-4538-8b5c-829a27d38435",
+      "url": "https://chatgpt.com/c/6b1574ee-3d2c-83ea-9b41-9d80249a9dfd?messageId=0d280e46-94d6-4538-8b5c-829a27d38435",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-c2f82c47-8b19-4acd-ad52-b89f38e2d58e",
+      "chat_title": "Organize HTML Labs",
+      "chat_id": "6b1574ee-3d2c-83ea-9b41-9d80249a9dfd",
+      "message_id": "c2f82c47-8b19-4acd-ad52-b89f38e2d58e",
+      "url": "https://chatgpt.com/c/6b1574ee-3d2c-83ea-9b41-9d80249a9dfd?messageId=c2f82c47-8b19-4acd-ad52-b89f38e2d58e",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-c0fd28b5-7ec0-4ac7-9b1a-5cadd37eec49",
+      "chat_title": "Organize HTML Labs",
+      "chat_id": "6b1574ee-3d2c-83ea-9b41-9d80249a9dfd",
+      "message_id": "c0fd28b5-7ec0-4ac7-9b1a-5cadd37eec49",
+      "url": "https://chatgpt.com/c/6b1574ee-3d2c-83ea-9b41-9d80249a9dfd?messageId=c0fd28b5-7ec0-4ac7-9b1a-5cadd37eec49",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-2f60fb9a-fc9d-486e-9071-7afb85af3702",
+      "chat_title": "Organize HTML Labs",
+      "chat_id": "6b1574ee-3d2c-83ea-9b41-9d80249a9dfd",
+      "message_id": "2f60fb9a-fc9d-486e-9071-7afb85af3702",
+      "url": "https://chatgpt.com/c/6b1574ee-3d2c-83ea-9b41-9d80249a9dfd?messageId=2f60fb9a-fc9d-486e-9071-7afb85af3702",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-178055d5-ad5a-441e-93f3-30ce06d434dd",
+      "chat_title": "Organize HTML Labs",
+      "chat_id": "6b1574ee-3d2c-83ea-9b41-9d80249a9dfd",
+      "message_id": "178055d5-ad5a-441e-93f3-30ce06d434dd",
+      "url": "https://chatgpt.com/c/6b1574ee-3d2c-83ea-9b41-9d80249a9dfd?messageId=178055d5-ad5a-441e-93f3-30ce06d434dd",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-d91434d8-e660-5ecc-bf85-0d5a1fe5053a",
+      "chat_title": "Organize HTML Labs",
+      "chat_id": "6b1574ee-3d2c-83ea-9b41-9d80249a9dfd",
+      "message_id": "d91434d8-e660-5ecc-bf85-0d5a1fe5053a",
+      "url": "https://chatgpt.com/c/6b1574ee-3d2c-83ea-9b41-9d80249a9dfd?messageId=d91434d8-e660-5ecc-bf85-0d5a1fe5053a",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-efdc3ebd-2608-53b5-b769-c52747966649",
+      "chat_title": "Organize HTML Labs",
+      "chat_id": "6b1574ee-3d2c-83ea-9b41-9d80249a9dfd",
+      "message_id": "efdc3ebd-2608-53b5-b769-c52747966649",
+      "url": "https://chatgpt.com/c/6b1574ee-3d2c-83ea-9b41-9d80249a9dfd?messageId=efdc3ebd-2608-53b5-b769-c52747966649",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-91bfde5a-fb17-4c97-9b17-c880bddf763b",
+      "chat_title": "Organize HTML Labs",
+      "chat_id": "6b15c6df-23f8-83ea-a3ef-4fa7abb128b1",
+      "message_id": "91bfde5a-fb17-4c97-9b17-c880bddf763b",
+      "url": "https://chatgpt.com/c/6b15c6df-23f8-83ea-a3ef-4fa7abb128b1?messageId=91bfde5a-fb17-4c97-9b17-c880bddf763b",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-1f6803a5-4181-4b6c-9368-f6a31a3dcb4b",
+      "chat_title": "Organize HTML Labs",
+      "chat_id": "6b15c6df-23f8-83ea-a3ef-4fa7abb128b1",
+      "message_id": "1f6803a5-4181-4b6c-9368-f6a31a3dcb4b",
+      "url": "https://chatgpt.com/c/6b15c6df-23f8-83ea-a3ef-4fa7abb128b1?messageId=1f6803a5-4181-4b6c-9368-f6a31a3dcb4b",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-37be13e5-7c86-4bd9-b0cd-9988f3596133",
+      "chat_title": "Organize HTML Labs",
+      "chat_id": "6b15c6df-23f8-83ea-a3ef-4fa7abb128b1",
+      "message_id": "37be13e5-7c86-4bd9-b0cd-9988f3596133",
+      "url": "https://chatgpt.com/c/6b15c6df-23f8-83ea-a3ef-4fa7abb128b1?messageId=37be13e5-7c86-4bd9-b0cd-9988f3596133",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-2c8f78c8-2864-5ca6-9579-9c5debb3d72f",
+      "chat_title": "Organize HTML Labs",
+      "chat_id": "6b15c6df-23f8-83ea-a3ef-4fa7abb128b1",
+      "message_id": "2c8f78c8-2864-5ca6-9579-9c5debb3d72f",
+      "url": "https://chatgpt.com/c/6b15c6df-23f8-83ea-a3ef-4fa7abb128b1?messageId=2c8f78c8-2864-5ca6-9579-9c5debb3d72f",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-93297852-6cdf-55ca-b237-b1e539600794",
+      "chat_title": "Organize HTML Labs",
+      "chat_id": "6b15c6df-23f8-83ea-a3ef-4fa7abb128b1",
+      "message_id": "93297852-6cdf-55ca-b237-b1e539600794",
+      "url": "https://chatgpt.com/c/6b15c6df-23f8-83ea-a3ef-4fa7abb128b1?messageId=93297852-6cdf-55ca-b237-b1e539600794",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-d118015f-13bc-5193-9b7a-d92f09e6f280",
+      "chat_title": "Organize HTML Labs",
+      "chat_id": "6b15c6df-23f8-83ea-a3ef-4fa7abb128b1",
+      "message_id": "d118015f-13bc-5193-9b7a-d92f09e6f280",
+      "url": "https://chatgpt.com/c/6b15c6df-23f8-83ea-a3ef-4fa7abb128b1?messageId=d118015f-13bc-5193-9b7a-d92f09e6f280",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-a7fcb4c1-085b-5b11-bd1a-f5aba85877e0",
+      "chat_title": "Organize HTML Labs",
+      "chat_id": "6b15c6df-23f8-83ea-a3ef-4fa7abb128b1",
+      "message_id": "a7fcb4c1-085b-5b11-bd1a-f5aba85877e0",
+      "url": "https://chatgpt.com/c/6b15c6df-23f8-83ea-a3ef-4fa7abb128b1?messageId=a7fcb4c1-085b-5b11-bd1a-f5aba85877e0",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-65f0ee21-edd3-42b5-94ee-05d0939201d3",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "65f0ee21-edd3-42b5-94ee-05d0939201d3",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=65f0ee21-edd3-42b5-94ee-05d0939201d3",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-f88fd33e-ccd4-471f-aa39-69e498d607ef",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "f88fd33e-ccd4-471f-aa39-69e498d607ef",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=f88fd33e-ccd4-471f-aa39-69e498d607ef",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-9ce325a1-4c15-518a-ad45-25cd6820e728",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "9ce325a1-4c15-518a-ad45-25cd6820e728",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=9ce325a1-4c15-518a-ad45-25cd6820e728",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-617e44d7-e494-4d19-8d54-0d828e619d7f",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "617e44d7-e494-4d19-8d54-0d828e619d7f",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=617e44d7-e494-4d19-8d54-0d828e619d7f",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-e29bafb1-55e2-5f36-90c9-ec184f580eed",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "e29bafb1-55e2-5f36-90c9-ec184f580eed",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=e29bafb1-55e2-5f36-90c9-ec184f580eed",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-25e4e79e-ad7b-457f-b910-d7d704170969",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "25e4e79e-ad7b-457f-b910-d7d704170969",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=25e4e79e-ad7b-457f-b910-d7d704170969",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-58822d2b-bf32-594d-8267-ab8c2796666f",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "58822d2b-bf32-594d-8267-ab8c2796666f",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=58822d2b-bf32-594d-8267-ab8c2796666f",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-752fe50d-ca97-4028-92ad-eaefec86b996",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "752fe50d-ca97-4028-92ad-eaefec86b996",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=752fe50d-ca97-4028-92ad-eaefec86b996",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-f63713d7-58fa-54b2-b91f-f3efb25bff8f",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "f63713d7-58fa-54b2-b91f-f3efb25bff8f",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=f63713d7-58fa-54b2-b91f-f3efb25bff8f",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-cddf4cf0-dc47-4148-84b1-8ecf1f1969a3",
+      "chat_title": "Marching Cubes Demo",
+      "chat_id": "6b159f76-6f50-83ea-ad21-0af289411fa5",
+      "message_id": "cddf4cf0-dc47-4148-84b1-8ecf1f1969a3",
+      "url": "https://chatgpt.com/c/6b159f76-6f50-83ea-ad21-0af289411fa5?messageId=cddf4cf0-dc47-4148-84b1-8ecf1f1969a3",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-9592d73d-ebea-59c6-8f60-c462eae651c8",
+      "chat_title": "Marching Cubes Demo",
+      "chat_id": "6b159f76-6f50-83ea-ad21-0af289411fa5",
+      "message_id": "9592d73d-ebea-59c6-8f60-c462eae651c8",
+      "url": "https://chatgpt.com/c/6b159f76-6f50-83ea-ad21-0af289411fa5?messageId=9592d73d-ebea-59c6-8f60-c462eae651c8",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-85bac9f6-b69a-4e5c-af9c-41e17e7b518b",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "85bac9f6-b69a-4e5c-af9c-41e17e7b518b",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=85bac9f6-b69a-4e5c-af9c-41e17e7b518b",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-36105d99-8d53-483a-9b59-eaa3bf4aa278",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "36105d99-8d53-483a-9b59-eaa3bf4aa278",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=36105d99-8d53-483a-9b59-eaa3bf4aa278",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-fe2cc9d9-a46f-4223-a4c4-ef526cf72429",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "fe2cc9d9-a46f-4223-a4c4-ef526cf72429",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=fe2cc9d9-a46f-4223-a4c4-ef526cf72429",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-488aca2e-eaae-4565-9eea-493d27af8ada",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "488aca2e-eaae-4565-9eea-493d27af8ada",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=488aca2e-eaae-4565-9eea-493d27af8ada",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-108e5597-a373-4482-af65-cea9d2b10c36",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "108e5597-a373-4482-af65-cea9d2b10c36",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=108e5597-a373-4482-af65-cea9d2b10c36",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-e361c37d-6e21-56c9-aae8-270d31d0b8a8",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "e361c37d-6e21-56c9-aae8-270d31d0b8a8",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=e361c37d-6e21-56c9-aae8-270d31d0b8a8",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-eabb1018-febc-5c1e-89eb-b9443d7ff697",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "eabb1018-febc-5c1e-89eb-b9443d7ff697",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=eabb1018-febc-5c1e-89eb-b9443d7ff697",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-4c5d2ff9-1ff8-57b2-ab99-a774e7e119b7",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "4c5d2ff9-1ff8-57b2-ab99-a774e7e119b7",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=4c5d2ff9-1ff8-57b2-ab99-a774e7e119b7",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-e0d3d397-65a7-5f1e-a8e2-8fe92027ce8a",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "e0d3d397-65a7-5f1e-a8e2-8fe92027ce8a",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=e0d3d397-65a7-5f1e-a8e2-8fe92027ce8a",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-db2cb882-655a-46c7-aa4d-b17f75d06899",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "db2cb882-655a-46c7-aa4d-b17f75d06899",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=db2cb882-655a-46c7-aa4d-b17f75d06899",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-2cff79ef-a355-4934-bf8f-cc07700145b7",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "2cff79ef-a355-4934-bf8f-cc07700145b7",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=2cff79ef-a355-4934-bf8f-cc07700145b7",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-9db866c1-507e-4a1d-bde4-6bb2220db9aa",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "9db866c1-507e-4a1d-bde4-6bb2220db9aa",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=9db866c1-507e-4a1d-bde4-6bb2220db9aa",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-a90c6a20-b043-403a-bb32-b6996301a71c",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "a90c6a20-b043-403a-bb32-b6996301a71c",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=a90c6a20-b043-403a-bb32-b6996301a71c",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-0f32104d-b2c0-49b3-8186-2e162de76830",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "0f32104d-b2c0-49b3-8186-2e162de76830",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=0f32104d-b2c0-49b3-8186-2e162de76830",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-670b99af-9c83-4aeb-afd2-10a5c36d4cc0",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "670b99af-9c83-4aeb-afd2-10a5c36d4cc0",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=670b99af-9c83-4aeb-afd2-10a5c36d4cc0",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-c78472a1-9d66-4298-87e6-8ee629e0a414",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "c78472a1-9d66-4298-87e6-8ee629e0a414",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=c78472a1-9d66-4298-87e6-8ee629e0a414",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-35e508cd-e24d-567f-b441-18f6ada896d4",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "35e508cd-e24d-567f-b441-18f6ada896d4",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=35e508cd-e24d-567f-b441-18f6ada896d4",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-8081f028-3921-5576-9d2e-df5cf1a34b4b",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "8081f028-3921-5576-9d2e-df5cf1a34b4b",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=8081f028-3921-5576-9d2e-df5cf1a34b4b",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-756572cf-56c3-5375-bb6b-204e8218f6d9",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "756572cf-56c3-5375-bb6b-204e8218f6d9",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=756572cf-56c3-5375-bb6b-204e8218f6d9",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-cb1b60df-dbfd-47db-bedd-d03302abc0d5",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "cb1b60df-dbfd-47db-bedd-d03302abc0d5",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=cb1b60df-dbfd-47db-bedd-d03302abc0d5",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-0ab511e7-9a9a-4489-a1c5-b685f8a7777b",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "0ab511e7-9a9a-4489-a1c5-b685f8a7777b",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=0ab511e7-9a9a-4489-a1c5-b685f8a7777b",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-9bb9d5bd-4f27-466f-a56a-780a757313c6",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "9bb9d5bd-4f27-466f-a56a-780a757313c6",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=9bb9d5bd-4f27-466f-a56a-780a757313c6",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-22d8bb46-63b5-44cf-80af-a4ffb7822bdf",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "22d8bb46-63b5-44cf-80af-a4ffb7822bdf",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=22d8bb46-63b5-44cf-80af-a4ffb7822bdf",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-864bb79c-bdb5-540e-a095-9ecc4e2172fe",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "864bb79c-bdb5-540e-a095-9ecc4e2172fe",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=864bb79c-bdb5-540e-a095-9ecc4e2172fe",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-f37cf219-ee20-58ce-8604-8f4407a9f7d7",
+      "chat_title": "Color Thing Auto EQ Review",
+      "chat_id": "6b11fc94-bca0-83ea-9829-5c5e95cd0347",
+      "message_id": "f37cf219-ee20-58ce-8604-8f4407a9f7d7",
+      "url": "https://chatgpt.com/c/6b11fc94-bca0-83ea-9829-5c5e95cd0347?messageId=f37cf219-ee20-58ce-8604-8f4407a9f7d7",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-e951f5a2-28bd-48ee-ad7a-62e068323cab",
+      "chat_title": "Pico Bench",
+      "chat_id": "6adcf010-3668-83ea-a5eb-3d91cab124db",
+      "message_id": "e951f5a2-28bd-48ee-ad7a-62e068323cab",
+      "url": "https://chatgpt.com/c/6adcf010-3668-83ea-a5eb-3d91cab124db?messageId=e951f5a2-28bd-48ee-ad7a-62e068323cab",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-06-16b3ca36-8314-5047-a5ab-7217354550ed",
+      "chat_title": "Pico Bench",
+      "chat_id": "6adcf010-3668-83ea-a5eb-3d91cab124db",
+      "message_id": "16b3ca36-8314-5047-a5ab-7217354550ed",
+      "url": "https://chatgpt.com/c/6adcf010-3668-83ea-a5eb-3d91cab124db?messageId=16b3ca36-8314-5047-a5ab-7217354550ed",
+      "locator_limitation": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "claim:2026-12-06-maul-enumeration",
+      "text": "Quinn looked for Maul’s camera and integrated eye tracker in Xubuntu with USB, video-node and kernel checks, then observed the red emitter recur without a new device event.",
+      "occurred_at": "2026-12-06T08:36:05.327Z",
+      "project_tags": [
+        "homelab",
+        "hardware"
+      ],
+      "source_ids": [
+        "source:2026-12-06-36248382-cbf4-43b2-9bec-48ef9121e123",
+        "source:2026-12-06-56fd05a9-ca3a-41ea-a891-495d2692dde6",
+        "source:2026-12-06-4faef365-d90f-4ef7-b645-47f78a67d133",
+        "source:2026-12-06-705079ed-42b6-410e-a46e-1a780a07c4a7"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-field-labs-catalog",
+      "text": "Quinn asked to organize the existing HTML experiments for his portfolio preview. The first ZIP upload showed no progress, and he requested smaller collection bundles.",
+      "occurred_at": "2026-12-06T14:45:50.613Z",
+      "project_tags": [
+        "field-labs",
+        "portfolio"
+      ],
+      "source_ids": [
+        "source:2026-12-06-f0446399-ae6c-44af-b990-78fe18746878",
+        "source:2026-12-06-aeb463ca-ba20-40bb-bb46-6574b3ff2efd",
+        "source:2026-12-06-0d280e46-94d6-4538-8b5c-829a27d38435"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-field-labs-pass",
+      "text": "Quinn reported the first enrollment guard required newer Python; the revised guard self-test succeeded on Python 3.6.8 and he reported PASS ready.",
+      "occurred_at": "2026-12-06T18:38:18.846Z",
+      "project_tags": [
+        "field-labs",
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-12-06-c0fd28b5-7ec0-4ac7-9b1a-5cadd37eec49",
+        "source:2026-12-06-2f60fb9a-fc9d-486e-9071-7afb85af3702",
+        "source:2026-12-06-178055d5-ad5a-441e-93f3-30ce06d434dd"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-marching-cubes-demo",
+      "text": "Quinn asked for a separate interactive marching cubes explanation, not only terrain smoothing inside Voxel Wilds.",
+      "occurred_at": "2026-12-06T17:46:47.176Z",
+      "project_tags": [
+        "terrain",
+        "visualization"
+      ],
+      "source_ids": [
+        "source:2026-12-06-cddf4cf0-dc47-4148-84b1-8ecf1f1969a3"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-live-av-user-witness",
+      "text": "With SteelSeries Sonar Aux playing, Quinn confirmed agent speed visibly responding to the music. This is a user observation, not an end-to-end latency measurement.",
+      "occurred_at": "2026-12-06T17:37:19.240Z",
+      "project_tags": [
+        "color-thing",
+        "audio"
+      ],
+      "source_ids": [
+        "source:2026-12-06-488aca2e-eaae-4565-9eea-493d27af8ada",
+        "source:2026-12-06-108e5597-a373-4482-af65-cea9d2b10c36"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-av-preset-audition",
+      "text": "Quinn clarified that old configurations were references for new setups, then asked to apply the three presets and capture each while playing Aux audio.",
+      "occurred_at": "2026-12-06T23:34:29.956Z",
+      "project_tags": [
+        "color-thing",
+        "audio"
+      ],
+      "source_ids": [
+        "source:2026-12-06-cb1b60df-dbfd-47db-bedd-d03302abc0d5",
+        "source:2026-12-06-0ab511e7-9a9a-4489-a1c5-b685f8a7777b",
+        "source:2026-12-06-9bb9d5bd-4f27-466f-a56a-780a757313c6",
+        "source:2026-12-06-22d8bb46-63b5-44cf-80af-a4ffb7822bdf"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-pico-console-request",
+      "text": "Quinn requested a PicoBench startup and a console that shows useful status like the control-plane tunnel.",
+      "occurred_at": "2026-12-06T21:09:45.322Z",
+      "project_tags": [
+        "electronics",
+        "raspberry-pi",
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-12-06-e951f5a2-28bd-48ee-ad7a-62e068323cab"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "decisions": [
+    {
+      "id": "claim:2026-12-06-field-labs-authority",
+      "text": "Quinn requested a separate site-management lane with ROOT, PASS and NONE over the existing Sentinel tunnel, with its own key.",
+      "occurred_at": "2026-12-06T16:55:15.036Z",
+      "project_tags": [
+        "field-labs",
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-12-06-c2f82c47-8b19-4acd-ad52-b89f38e2d58e"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Dedicated Field Labs hosting access lane through Sentinel.",
+        "source_ids": [
+          "source:2026-12-06-c2f82c47-8b19-4acd-ad52-b89f38e2d58e"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-field-labs-previews",
+      "text": "Quinn asked for previews in the lab index, a more intentional Candle Wick presentation and a dedicated website service lane in Authorization.",
+      "occurred_at": "2026-12-06T23:01:27.125Z",
+      "project_tags": [
+        "field-labs",
+        "portfolio",
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-12-06-91bfde5a-fb17-4c97-9b17-c880bddf763b",
+        "source:2026-12-06-1f6803a5-4181-4b6c-9368-f6a31a3dcb4b",
+        "source:2026-12-06-37be13e5-7c86-4bd9-b0cd-9988f3596133"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-voxel-civitas",
+      "text": "Quinn connected Voxel Wilds to Civitas and Meadow Orb: gentler roads, terrain work, hunger and deaths, infrastructure tied to local supply, and a review of their project notes.",
+      "occurred_at": "2026-12-06T15:37:55.510Z",
+      "project_tags": [
+        "voxel-wilds",
+        "civitas",
+        "meadow-orb"
+      ],
+      "source_ids": [
+        "source:2026-12-06-65f0ee21-edd3-42b5-94ee-05d0939201d3",
+        "source:2026-12-06-f88fd33e-ccd4-471f-aa39-69e498d607ef"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-voxel-storm-request",
+      "text": "Quinn asked to run the matched world trial and to try a light marching-cubes terrain pass.",
+      "occurred_at": "2026-12-06T17:46:06.533Z",
+      "project_tags": [
+        "voxel-wilds",
+        "terrain"
+      ],
+      "source_ids": [
+        "source:2026-12-06-617e44d7-e494-4d19-8d54-0d828e619d7f"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "explicitly_authorized",
+        "scope": "Run the proposed Voxel Wilds trial and add a light terrain-smoothing pass.",
+        "source_ids": [
+          "source:2026-12-06-617e44d7-e494-4d19-8d54-0d828e619d7f"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-voxel-frontier",
+      "text": "Quinn asked for visually distinct raiders and woodlanders, defenses, metals and possible barter, prettier water and roads, and living plants and animals rather than static producers.",
+      "occurred_at": "2026-12-06T18:32:44.987Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-06-25e4e79e-ad7b-457f-b910-d7d704170969"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-voxel-lenses",
+      "text": "Quinn wanted new lenses for paths and fighting and roads with straight runs, curves and agreeable junction angles.",
+      "occurred_at": "2026-12-06T19:08:19.743Z",
+      "project_tags": [
+        "voxel-wilds",
+        "terrain"
+      ],
+      "source_ids": [
+        "source:2026-12-06-752fe50d-ca97-4028-92ad-eaefec86b996"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-live-av-intent",
+      "text": "Quinn asked for a full million-agent OG preset and a live parameter path, not another song render. He approved opening the Workstation session.",
+      "occurred_at": "2026-12-06T17:06:48.704Z",
+      "project_tags": [
+        "color-thing",
+        "audio",
+        "lattice"
+      ],
+      "source_ids": [
+        "source:2026-12-06-85bac9f6-b69a-4e5c-af9c-41e17e7b518b",
+        "source:2026-12-06-36105d99-8d53-483a-9b59-eaa3bf4aa278",
+        "source:2026-12-06-fe2cc9d9-a46f-4223-a4c4-ef526cf72429"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-av-routes",
+      "text": "Quinn requested right bias, original RGB weight/gain vectors, per-setting channel routing and strength, better panels, and Height Deposit range ±0.02. He requested a quick reference to avoid rediscovering controls.",
+      "occurred_at": "2026-12-06T17:41:00.430Z",
+      "project_tags": [
+        "color-thing",
+        "audio",
+        "tooling"
+      ],
+      "source_ids": [
+        "source:2026-12-06-db2cb882-655a-46c7-aa4d-b17f75d06899",
+        "source:2026-12-06-2cff79ef-a355-4934-bf8f-cc07700145b7",
+        "source:2026-12-06-9db866c1-507e-4a1d-bde4-6bb2220db9aa",
+        "source:2026-12-06-a90c6a20-b043-403a-bb32-b6996301a71c",
+        "source:2026-12-06-0f32104d-b2c0-49b3-8186-2e162de76830",
+        "source:2026-12-06-670b99af-9c83-4aeb-afd2-10a5c36d4cc0",
+        "source:2026-12-06-c78472a1-9d66-4298-87e6-8ee629e0a414"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "claim:2026-12-06-field-labs-enrollment",
+      "text": "The hosting-lane owner reported a NONE denial even while Sentinel was ROOT, followed by a successful read-only PASS listing after enrollment. This demonstrates the reported probe, not all write denials or revocation behavior.",
+      "occurred_at": "2026-12-06T18:49:57.901Z",
+      "project_tags": [
+        "field-labs",
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-12-06-d91434d8-e660-5ecc-bf85-0d5a1fe5053a",
+        "source:2026-12-06-efdc3ebd-2608-53b5-b769-c52747966649",
+        "source:2026-12-06-178055d5-ad5a-441e-93f3-30ce06d434dd"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-field-labs-publication",
+      "text": "The owner reported publishing a searchable index and 42 labs, then adding previews, filtering and coordinated navigation for Candle Bench, Wick Orientation and Wick Tracking. This report concerns Field Labs, not a replacement of the portfolio root.",
+      "occurred_at": "2026-12-06T20:52:44.928Z",
+      "project_tags": [
+        "field-labs",
+        "portfolio"
+      ],
+      "source_ids": [
+        "source:2026-12-06-2c8f78c8-2864-5ca6-9579-9c5debb3d72f",
+        "source:2026-12-06-93297852-6cdf-55ca-b237-b1e539600794",
+        "source:2026-12-06-d118015f-13bc-5193-9b7a-d92f09e6f280"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-voxel-causal-synthesis",
+      "text": "The development thread compared the predecessor projects and identified path accessibility and food transport as the next settlement test rather than assuming that more storage alone helps.",
+      "occurred_at": "2026-12-06T16:58:43.458Z",
+      "project_tags": [
+        "voxel-wilds",
+        "civitas",
+        "meadow-orb"
+      ],
+      "source_ids": [
+        "source:2026-12-06-9ce325a1-4c15-518a-ad45-25cd6820e728",
+        "source:2026-12-06-f88fd33e-ccd4-471f-aa39-69e498d607ef"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-voxel-storm",
+      "text": "The reported one-seed, same-checkpoint replay compared a single pantry with a second store. Spoilage fell from six portions to zero, but severe hunger rose from 19 to 92 person-seconds and 24 portions were stranded across the river. A soft-versus-classic terrain toggle shipped; this is not a multi-seed generalization.",
+      "occurred_at": "2026-12-06T17:57:56.261Z",
+      "project_tags": [
+        "voxel-wilds",
+        "terrain"
+      ],
+      "source_ids": [
+        "source:2026-12-06-e29bafb1-55e2-5f36-90c9-ec184f580eed",
+        "source:2026-12-06-617e44d7-e494-4d19-8d54-0d828e619d7f"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-voxel-living",
+      "text": "The owner reported finite metal processing and barter, reproducing foliage and deer, canopy-aware bush placement and a private playable build. Two reported seeds across six villages produced 78 raids, 12 breaches and 50 trades.",
+      "occurred_at": "2026-12-06T18:52:45.478Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-06-58822d2b-bf32-594d-8267-ab8c2796666f",
+        "source:2026-12-06-25e4e79e-ad7b-457f-b910-d7d704170969"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-voxel-road-grade",
+      "text": "The owner reported five additional lenses and roads with cleaner joins and cut-and-fill, with 31 tests passing and 124 paving starts. These counts are not a measured grade histogram or manual visual approval.",
+      "occurred_at": "2026-12-06T19:20:56.310Z",
+      "project_tags": [
+        "voxel-wilds",
+        "terrain"
+      ],
+      "source_ids": [
+        "source:2026-12-06-f63713d7-58fa-54b2-b91f-f3efb25bff8f",
+        "source:2026-12-06-752fe50d-ca97-4028-92ad-eaefec86b996"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-marching-cubes-check",
+      "text": "The demo owner reported an adjustable single cube and a whole-field sweep; default geometry produced 824 triangles across 416 surface cells. Browser rendering was not verified in that handoff.",
+      "occurred_at": "2026-12-06T17:48:09.507Z",
+      "project_tags": [
+        "terrain",
+        "visualization"
+      ],
+      "source_ids": [
+        "source:2026-12-06-9592d73d-ebea-59c6-8f60-c462eae651c8",
+        "source:2026-12-06-cddf4cf0-dc47-4148-84b1-8ecf1f1969a3"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-live-av-receipt",
+      "text": "The owner reported a running million-agent session, live FFT parameter writes, and three updated control panels. The mixer includes per-setting strengths, shared Auto EQ and editable parameter routing.",
+      "occurred_at": "2026-12-06T18:51:17.975Z",
+      "project_tags": [
+        "color-thing",
+        "audio",
+        "lattice"
+      ],
+      "source_ids": [
+        "source:2026-12-06-e361c37d-6e21-56c9-aae8-270d31d0b8a8",
+        "source:2026-12-06-eabb1018-febc-5c1e-89eb-b9443d7ff697",
+        "source:2026-12-06-4c5d2ff9-1ff8-57b2-ab99-a774e7e119b7",
+        "source:2026-12-06-e0d3d397-65a7-5f1e-a8e2-8fe92027ce8a"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-av-quick-lookup",
+      "text": "The owner reported setting the Height Deposit range to ±0.02 and saving a control lookup with a confirmed catalog route. Two to three calls for a later adjustment is a target, not a measured result.",
+      "occurred_at": "2026-12-06T23:14:16.210Z",
+      "project_tags": [
+        "color-thing",
+        "tooling"
+      ],
+      "source_ids": [
+        "source:2026-12-06-35e508cd-e24d-567f-b441-18f6ada896d4",
+        "source:2026-12-06-8081f028-3921-5576-9d2e-df5cf1a34b4b",
+        "source:2026-12-06-756572cf-56c3-5375-bb6b-204e8218f6d9",
+        "source:2026-12-06-c78472a1-9d66-4298-87e6-8ee629e0a414"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-av-audition-result",
+      "text": "Prism Loom, Stereo Undertow and Hex Dunes all retained horizontal bands in owner-reported live captures. Field colors differed, but the presets ran sequentially in an evolving world and over different audio passages. Native direction lock is independent of preset changes.",
+      "occurred_at": "2026-12-06T23:50:52.099Z",
+      "project_tags": [
+        "color-thing",
+        "audio"
+      ],
+      "source_ids": [
+        "source:2026-12-06-864bb79c-bdb5-540e-a095-9ecc4e2172fe",
+        "source:2026-12-06-f37cf219-ee20-58ce-8604-8f4407a9f7d7",
+        "source:2026-12-06-22d8bb46-63b5-44cf-80af-a4ffb7822bdf"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-pico-console-result",
+      "text": "The owner reported both the Sentinel experiment service and local USB onboarding service online, with a status console that distinguishes owned processes. Four registered endpoints were checked and none responded; this is not an inventory or diagnosis.",
+      "occurred_at": "2026-12-06T21:32:34.742Z",
+      "project_tags": [
+        "electronics",
+        "raspberry-pi",
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-12-06-16b3ca36-8314-5047-a5ab-7217354550ed",
+        "source:2026-12-06-e951f5a2-28bd-48ee-ad7a-62e068323cab"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "open_threads": [
+    {
+      "id": "claim:2026-12-06-maul-emitter",
+      "text": "A quiet USB monitor does not identify the emitter or rule out an already-enumerated device. Physical location and a preboot observation were suggested; the cause remained unresolved.",
+      "occurred_at": "2026-12-06T08:41:23.350Z",
+      "project_tags": [
+        "homelab",
+        "hardware"
+      ],
+      "source_ids": [
+        "source:2026-12-06-661e0dd9-631c-5270-8678-b9132d10b06e",
+        "source:2026-12-06-705079ed-42b6-410e-a46e-1a780a07c4a7"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-field-labs-card",
+      "text": "The owner reported staged browser and API checks for separate website, Sentinel and effective modes. The Authorization card still required installation from Quinn’s owner terminal; live activation and revocation were not verified.",
+      "occurred_at": "2026-12-07T00:08:05.580Z",
+      "project_tags": [
+        "field-labs",
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-12-06-d118015f-13bc-5193-9b7a-d92f09e6f280",
+        "source:2026-12-06-a7fcb4c1-085b-5b11-bd1a-f5aba85877e0",
+        "source:2026-12-06-37be13e5-7c86-4bd9-b0cd-9988f3596133"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-06-av-matched-run",
+      "text": "The captures do not establish which visual difference comes from the preset rather than state or audio. A reset, fixed audio passage and separate checks of heading and field shape would make a later comparison interpretable.",
+      "occurred_at": "2026-12-06T23:50:52.099Z",
+      "project_tags": [
+        "color-thing",
+        "audio"
+      ],
+      "source_ids": [
+        "source:2026-12-06-864bb79c-bdb5-540e-a095-9ecc4e2172fe",
+        "source:2026-12-06-f37cf219-ee20-58ce-8604-8f4407a9f7d7"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "Bounded local-day research and technical context from seven saved chats, including two distinct Organize HTML Labs conversations.",
+    "limitations": [
+      "Discovery is not a calendar-complete chat inventory. Later December 7 Eastern router-counter work was not assigned to December 6; UTC after midnight can still be the December 6 local day.",
+      "Access v1 / dates: December 6 America/New_York activity, retrieved December 7 UTC.",
+      "Access v1 / difficulty: Moderate, qualitative; historical lookups, duplicate titles and local-day boundaries required reconciliation.",
+      "Access v1 / accessible: Saved conversation windows, exact search-result locators, previous entry and pinned journal schema.",
+      "Access v1 / friction: Search lacks an exhaustive date inventory; same-title chats and selected-history views did not always surface the same messages.",
+      "Access v1 / impact: Partial scope; inherited reports do not independently verify native builds, hardware, benchmarks or activation.",
+      "Access v1 / fallback: Used separate conversation IDs, exact message references and New York timestamp filters. No conversation corpus was acquired.",
+      "Access v1 / proposal: Keep exact links, timezone, verifier and activation state in existing project handoffs; no new integration is implied."
+    ],
+    "complete_chat_coverage_claimed": false
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-12-07T13:16:33.378Z",
+      "summary": "Initial December 6 entry: live Color Thing audio, Voxel Wilds and marching cubes, Field Labs publication and controls, PicoBench and laptop hardware inspection.",
+      "changed_ids": [
+        "journal:2026-12-06",
+        "source:2026-12-06-36248382-cbf4-43b2-9bec-48ef9121e123",
+        "source:2026-12-06-56fd05a9-ca3a-41ea-a891-495d2692dde6",
+        "source:2026-12-06-4faef365-d90f-4ef7-b645-47f78a67d133",
+        "source:2026-12-06-705079ed-42b6-410e-a46e-1a780a07c4a7",
+        "source:2026-12-06-661e0dd9-631c-5270-8678-b9132d10b06e",
+        "source:2026-12-06-f0446399-ae6c-44af-b990-78fe18746878",
+        "source:2026-12-06-aeb463ca-ba20-40bb-bb46-6574b3ff2efd",
+        "source:2026-12-06-0d280e46-94d6-4538-8b5c-829a27d38435",
+        "source:2026-12-06-c2f82c47-8b19-4acd-ad52-b89f38e2d58e",
+        "source:2026-12-06-c0fd28b5-7ec0-4ac7-9b1a-5cadd37eec49",
+        "source:2026-12-06-2f60fb9a-fc9d-486e-9071-7afb85af3702",
+        "source:2026-12-06-178055d5-ad5a-441e-93f3-30ce06d434dd",
+        "source:2026-12-06-d91434d8-e660-5ecc-bf85-0d5a1fe5053a",
+        "source:2026-12-06-efdc3ebd-2608-53b5-b769-c52747966649",
+        "source:2026-12-06-91bfde5a-fb17-4c97-9b17-c880bddf763b",
+        "source:2026-12-06-1f6803a5-4181-4b6c-9368-f6a31a3dcb4b",
+        "source:2026-12-06-37be13e5-7c86-4bd9-b0cd-9988f3596133",
+        "source:2026-12-06-2c8f78c8-2864-5ca6-9579-9c5debb3d72f",
+        "source:2026-12-06-93297852-6cdf-55ca-b237-b1e539600794",
+        "source:2026-12-06-d118015f-13bc-5193-9b7a-d92f09e6f280",
+        "source:2026-12-06-a7fcb4c1-085b-5b11-bd1a-f5aba85877e0",
+        "source:2026-12-06-65f0ee21-edd3-42b5-94ee-05d0939201d3",
+        "source:2026-12-06-f88fd33e-ccd4-471f-aa39-69e498d607ef",
+        "source:2026-12-06-9ce325a1-4c15-518a-ad45-25cd6820e728",
+        "source:2026-12-06-617e44d7-e494-4d19-8d54-0d828e619d7f",
+        "source:2026-12-06-e29bafb1-55e2-5f36-90c9-ec184f580eed",
+        "source:2026-12-06-25e4e79e-ad7b-457f-b910-d7d704170969",
+        "source:2026-12-06-58822d2b-bf32-594d-8267-ab8c2796666f",
+        "source:2026-12-06-752fe50d-ca97-4028-92ad-eaefec86b996",
+        "source:2026-12-06-f63713d7-58fa-54b2-b91f-f3efb25bff8f",
+        "source:2026-12-06-cddf4cf0-dc47-4148-84b1-8ecf1f1969a3",
+        "source:2026-12-06-9592d73d-ebea-59c6-8f60-c462eae651c8",
+        "source:2026-12-06-85bac9f6-b69a-4e5c-af9c-41e17e7b518b",
+        "source:2026-12-06-36105d99-8d53-483a-9b59-eaa3bf4aa278",
+        "source:2026-12-06-fe2cc9d9-a46f-4223-a4c4-ef526cf72429",
+        "source:2026-12-06-488aca2e-eaae-4565-9eea-493d27af8ada",
+        "source:2026-12-06-108e5597-a373-4482-af65-cea9d2b10c36",
+        "source:2026-12-06-e361c37d-6e21-56c9-aae8-270d31d0b8a8",
+        "source:2026-12-06-eabb1018-febc-5c1e-89eb-b9443d7ff697",
+        "source:2026-12-06-4c5d2ff9-1ff8-57b2-ab99-a774e7e119b7",
+        "source:2026-12-06-e0d3d397-65a7-5f1e-a8e2-8fe92027ce8a",
+        "source:2026-12-06-db2cb882-655a-46c7-aa4d-b17f75d06899",
+        "source:2026-12-06-2cff79ef-a355-4934-bf8f-cc07700145b7",
+        "source:2026-12-06-9db866c1-507e-4a1d-bde4-6bb2220db9aa",
+        "source:2026-12-06-a90c6a20-b043-403a-bb32-b6996301a71c",
+        "source:2026-12-06-0f32104d-b2c0-49b3-8186-2e162de76830",
+        "source:2026-12-06-670b99af-9c83-4aeb-afd2-10a5c36d4cc0",
+        "source:2026-12-06-c78472a1-9d66-4298-87e6-8ee629e0a414",
+        "source:2026-12-06-35e508cd-e24d-567f-b441-18f6ada896d4",
+        "source:2026-12-06-8081f028-3921-5576-9d2e-df5cf1a34b4b",
+        "source:2026-12-06-756572cf-56c3-5375-bb6b-204e8218f6d9",
+        "source:2026-12-06-cb1b60df-dbfd-47db-bedd-d03302abc0d5",
+        "source:2026-12-06-0ab511e7-9a9a-4489-a1c5-b685f8a7777b",
+        "source:2026-12-06-9bb9d5bd-4f27-466f-a56a-780a757313c6",
+        "source:2026-12-06-22d8bb46-63b5-44cf-80af-a4ffb7822bdf",
+        "source:2026-12-06-864bb79c-bdb5-540e-a095-9ecc4e2172fe",
+        "source:2026-12-06-f37cf219-ee20-58ce-8604-8f4407a9f7d7",
+        "source:2026-12-06-e951f5a2-28bd-48ee-ad7a-62e068323cab",
+        "source:2026-12-06-16b3ca36-8314-5047-a5ab-7217354550ed",
+        "claim:2026-12-06-maul-enumeration",
+        "claim:2026-12-06-field-labs-catalog",
+        "claim:2026-12-06-field-labs-pass",
+        "claim:2026-12-06-marching-cubes-demo",
+        "claim:2026-12-06-live-av-user-witness",
+        "claim:2026-12-06-av-preset-audition",
+        "claim:2026-12-06-pico-console-request",
+        "claim:2026-12-06-field-labs-authority",
+        "claim:2026-12-06-field-labs-previews",
+        "claim:2026-12-06-voxel-civitas",
+        "claim:2026-12-06-voxel-storm-request",
+        "claim:2026-12-06-voxel-frontier",
+        "claim:2026-12-06-voxel-lenses",
+        "claim:2026-12-06-live-av-intent",
+        "claim:2026-12-06-av-routes",
+        "claim:2026-12-06-field-labs-enrollment",
+        "claim:2026-12-06-field-labs-publication",
+        "claim:2026-12-06-voxel-causal-synthesis",
+        "claim:2026-12-06-voxel-storm",
+        "claim:2026-12-06-voxel-living",
+        "claim:2026-12-06-voxel-road-grade",
+        "claim:2026-12-06-marching-cubes-check",
+        "claim:2026-12-06-live-av-receipt",
+        "claim:2026-12-06-av-quick-lookup",
+        "claim:2026-12-06-av-audition-result",
+        "claim:2026-12-06-pico-console-result",
+        "claim:2026-12-06-maul-emitter",
+        "claim:2026-12-06-field-labs-card",
+        "claim:2026-12-06-av-matched-run"
+      ]
+    }
+  ]
+}

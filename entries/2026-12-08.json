@@ -1,0 +1,844 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-12-08",
+  "date": "2026-12-08",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-12-09T13:17:54.062Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "Quinn alternated between playtest-driven iteration and systematic troubleshooting. He repeatedly turned observations into a measurable game test, then explored practical setup and repair questions on Maul and at the electronics bench.",
+    "source_ids": [
+      "source:2026-12-08-09d4d09d-f2f4-4eb5-9104-e1b22b601dc2",
+      "source:2026-12-08-b70a8651-57ca-42bb-b1ef-65c167cdf9a9",
+      "source:2026-12-08-61735dfb-1fa3-4e23-9d1e-ca35bd506419",
+      "source:2026-12-08-ce8c666e-3938-4745-8589-109f56bb3de8"
+    ]
+  },
+  "project_tags": [
+    "asset-catalog",
+    "audio",
+    "copper-works",
+    "electronics",
+    "homelab",
+    "maul",
+    "peripherals",
+    "voxel-wilds"
+  ],
+  "sources": [
+    {
+      "id": "source:2026-12-08-09d4d09d-f2f4-4eb5-9104-e1b22b601dc2",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "09d4d09d-f2f4-4eb5-9104-e1b22b601dc2",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=09d4d09d-f2f4-4eb5-9104-e1b22b601dc2",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-b70a8651-57ca-42bb-b1ef-65c167cdf9a9",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "b70a8651-57ca-42bb-b1ef-65c167cdf9a9",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=b70a8651-57ca-42bb-b1ef-65c167cdf9a9",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-61735dfb-1fa3-4e23-9d1e-ca35bd506419",
+      "chat_title": "Set Up ET 8550 Drivers",
+      "chat_id": "6b183bc7-88a4-83ea-b9d7-1f0e343146fb",
+      "message_id": "61735dfb-1fa3-4e23-9d1e-ca35bd506419",
+      "url": "https://chatgpt.com/c/6b183bc7-88a4-83ea-b9d7-1f0e343146fb?messageId=61735dfb-1fa3-4e23-9d1e-ca35bd506419",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-ce8c666e-3938-4745-8589-109f56bb3de8",
+      "chat_title": "Connect MiniVee Receiver",
+      "chat_id": "6b1834eb-6784-83ea-ad87-1d7d25c7d830",
+      "message_id": "ce8c666e-3938-4745-8589-109f56bb3de8",
+      "url": "https://chatgpt.com/c/6b1834eb-6784-83ea-ad87-1d7d25c7d830?messageId=ce8c666e-3938-4745-8589-109f56bb3de8",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-d1451b75-175c-41b1-81c7-3298f82cae30",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "d1451b75-175c-41b1-81c7-3298f82cae30",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=d1451b75-175c-41b1-81c7-3298f82cae30",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-ad7ceace-cc45-4884-bac9-d8ddbf682b80",
+      "chat_title": "Set Up ET 8550 Drivers",
+      "chat_id": "6b183bc7-88a4-83ea-b9d7-1f0e343146fb",
+      "message_id": "ad7ceace-cc45-4884-bac9-d8ddbf682b80",
+      "url": "https://chatgpt.com/c/6b183bc7-88a4-83ea-b9d7-1f0e343146fb?messageId=ad7ceace-cc45-4884-bac9-d8ddbf682b80",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-6827b37f-5aa6-49f5-9abe-7c34f02e8757",
+      "chat_title": "Set Up ET 8550 Drivers",
+      "chat_id": "6b183bc7-88a4-83ea-b9d7-1f0e343146fb",
+      "message_id": "6827b37f-5aa6-49f5-9abe-7c34f02e8757",
+      "url": "https://chatgpt.com/c/6b183bc7-88a4-83ea-b9d7-1f0e343146fb?messageId=6827b37f-5aa6-49f5-9abe-7c34f02e8757",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-eab54277-6781-4af2-8c4d-fb77de7f9ecd",
+      "chat_title": "Set Up ET 8550 Drivers",
+      "chat_id": "6b183bc7-88a4-83ea-b9d7-1f0e343146fb",
+      "message_id": "eab54277-6781-4af2-8c4d-fb77de7f9ecd",
+      "url": "https://chatgpt.com/c/6b183bc7-88a4-83ea-b9d7-1f0e343146fb?messageId=eab54277-6781-4af2-8c4d-fb77de7f9ecd",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-0b776acc-2829-46b6-9cb0-c8e6aaf5c248",
+      "chat_title": "Connect MiniVee Receiver",
+      "chat_id": "6b1834eb-6784-83ea-ad87-1d7d25c7d830",
+      "message_id": "0b776acc-2829-46b6-9cb0-c8e6aaf5c248",
+      "url": "https://chatgpt.com/c/6b1834eb-6784-83ea-ad87-1d7d25c7d830?messageId=0b776acc-2829-46b6-9cb0-c8e6aaf5c248",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-f7e81e85-093f-4ab6-bc98-05f9807434e3",
+      "chat_title": "Connect MiniVee Receiver",
+      "chat_id": "6b1834eb-6784-83ea-ad87-1d7d25c7d830",
+      "message_id": "f7e81e85-093f-4ab6-bc98-05f9807434e3",
+      "url": "https://chatgpt.com/c/6b1834eb-6784-83ea-ad87-1d7d25c7d830?messageId=f7e81e85-093f-4ab6-bc98-05f9807434e3",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-a2517477-24dd-420e-b121-7eac11ac037a",
+      "chat_title": "Connect MiniVee Receiver",
+      "chat_id": "6b1834eb-6784-83ea-ad87-1d7d25c7d830",
+      "message_id": "a2517477-24dd-420e-b121-7eac11ac037a",
+      "url": "https://chatgpt.com/c/6b1834eb-6784-83ea-ad87-1d7d25c7d830?messageId=a2517477-24dd-420e-b121-7eac11ac037a",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-e4aad399-6305-4ce9-b490-8c8c7c4e8dc0",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "e4aad399-6305-4ce9-b490-8c8c7c4e8dc0",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=e4aad399-6305-4ce9-b490-8c8c7c4e8dc0",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-7f90061d-b99b-4e48-a647-f1fa6ffcc022",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "7f90061d-b99b-4e48-a647-f1fa6ffcc022",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=7f90061d-b99b-4e48-a647-f1fa6ffcc022",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-dd6b1f88-9b7e-473e-ace4-3bfbf12ccbf9",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "dd6b1f88-9b7e-473e-ace4-3bfbf12ccbf9",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=dd6b1f88-9b7e-473e-ace4-3bfbf12ccbf9",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-24964480-5c4a-4e04-ba83-6d2cdda3c2b8",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "24964480-5c4a-4e04-ba83-6d2cdda3c2b8",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=24964480-5c4a-4e04-ba83-6d2cdda3c2b8",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-3e961fd1-784e-457a-aa9d-1577baeb42ad",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "3e961fd1-784e-457a-aa9d-1577baeb42ad",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=3e961fd1-784e-457a-aa9d-1577baeb42ad",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-875fd647-f43c-43de-8fd6-1d6b63ed9715",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "875fd647-f43c-43de-8fd6-1d6b63ed9715",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=875fd647-f43c-43de-8fd6-1d6b63ed9715",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-4abeda8f-1a39-49da-b557-65df049fbc1b",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "4abeda8f-1a39-49da-b557-65df049fbc1b",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=4abeda8f-1a39-49da-b557-65df049fbc1b",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-67067043-bb9d-47e2-815d-7141ba8ac631",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "67067043-bb9d-47e2-815d-7141ba8ac631",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=67067043-bb9d-47e2-815d-7141ba8ac631",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-7ebc321b-778f-414f-b748-d59972f0d174",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "7ebc321b-778f-414f-b748-d59972f0d174",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=7ebc321b-778f-414f-b748-d59972f0d174",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-c15b8675-5dd9-46f0-9c81-38954a806254",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "c15b8675-5dd9-46f0-9c81-38954a806254",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=c15b8675-5dd9-46f0-9c81-38954a806254",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-1eb0df11-ccf3-4499-9182-cde8f18b0b18",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "1eb0df11-ccf3-4499-9182-cde8f18b0b18",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=1eb0df11-ccf3-4499-9182-cde8f18b0b18",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-06e2d760-857f-4f06-b164-fdacb532c368",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "06e2d760-857f-4f06-b164-fdacb532c368",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=06e2d760-857f-4f06-b164-fdacb532c368",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-12fb2426-2bd3-4012-9d7b-edd3c5191335",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "12fb2426-2bd3-4012-9d7b-edd3c5191335",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=12fb2426-2bd3-4012-9d7b-edd3c5191335",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-2d37dd0c-8c1d-4dfb-b1e2-b19100d96837",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "2d37dd0c-8c1d-4dfb-b1e2-b19100d96837",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=2d37dd0c-8c1d-4dfb-b1e2-b19100d96837",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-99ba6301-707e-5915-a83a-b6417a2239fb",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "99ba6301-707e-5915-a83a-b6417a2239fb",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=99ba6301-707e-5915-a83a-b6417a2239fb",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-c6667cfd-056d-5d37-b081-96941ec726d3",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "c6667cfd-056d-5d37-b081-96941ec726d3",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=c6667cfd-056d-5d37-b081-96941ec726d3",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-af0be0f7-1c7a-538d-963c-79095ac15fc8",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "af0be0f7-1c7a-538d-963c-79095ac15fc8",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=af0be0f7-1c7a-538d-963c-79095ac15fc8",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-81d28801-dafc-58de-8a86-2e7bfa5fd408",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "81d28801-dafc-58de-8a86-2e7bfa5fd408",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=81d28801-dafc-58de-8a86-2e7bfa5fd408",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-6a21c435-128e-54f4-a483-6466bb71ffd0",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "6a21c435-128e-54f4-a483-6466bb71ffd0",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=6a21c435-128e-54f4-a483-6466bb71ffd0",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-3ff92267-d4f7-44e0-a90c-41b5cd48c221",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "3ff92267-d4f7-44e0-a90c-41b5cd48c221",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=3ff92267-d4f7-44e0-a90c-41b5cd48c221",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-7145f9c2-d4ce-5fc7-9a4f-c814d299952d",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "7145f9c2-d4ce-5fc7-9a4f-c814d299952d",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=7145f9c2-d4ce-5fc7-9a4f-c814d299952d",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-68380477-e761-4966-9b14-12543add0be1",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "68380477-e761-4966-9b14-12543add0be1",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=68380477-e761-4966-9b14-12543add0be1",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-ba27d374-a45d-534f-a73b-a75d880e8668",
+      "chat_title": "Build Voxel World",
+      "chat_id": "6b14bd91-67d8-83ea-ad07-cf1351798cc3",
+      "message_id": "ba27d374-a45d-534f-a73b-a75d880e8668",
+      "url": "https://chatgpt.com/c/6b14bd91-67d8-83ea-ad07-cf1351798cc3?messageId=ba27d374-a45d-534f-a73b-a75d880e8668",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-08-639c51c1-ab2c-590c-a9c7-8e30cf589f30",
+      "chat_title": "Set Up ET 8550 Drivers",
+      "chat_id": "6b183bc7-88a4-83ea-b9d7-1f0e343146fb",
+      "message_id": "639c51c1-ab2c-590c-a9c7-8e30cf589f30",
+      "url": "https://chatgpt.com/c/6b183bc7-88a4-83ea-b9d7-1f0e343146fb?messageId=639c51c1-ab2c-590c-a9c7-8e30cf589f30",
+      "locator_limitation": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "claim:2026-12-08-weather-observation",
+      "text": "Quinn located the strongest cloud jitter at 4× and 12×, suggested a noise-loop boundary, and asked for better rain and a soil-nutrients lens.",
+      "occurred_at": "2026-12-08T18:03:46.510Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-08-09d4d09d-f2f4-4eb5-9104-e1b22b601dc2",
+        "source:2026-12-08-d1451b75-175c-41b1-81c7-3298f82cae30"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-08-epson-setup",
+      "text": "On Maul, Quinn checked printer software and discovered the Epson ET-8550 via driverless IPP on Wi-Fi. He deferred Ethernet after the wired attempt did not produce a useful link.",
+      "occurred_at": "2026-12-08T17:33:15.320Z",
+      "project_tags": [
+        "homelab",
+        "maul",
+        "peripherals"
+      ],
+      "source_ids": [
+        "source:2026-12-08-61735dfb-1fa3-4e23-9d1e-ca35bd506419",
+        "source:2026-12-08-ad7ceace-cc45-4884-bac9-d8ddbf682b80",
+        "source:2026-12-08-6827b37f-5aa6-49f5-9abe-7c34f02e8757",
+        "source:2026-12-08-eab54277-6781-4af2-8c4d-fb77de7f9ecd"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-08-minivee-diagnostics",
+      "text": "Quinn described sustained low-frequency loudness swings from the MiniVee after a power outage, including without a signal cable, and recorded the phase and crossover state. These observations do not identify a failed part.",
+      "occurred_at": "2026-12-08T19:38:54.683Z",
+      "project_tags": [
+        "audio",
+        "copper-works",
+        "electronics"
+      ],
+      "source_ids": [
+        "source:2026-12-08-ce8c666e-3938-4745-8589-109f56bb3de8",
+        "source:2026-12-08-0b776acc-2829-46b6-9cb0-c8e6aaf5c248"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "decisions": [
+    {
+      "id": "claim:2026-12-08-mini-bench-assortments",
+      "text": "Quinn asked which common amplifier-repair components were missing and wanted inexpensive assortments for the bench.",
+      "occurred_at": "2026-12-08T22:07:59.426Z",
+      "project_tags": [
+        "audio",
+        "copper-works",
+        "electronics"
+      ],
+      "source_ids": [
+        "source:2026-12-08-f7e81e85-093f-4ab6-bc98-05f9807434e3",
+        "source:2026-12-08-a2517477-24dd-420e-b121-7eac11ac037a"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Research low-cost assortments; no purchase authorized.",
+        "source_ids": [
+          "source:2026-12-08-f7e81e85-093f-4ab6-bc98-05f9807434e3"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-08-quarry-geology",
+      "text": "Quinn requested reusable quarries, distinct upper soils and deeper rock, fertility, and material variety rather than scattered surface pits.",
+      "occurred_at": "2026-12-08T14:16:25.977Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-08-e4aad399-6305-4ce9-b490-8c8c7c4e8dc0",
+        "source:2026-12-08-7f90061d-b99b-4e48-a647-f1fa6ffcc022",
+        "source:2026-12-08-dd6b1f88-9b7e-473e-ace4-3bfbf12ccbf9",
+        "source:2026-12-08-24964480-5c4a-4e04-ba83-6d2cdda3c2b8"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Develop the Far Marches geology and quarry pass.",
+        "source_ids": [
+          "source:2026-12-08-e4aad399-6305-4ce9-b490-8c8c7c4e8dc0"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-08-model-import",
+      "text": "Quinn asked to voxelize openly licensed models, check fidelity, and let residents choose what to build.",
+      "occurred_at": "2026-12-08T13:36:03.762Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-08-3e961fd1-784e-457a-aa9d-1577baeb42ad",
+        "source:2026-12-08-875fd647-f43c-43de-8fd6-1d6b63ed9715"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Evaluate open models and integrate suitable voxel decorations.",
+        "source_ids": [
+          "source:2026-12-08-3e961fd1-784e-457a-aa9d-1577baeb42ad"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-08-travel-and-warband",
+      "text": "Quinn wanted mobile travellers to remain viable without constantly founding villages, and asked that news and offers move with people between towns.",
+      "occurred_at": "2026-12-08T13:57:38.947Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-08-4abeda8f-1a39-49da-b557-65df049fbc1b",
+        "source:2026-12-08-67067043-bb9d-47e2-815d-7141ba8ac631",
+        "source:2026-12-08-7ebc321b-778f-414f-b748-d59972f0d174"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Refine agent occupations and travel behavior in the game.",
+        "source_ids": [
+          "source:2026-12-08-4abeda8f-1a39-49da-b557-65df049fbc1b"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-08-sailing-recipes",
+      "text": "Quinn asked to compare actual sailing routes under different winds and currents, and put three editable, inheriting world recipes in a shared catalog.",
+      "occurred_at": "2026-12-08T15:47:51.704Z",
+      "project_tags": [
+        "asset-catalog",
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-08-c15b8675-5dd9-46f0-9c81-38954a806254",
+        "source:2026-12-08-1eb0df11-ccf3-4499-9182-cde8f18b0b18",
+        "source:2026-12-08-06e2d760-857f-4f06-b164-fdacb532c368"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Add the in-game comparison and public world-recipe catalog.",
+        "source_ids": [
+          "source:2026-12-08-c15b8675-5dd9-46f0-9c81-38954a806254"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-08-professions",
+      "text": "Quinn chose work-earned and visibly recognizable professions for villagers, travellers, and warbands. His requested player loop was to spot a worker by gear, inspect how they earned the trade, and follow a real shipment.",
+      "occurred_at": "2026-12-09T01:07:26.309Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-08-b70a8651-57ca-42bb-b1ef-65c167cdf9a9",
+        "source:2026-12-08-12fb2426-2bd3-4012-9d7b-edd3c5191335",
+        "source:2026-12-08-2d37dd0c-8c1d-4dfb-b1e2-b19100d96837"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Implement the first profession pass and demonstrate a smoked-fish shipment.",
+        "source_ids": [
+          "source:2026-12-08-b70a8651-57ca-42bb-b1ef-65c167cdf9a9"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "claim:2026-12-08-quarry-result",
+      "text": "The project assistant reported v25 live with persistent geology and quarry improvements. Two 180-day replays reported 81% and 84% less local excavation; old saves retain their terrain.",
+      "occurred_at": "2026-12-08T14:39:39.300Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-08-99ba6301-707e-5915-a83a-b6417a2239fb"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-08-voxel-art",
+      "text": "The project assistant reported three CC0 Kenney-derived decorations passed shape and connectivity checks, with at least 90.6% silhouette overlap per tested view; the fish model lost its fins and was excluded.",
+      "occurred_at": "2026-12-08T13:43:38.082Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-08-c6667cfd-056d-5d37-b081-96941ec726d3"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-08-road-news",
+      "text": "A staged flood demonstrated news lag: an eyewitness saw a washout on day 1 and another traveller heard of it after the bridge reopened. The assistant reported separate routing checks for informed and uninformed parties.",
+      "occurred_at": "2026-12-08T14:08:15.903Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-08-af0be0f7-1c7a-538d-963c-79095ac15fc8"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-08-sailing-run",
+      "text": "The project assistant reported a matched sailing crossing at 10.24 days baseline, 6.39 with reversed wind, and 13.50 with reversed currents. Distances were similar; this is not a routine cargo-service or return-trip benchmark.",
+      "occurred_at": "2026-12-08T15:58:27.631Z",
+      "project_tags": [
+        "asset-catalog",
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-08-81d28801-dafc-58de-8a86-2e7bfa5fd408"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-08-catalog-tree",
+      "text": "Following Quinn’s confirmation that the repository was created, the project assistant reported linking New World’s catalog update. The index, base, and all three named recipe files were present on the catalog’s main branch at retrieval.",
+      "occurred_at": "2026-12-08T16:35:25.853Z",
+      "project_tags": [
+        "asset-catalog",
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-08-6a21c435-128e-54f4-a483-6466bb71ffd0",
+        "source:2026-12-08-3ff92267-d4f7-44e0-a90c-41b5cd48c221"
+      ],
+      "evidence_class": "independently_verified",
+      "verification_note": "Read the GitHub main tree via its API on December 9 UTC. Verified presence of index.json and four recipe files, not the app’s update button.",
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-08-forest-weather",
+      "text": "The project assistant reported steadier cloud loops, humidity and temperature-driven fog, rain effects, six tree species, and soil-nutrient and fire-lifecycle lenses. A paired fire/no-fire scene under the same rain reported 30.5% versus 7.3% available downhill nutrients; that does not isolate ash transport.",
+      "occurred_at": "2026-12-08T18:17:36.530Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-08-7145f9c2-d4ce-5fc7-9a4f-c814d299952d",
+        "source:2026-12-08-68380477-e761-4966-9b14-12543add0be1",
+        "source:2026-12-08-d1451b75-175c-41b1-81c7-3298f82cae30"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-08-fish-delivery",
+      "text": "The project assistant reported 14 visible trades, dated deeds, town-specific people lists, and a 12,288-block landscape horizon that survived reload. In the showcased shipment Sol Birch delivered four smoked fish to Longgrass on day 45. Two ordinary seeds instead used most fish for meals.",
+      "occurred_at": "2026-12-09T01:25:13.229Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-08-ba27d374-a45d-534f-a73b-a75d880e8668"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "open_threads": [
+    {
+      "id": "claim:2026-12-08-epson-print-unverified",
+      "text": "The assistant supplied queue and eSCL steps; no successful print or scan was confirmed by Quinn in the reviewed messages.",
+      "occurred_at": "2026-12-08T17:33:25.742Z",
+      "project_tags": [
+        "homelab",
+        "maul",
+        "peripherals"
+      ],
+      "source_ids": [
+        "source:2026-12-08-639c51c1-ab2c-590c-a9c7-8e30cf589f30",
+        "source:2026-12-08-61735dfb-1fa3-4e23-9d1e-ca35bd506419"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-08-amp-cause-unverified",
+      "text": "The MiniVee component-level fault and any repair remain unverified; the assortment search was exploratory, not a repair or purchase.",
+      "occurred_at": "2026-12-08T19:38:56.451Z",
+      "project_tags": [
+        "audio",
+        "copper-works",
+        "electronics"
+      ],
+      "source_ids": [
+        "source:2026-12-08-0b776acc-2829-46b6-9cb0-c8e6aaf5c248",
+        "source:2026-12-08-ce8c666e-3938-4745-8589-109f56bb3de8"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-08-shipment-replay-unverified",
+      "text": "The showcase supports a player-facing delivery story. A controlled mid-transit save/reload and duplicate-receipt accounting were not independently evaluated in this journal review.",
+      "occurred_at": "2026-12-09T01:25:13.229Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-08-ba27d374-a45d-534f-a73b-a75d880e8668"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "Three discoverable saved research chats in the December 8 America/New_York calendar window, using bounded keyword/title discovery and message-level date filtering.",
+    "limitations": [
+      "Messages through 04:59 UTC December 9 are still December 8 Eastern. The separate later Torus review is outside this day. No comprehensive list of updated chats was accessible.",
+      "Access v1 / dates: Activity December 8 America/New_York; evidence retrieved December 9 UTC.",
+      "Access v1 / difficulty: Moderate, qualitative; no timed measure.",
+      "Access v1 / accessible: Saved timestamped chats, private journal conventions, and the asset catalog’s Git tree.",
+      "Access v1 / friction: Searches discover by title and text, not a date inventory; several paged reads were needed for the busy Voxel thread. Project chats reported gateway HTTP 429; the journal did not reproduce it.",
+      "Access v1 / impact: Chat coverage is partial. Game outcomes were reported by the project assistant, and physical printer and amp outcomes remain unverified.",
+      "Access v1 / fallback: Filtered exact message timestamps to local-day boundaries and independently checked recipe-file presence in GitHub.",
+      "Access v1 / proposal: Keep a dated playtest or device receipt in each active project chat with clearly labeled observed, reported, and unverified outcomes."
+    ],
+    "complete_chat_coverage_claimed": false
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-12-09T13:17:54.062Z",
+      "summary": "Initial December 8 entry: Far Marches geology, weather, world recipes and professions; Epson setup and MiniVee diagnostics.",
+      "changed_ids": [
+        "journal:2026-12-08",
+        "source:2026-12-08-09d4d09d-f2f4-4eb5-9104-e1b22b601dc2",
+        "source:2026-12-08-b70a8651-57ca-42bb-b1ef-65c167cdf9a9",
+        "source:2026-12-08-61735dfb-1fa3-4e23-9d1e-ca35bd506419",
+        "source:2026-12-08-ce8c666e-3938-4745-8589-109f56bb3de8",
+        "source:2026-12-08-d1451b75-175c-41b1-81c7-3298f82cae30",
+        "source:2026-12-08-ad7ceace-cc45-4884-bac9-d8ddbf682b80",
+        "source:2026-12-08-6827b37f-5aa6-49f5-9abe-7c34f02e8757",
+        "source:2026-12-08-eab54277-6781-4af2-8c4d-fb77de7f9ecd",
+        "source:2026-12-08-0b776acc-2829-46b6-9cb0-c8e6aaf5c248",
+        "source:2026-12-08-f7e81e85-093f-4ab6-bc98-05f9807434e3",
+        "source:2026-12-08-a2517477-24dd-420e-b121-7eac11ac037a",
+        "source:2026-12-08-e4aad399-6305-4ce9-b490-8c8c7c4e8dc0",
+        "source:2026-12-08-7f90061d-b99b-4e48-a647-f1fa6ffcc022",
+        "source:2026-12-08-dd6b1f88-9b7e-473e-ace4-3bfbf12ccbf9",
+        "source:2026-12-08-24964480-5c4a-4e04-ba83-6d2cdda3c2b8",
+        "source:2026-12-08-3e961fd1-784e-457a-aa9d-1577baeb42ad",
+        "source:2026-12-08-875fd647-f43c-43de-8fd6-1d6b63ed9715",
+        "source:2026-12-08-4abeda8f-1a39-49da-b557-65df049fbc1b",
+        "source:2026-12-08-67067043-bb9d-47e2-815d-7141ba8ac631",
+        "source:2026-12-08-7ebc321b-778f-414f-b748-d59972f0d174",
+        "source:2026-12-08-c15b8675-5dd9-46f0-9c81-38954a806254",
+        "source:2026-12-08-1eb0df11-ccf3-4499-9182-cde8f18b0b18",
+        "source:2026-12-08-06e2d760-857f-4f06-b164-fdacb532c368",
+        "source:2026-12-08-12fb2426-2bd3-4012-9d7b-edd3c5191335",
+        "source:2026-12-08-2d37dd0c-8c1d-4dfb-b1e2-b19100d96837",
+        "source:2026-12-08-99ba6301-707e-5915-a83a-b6417a2239fb",
+        "source:2026-12-08-c6667cfd-056d-5d37-b081-96941ec726d3",
+        "source:2026-12-08-af0be0f7-1c7a-538d-963c-79095ac15fc8",
+        "source:2026-12-08-81d28801-dafc-58de-8a86-2e7bfa5fd408",
+        "source:2026-12-08-6a21c435-128e-54f4-a483-6466bb71ffd0",
+        "source:2026-12-08-3ff92267-d4f7-44e0-a90c-41b5cd48c221",
+        "source:2026-12-08-7145f9c2-d4ce-5fc7-9a4f-c814d299952d",
+        "source:2026-12-08-68380477-e761-4966-9b14-12543add0be1",
+        "source:2026-12-08-ba27d374-a45d-534f-a73b-a75d880e8668",
+        "source:2026-12-08-639c51c1-ab2c-590c-a9c7-8e30cf589f30",
+        "claim:2026-12-08-weather-observation",
+        "claim:2026-12-08-epson-setup",
+        "claim:2026-12-08-minivee-diagnostics",
+        "claim:2026-12-08-mini-bench-assortments",
+        "claim:2026-12-08-quarry-geology",
+        "claim:2026-12-08-model-import",
+        "claim:2026-12-08-travel-and-warband",
+        "claim:2026-12-08-sailing-recipes",
+        "claim:2026-12-08-professions",
+        "claim:2026-12-08-quarry-result",
+        "claim:2026-12-08-voxel-art",
+        "claim:2026-12-08-road-news",
+        "claim:2026-12-08-sailing-run",
+        "claim:2026-12-08-catalog-tree",
+        "claim:2026-12-08-forest-weather",
+        "claim:2026-12-08-fish-delivery",
+        "claim:2026-12-08-epson-print-unverified",
+        "claim:2026-12-08-amp-cause-unverified",
+        "claim:2026-12-08-shipment-replay-unverified"
+      ]
+    }
+  ]
+}

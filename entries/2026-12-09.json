@@ -1,0 +1,784 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-12-09",
+  "date": "2026-12-09",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-12-10T13:38:54.393Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "Quinn alternated between hands-on device commissioning, game playtest triage, and packaging or rollout decisions. Reported friction often became the next concrete test.",
+    "source_ids": [
+      "source:2026-12-09-a153a682-f91c-45f0-94d7-22c14e7879d5",
+      "source:2026-12-09-342e5cb5-52cb-482a-ad8f-1373689caea7",
+      "source:2026-12-09-6f4bc835-7e32-4670-9123-fd75dabbfbdc",
+      "source:2026-12-09-f764041b-a107-4709-9615-d625d6814ba0"
+    ]
+  },
+  "project_tags": [
+    "archive-sync",
+    "copper-works",
+    "homelab",
+    "lattice-native",
+    "maul",
+    "picobench",
+    "voxel-wilds"
+  ],
+  "sources": [
+    {
+      "id": "source:2026-12-09-a153a682-f91c-45f0-94d7-22c14e7879d5",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "a153a682-f91c-45f0-94d7-22c14e7879d5",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-5f33b91a-f872-4b2a-8946-b9c1e5fff3c5",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "5f33b91a-f872-4b2a-8946-b9c1e5fff3c5",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-342e5cb5-52cb-482a-ad8f-1373689caea7",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "342e5cb5-52cb-482a-ad8f-1373689caea7",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-9a0ef9b1-3a96-59ce-9dff-ed55989ee337",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "9a0ef9b1-3a96-59ce-9dff-ed55989ee337",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-dda69ea7-9d42-40fc-a4a5-87678e11ff83",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "dda69ea7-9d42-40fc-a4a5-87678e11ff83",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-7a781275-9775-4e25-9383-b0bf24be51cb",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "7a781275-9775-4e25-9383-b0bf24be51cb",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-8d0b12cc-c8a2-4f96-9c85-2a187b3780be",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "8d0b12cc-c8a2-4f96-9c85-2a187b3780be",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-72503529-fd35-5ecb-8a3a-79a0d8f007e1",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "72503529-fd35-5ecb-8a3a-79a0d8f007e1",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-a17d1786-4e66-573c-8e71-465b8bb45f52",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "a17d1786-4e66-573c-8e71-465b8bb45f52",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-5964a890-3da4-411a-8c28-96c828860752",
+      "chat_title": "Resume Pico Bench Onboarding",
+      "chat_id": "6b19b558-cb0c-83e9-90af-27ba317c8bc2",
+      "message_id": "5964a890-3da4-411a-8c28-96c828860752",
+      "url": "https://chatgpt.com/c/6b19b558-cb0c-83e9-90af-27ba317c8bc2?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-9d23bc28-ab56-4c23-a462-ac996c880da3",
+      "chat_title": "Resume Pico Bench Onboarding",
+      "chat_id": "6b19b558-cb0c-83e9-90af-27ba317c8bc2",
+      "message_id": "9d23bc28-ab56-4c23-a462-ac996c880da3",
+      "url": "https://chatgpt.com/c/6b19b558-cb0c-83e9-90af-27ba317c8bc2?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-6f4bc835-7e32-4670-9123-fd75dabbfbdc",
+      "chat_title": "Resume Pico Bench Onboarding",
+      "chat_id": "6b19b558-cb0c-83e9-90af-27ba317c8bc2",
+      "message_id": "6f4bc835-7e32-4670-9123-fd75dabbfbdc",
+      "url": "https://chatgpt.com/c/6b19b558-cb0c-83e9-90af-27ba317c8bc2?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-bc139b0e-6da0-45c0-8bfe-3f5a1c5005e0",
+      "chat_title": "Resume Pico Bench Onboarding",
+      "chat_id": "6b19b558-cb0c-83e9-90af-27ba317c8bc2",
+      "message_id": "bc139b0e-6da0-45c0-8bfe-3f5a1c5005e0",
+      "url": "https://chatgpt.com/c/6b19b558-cb0c-83e9-90af-27ba317c8bc2?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-057b7341-836f-44e2-a8dc-a670fd156801",
+      "chat_title": "Resume Pico Bench Onboarding",
+      "chat_id": "6b19b558-cb0c-83e9-90af-27ba317c8bc2",
+      "message_id": "057b7341-836f-44e2-a8dc-a670fd156801",
+      "url": "https://chatgpt.com/c/6b19b558-cb0c-83e9-90af-27ba317c8bc2?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-2e6446d9-5458-46b8-9ed3-7e6a4ac6c5bb",
+      "chat_title": "Resume Pico Bench Onboarding",
+      "chat_id": "6b19b558-cb0c-83e9-90af-27ba317c8bc2",
+      "message_id": "2e6446d9-5458-46b8-9ed3-7e6a4ac6c5bb",
+      "url": "https://chatgpt.com/c/6b19b558-cb0c-83e9-90af-27ba317c8bc2?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-955cae06-51e4-4863-9a08-12b44a721e03",
+      "chat_title": "Resume Pico Bench Onboarding",
+      "chat_id": "6b19b558-cb0c-83e9-90af-27ba317c8bc2",
+      "message_id": "955cae06-51e4-4863-9a08-12b44a721e03",
+      "url": "https://chatgpt.com/c/6b19b558-cb0c-83e9-90af-27ba317c8bc2?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-7509ab45-e58c-4b86-8d09-9521d4c80311",
+      "chat_title": "Document Startup Resilience Defect",
+      "chat_id": "6b197204-37a0-83e9-84b7-55e51c50abbc",
+      "message_id": "7509ab45-e58c-4b86-8d09-9521d4c80311",
+      "url": "https://chatgpt.com/c/6b197204-37a0-83e9-84b7-55e51c50abbc?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-eab0417d-43f6-4bd3-96d5-01ea3a52ef29",
+      "chat_title": "Document Startup Resilience Defect",
+      "chat_id": "6b197204-37a0-83e9-84b7-55e51c50abbc",
+      "message_id": "eab0417d-43f6-4bd3-96d5-01ea3a52ef29",
+      "url": "https://chatgpt.com/c/6b197204-37a0-83e9-84b7-55e51c50abbc?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-1a5598b0-dc87-4bdd-a660-27164146329c",
+      "chat_title": "Document Startup Resilience Defect",
+      "chat_id": "6b197204-37a0-83e9-84b7-55e51c50abbc",
+      "message_id": "1a5598b0-dc87-4bdd-a660-27164146329c",
+      "url": "https://chatgpt.com/c/6b197204-37a0-83e9-84b7-55e51c50abbc?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-c182d469-3112-4f7e-a4b8-935788120260",
+      "chat_title": "Document Startup Resilience Defect",
+      "chat_id": "6b197204-37a0-83e9-84b7-55e51c50abbc",
+      "message_id": "c182d469-3112-4f7e-a4b8-935788120260",
+      "url": "https://chatgpt.com/c/6b197204-37a0-83e9-84b7-55e51c50abbc?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-934a22b5-6864-5249-bf82-bbfb49ee3a8f",
+      "chat_title": "Document Startup Resilience Defect",
+      "chat_id": "6b197204-37a0-83e9-84b7-55e51c50abbc",
+      "message_id": "934a22b5-6864-5249-bf82-bbfb49ee3a8f",
+      "url": "https://chatgpt.com/c/6b197204-37a0-83e9-84b7-55e51c50abbc?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-3edfaed3-1554-48ee-ac92-f6a8da13ee06",
+      "chat_title": "Document Startup Resilience Defect",
+      "chat_id": "6b197204-37a0-83e9-84b7-55e51c50abbc",
+      "message_id": "3edfaed3-1554-48ee-ac92-f6a8da13ee06",
+      "url": "https://chatgpt.com/c/6b197204-37a0-83e9-84b7-55e51c50abbc?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-86982436-b28c-473d-9cc2-2b6913f1f4d5",
+      "chat_title": "Review Maul Tunnel Setup",
+      "chat_id": "6b19abd1-91f4-83ea-a13d-e37cdbd1ae7c",
+      "message_id": "86982436-b28c-473d-9cc2-2b6913f1f4d5",
+      "url": "https://chatgpt.com/c/6b19abd1-91f4-83ea-a13d-e37cdbd1ae7c?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-2c21b08f-9c5a-55f3-ad48-05e20b9d74ff",
+      "chat_title": "Review Maul Tunnel Setup",
+      "chat_id": "6b19abd1-91f4-83ea-a13d-e37cdbd1ae7c",
+      "message_id": "2c21b08f-9c5a-55f3-ad48-05e20b9d74ff",
+      "url": "https://chatgpt.com/c/6b19abd1-91f4-83ea-a13d-e37cdbd1ae7c?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-f764041b-a107-4709-9615-d625d6814ba0",
+      "chat_title": "Icepi Zero setup process",
+      "chat_id": "6b170b9c-d768-83ea-ac7d-1b0500f2d048",
+      "message_id": "f764041b-a107-4709-9615-d625d6814ba0",
+      "url": "https://chatgpt.com/c/6b170b9c-d768-83ea-ac7d-1b0500f2d048?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-59c3fcb4-bcd7-4bad-bb29-a1b3aa7c1a86",
+      "chat_title": "Icepi Zero setup process",
+      "chat_id": "6b170b9c-d768-83ea-ac7d-1b0500f2d048",
+      "message_id": "59c3fcb4-bcd7-4bad-bb29-a1b3aa7c1a86",
+      "url": "https://chatgpt.com/c/6b170b9c-d768-83ea-ac7d-1b0500f2d048?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-710c1ead-f5ea-5531-9deb-e7b67f955485",
+      "chat_title": "Icepi Zero setup process",
+      "chat_id": "6b170b9c-d768-83ea-ac7d-1b0500f2d048",
+      "message_id": "710c1ead-f5ea-5531-9deb-e7b67f955485",
+      "url": "https://chatgpt.com/c/6b170b9c-d768-83ea-ac7d-1b0500f2d048?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-23cb43c4-d594-5635-804c-01e0578bce24",
+      "chat_title": "Icepi Zero setup process",
+      "chat_id": "6b170b9c-d768-83ea-ac7d-1b0500f2d048",
+      "message_id": "23cb43c4-d594-5635-804c-01e0578bce24",
+      "url": "https://chatgpt.com/c/6b170b9c-d768-83ea-ac7d-1b0500f2d048?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-2a7ebf82-f148-4489-8270-d6c7167c5ff8",
+      "chat_title": "Archive Workflow Update",
+      "chat_id": "6b19ab91-4660-83e9-89f0-6578d4f676c9",
+      "message_id": "2a7ebf82-f148-4489-8270-d6c7167c5ff8",
+      "url": "https://chatgpt.com/c/6b19ab91-4660-83e9-89f0-6578d4f676c9?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-6d58b598-ead9-490b-a42b-9d498211d893",
+      "chat_title": "Archive Workflow Update",
+      "chat_id": "6b19ab91-4660-83e9-89f0-6578d4f676c9",
+      "message_id": "6d58b598-ead9-490b-a42b-9d498211d893",
+      "url": "https://chatgpt.com/c/6b19ab91-4660-83e9-89f0-6578d4f676c9?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-2cd0a79f-1db2-5744-aa2a-7b940e1d1003",
+      "chat_title": "Archive Workflow Update",
+      "chat_id": "6b19ab91-4660-83e9-89f0-6578d4f676c9",
+      "message_id": "2cd0a79f-1db2-5744-aa2a-7b940e1d1003",
+      "url": "https://chatgpt.com/c/6b19ab91-4660-83e9-89f0-6578d4f676c9?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-1dbf47fd-fca9-40ab-af11-0cfa27f5e425",
+      "chat_title": "Review Torus Physics Work",
+      "chat_id": "6b1919b5-7fb4-83e9-a739-30e3195ebd31",
+      "message_id": "1dbf47fd-fca9-40ab-af11-0cfa27f5e425",
+      "url": "https://chatgpt.com/c/6b1919b5-7fb4-83e9-a739-30e3195ebd31?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    },
+    {
+      "id": "source:2026-12-09-e8f82d9c-4fd1-51a4-af4b-4091c405f600",
+      "chat_title": "Review Torus Physics Work",
+      "chat_id": "6b1919b5-7fb4-83e9-a739-30e3195ebd31",
+      "message_id": "e8f82d9c-4fd1-51a4-af4b-4091c405f600",
+      "url": "https://chatgpt.com/c/6b1919b5-7fb4-83e9-a739-30e3195ebd31?src=history_search",
+      "locator_limitation": "Verified conversation link; the exact turn is identified separately by message ID."
+    }
+  ],
+  "activities": [
+    {
+      "id": "claim:2026-12-09-voxel-design",
+      "text": "Quinn requested a broad Voxel Wilds usability pass, flagging the transition from near terrain to the horizon and proposing changes to forests, farming and water.",
+      "occurred_at": "2026-12-09T19:02:59.570Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-09-a153a682-f91c-45f0-94d7-22c14e7879d5",
+        "source:2026-12-09-5f33b91a-f872-4b2a-8946-b9c1e5fff3c5"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Voxel Wilds design and usability work.",
+        "source_ids": [
+          "source:2026-12-09-a153a682-f91c-45f0-94d7-22c14e7879d5"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-09-voxel-freezes",
+      "text": "Quinn reported severe performance problems following the harvest release and asked for investigation.",
+      "occurred_at": "2026-12-09T20:26:18.958Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-09-342e5cb5-52cb-482a-ad8f-1373689caea7",
+        "source:2026-12-09-9a0ef9b1-3a96-59ce-9dff-ed55989ee337"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-09-pico-ring",
+      "text": "Quinn confirmed the four-board ring and completed the candidate firmware review on all boards.",
+      "occurred_at": "2026-12-10T02:09:08.292Z",
+      "project_tags": [
+        "picobench"
+      ],
+      "source_ids": [
+        "source:2026-12-09-6f4bc835-7e32-4670-9123-fd75dabbfbdc",
+        "source:2026-12-09-bc139b0e-6da0-45c0-8bfe-3f5a1c5005e0",
+        "source:2026-12-09-057b7341-836f-44e2-a8dc-a670fd156801"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-09-ice-boards",
+      "text": "Quinn asked to push Icepi throughput and connected a second board, the pico2-ice Rev2, for setup.",
+      "occurred_at": "2026-12-09T17:38:51.155Z",
+      "project_tags": [
+        "copper-works"
+      ],
+      "source_ids": [
+        "source:2026-12-09-f764041b-a107-4709-9615-d625d6814ba0",
+        "source:2026-12-09-59c3fcb4-bcd7-4bad-bb29-a1b3aa7c1a86"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-09-torus-review",
+      "text": "Quinn opened a Torus review to connect the work across the labs, Lattice Native and Color Thing. The discussion distinguished periodic topology, visual embedding and curved-surface dynamics.",
+      "occurred_at": "2026-12-09T09:05:31.009Z",
+      "project_tags": [
+        "lattice-native"
+      ],
+      "source_ids": [
+        "source:2026-12-09-1dbf47fd-fca9-40ab-af11-0cfa27f5e425",
+        "source:2026-12-09-e8f82d9c-4fd1-51a4-af4b-4091c405f600"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "decisions": [
+    {
+      "id": "claim:2026-12-09-voxel-native",
+      "text": "Quinn requested a portable Workstation build and GPU-first benchmarking, with readback limited to pass/fail status and performance metrics.",
+      "occurred_at": "2026-12-09T21:15:10.434Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-09-dda69ea7-9d42-40fc-a4a5-87678e11ff83",
+        "source:2026-12-09-7a781275-9775-4e25-9383-b0bf24be51cb",
+        "source:2026-12-09-8d0b12cc-c8a2-4f96-9c85-2a187b3780be"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Workstation portable build and benchmarking.",
+        "source_ids": [
+          "source:2026-12-09-dda69ea7-9d42-40fc-a4a5-87678e11ff83"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-09-pico-one-app",
+      "text": "Quinn chose one PicoBench repository and web app for provisioning and experiments rather than separate hosts.",
+      "occurred_at": "2026-12-10T00:56:02.639Z",
+      "project_tags": [
+        "picobench"
+      ],
+      "source_ids": [
+        "source:2026-12-09-5964a890-3da4-411a-8c28-96c828860752",
+        "source:2026-12-09-9d23bc28-ab56-4c23-a462-ac996c880da3"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Consolidate existing PicoBench tools and experiments.",
+        "source_ids": [
+          "source:2026-12-09-5964a890-3da4-411a-8c28-96c828860752"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-09-mcp-live",
+      "text": "Quinn approved promotion of the reviewed control-plane UI to live after dev activation.",
+      "occurred_at": "2026-12-09T21:54:40.340Z",
+      "project_tags": [
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-12-09-7509ab45-e58c-4b86-8d09-9521d4c80311",
+        "source:2026-12-09-eab0417d-43f6-4bd3-96d5-01ea3a52ef29"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "explicitly_authorized",
+        "scope": "Promote the reviewed control-plane UI package to live.",
+        "source_ids": [
+          "source:2026-12-09-7509ab45-e58c-4b86-8d09-9521d4c80311"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-09-maul-isolation",
+      "text": "Quinn requested a portable Linux tunnel and a distinct Maul key for the wireless device.",
+      "occurred_at": "2026-12-09T19:29:54.693Z",
+      "project_tags": [
+        "maul"
+      ],
+      "source_ids": [
+        "source:2026-12-09-86982436-b28c-473d-9cc2-2b6913f1f4d5"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Review existing Maul work and prepare its own tunnel tool and key.",
+        "source_ids": [
+          "source:2026-12-09-86982436-b28c-473d-9cc2-2b6913f1f4d5"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-09-archive-three-actions",
+      "text": "Quinn asked for three simple Archive Sync steps and reported that Retry did nothing on a pending batch.",
+      "occurred_at": "2026-12-09T19:28:04.897Z",
+      "project_tags": [
+        "archive-sync"
+      ],
+      "source_ids": [
+        "source:2026-12-09-2a7ebf82-f148-4489-8270-d6c7167c5ff8",
+        "source:2026-12-09-6d58b598-ead9-490b-a42b-9d498211d893"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Improve the Archive Sync UI and fix Retry.",
+        "source_ids": [
+          "source:2026-12-09-2a7ebf82-f148-4489-8270-d6c7167c5ff8"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "claim:2026-12-09-voxel-v33",
+      "text": "The project assistant reported v33 moved water mesh work off the main thread, reduced CPU work in three fixed worlds, and passed 339 checks. A cold valid route still took about 0.86 seconds in the reported test.",
+      "occurred_at": "2026-12-09T21:05:37.384Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-09-72503529-fd35-5ecb-8a3a-79a0d8f007e1"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-09-voxel-p0",
+      "text": "The project assistant reported a portable Workstation launcher and a separate one-million-agent WebGPU benchmark at 89% peak device utilization. That result is not GPU occupancy or a benchmark of full villagers.",
+      "occurred_at": "2026-12-09T22:26:55.204Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-09-a17d1786-4e66-573c-8e71-465b8bb45f52"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-09-pico-life",
+      "text": "The PicoBench assistant reported a USB pairing repair and successful second physical 64×64 Life run, with nine exact states and all boards back idle. The first start returned HTTP 400; its cause was not established.",
+      "occurred_at": "2026-12-10T04:07:57.248Z",
+      "project_tags": [
+        "picobench"
+      ],
+      "source_ids": [
+        "source:2026-12-09-2e6446d9-5458-46b8-9ed3-7e6a4ac6c5bb",
+        "source:2026-12-09-955cae06-51e4-4863-9a08-12b44a721e03"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-09-mcp-dev",
+      "text": "Quinn supplied the dev installer receipt, and the project assistant reported matching served dev assets and checks. Healthy startup did not exercise actual automatic recovery from an induced failure.",
+      "occurred_at": "2026-12-09T21:19:54.546Z",
+      "project_tags": [
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-12-09-1a5598b0-dc87-4bdd-a660-27164146329c",
+        "source:2026-12-09-c182d469-3112-4f7e-a4b8-935788120260",
+        "source:2026-12-09-934a22b5-6864-5249-bf82-bbfb49ee3a8f"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-09-ice-fpga",
+      "text": "The project assistant reported Icepi external-memory cellular automata up to 2048×2048 and a separate actual-FPGA 64×64 demo on pico2-ice Rev2.",
+      "occurred_at": "2026-12-09T18:53:10.892Z",
+      "project_tags": [
+        "copper-works"
+      ],
+      "source_ids": [
+        "source:2026-12-09-710c1ead-f5ea-5531-9deb-e7b67f955485",
+        "source:2026-12-09-23cb43c4-d594-5635-804c-01e0578bce24"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "open_threads": [
+    {
+      "id": "claim:2026-12-09-mcp-live-receipt",
+      "text": "The assistant staged a live release package and reported preflight results. No live activation receipt was present in the reviewed day.",
+      "occurred_at": "2026-12-09T22:25:25.215Z",
+      "project_tags": [
+        "homelab"
+      ],
+      "source_ids": [
+        "source:2026-12-09-3edfaed3-1554-48ee-ac92-f6a8da13ee06"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-09-maul-enrollment",
+      "text": "The project assistant reported Maul absent from both authority views; prior signing work did not establish live enrollment or revocation.",
+      "occurred_at": "2026-12-09T19:42:49.933Z",
+      "project_tags": [
+        "maul"
+      ],
+      "source_ids": [
+        "source:2026-12-09-2c21b08f-9c5a-55f3-ad48-05e20b9d74ff"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-09-archive-reload",
+      "text": "The project assistant reported installing extension 0.10.1 to fix silent Retry when metadata was missing. Chrome reload and live retry were not confirmed.",
+      "occurred_at": "2026-12-09T21:57:50.620Z",
+      "project_tags": [
+        "archive-sync"
+      ],
+      "source_ids": [
+        "source:2026-12-09-2cd0a79f-1db2-5744-aa2a-7b940e1d1003"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "Seven saved research chats with dated message evidence for December 9 Eastern, found by bounded project/title lookup and dated message reads.",
+    "limitations": [
+      "Window: December 9 05:00 UTC through December 10 05:00 UTC exclusive. Discovery is partial; a chat's search update time was not used as proof of an activity date.",
+      "Access v1 / dates: Activity December 9 America/New_York; retrieval December 10 UTC.",
+      "Access v1 / difficulty: Moderate, qualitative; no elapsed time measurement.",
+      "Access v1 / accessible: Timestamped project chat turns, reported local test and installer receipts, and the private journal repository.",
+      "Access v1 / friction: Discovery was title or topic based; busy conversations required pagination and some matching older threads had no dated visible messages in the selected window.",
+      "Access v1 / impact: No complete chat inventory or independent reproduction of project tests; live activation, archive retry, and Maul enrollment remain unverified for this entry.",
+      "Access v1 / fallback: Cross-checked exact message IDs and offsets against the Eastern date window; kept project reports separate from Quinn's own actions.",
+      "Access v1 / proposal: Record a compact dated project checkpoint with user action, verifier, build or receipt, deployment status and unresolved test."
+    ],
+    "complete_chat_coverage_claimed": false
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-12-10T13:38:54.393Z",
+      "summary": "Initial December 9 entry: Voxel performance, Pico and FPGA work, HomeLab rollout, Maul, Archive Sync and Torus review.",
+      "changed_ids": [
+        "journal:2026-12-09",
+        "source:2026-12-09-a153a682-f91c-45f0-94d7-22c14e7879d5",
+        "source:2026-12-09-5f33b91a-f872-4b2a-8946-b9c1e5fff3c5",
+        "source:2026-12-09-342e5cb5-52cb-482a-ad8f-1373689caea7",
+        "source:2026-12-09-9a0ef9b1-3a96-59ce-9dff-ed55989ee337",
+        "source:2026-12-09-dda69ea7-9d42-40fc-a4a5-87678e11ff83",
+        "source:2026-12-09-7a781275-9775-4e25-9383-b0bf24be51cb",
+        "source:2026-12-09-8d0b12cc-c8a2-4f96-9c85-2a187b3780be",
+        "source:2026-12-09-72503529-fd35-5ecb-8a3a-79a0d8f007e1",
+        "source:2026-12-09-a17d1786-4e66-573c-8e71-465b8bb45f52",
+        "source:2026-12-09-5964a890-3da4-411a-8c28-96c828860752",
+        "source:2026-12-09-9d23bc28-ab56-4c23-a462-ac996c880da3",
+        "source:2026-12-09-6f4bc835-7e32-4670-9123-fd75dabbfbdc",
+        "source:2026-12-09-bc139b0e-6da0-45c0-8bfe-3f5a1c5005e0",
+        "source:2026-12-09-057b7341-836f-44e2-a8dc-a670fd156801",
+        "source:2026-12-09-2e6446d9-5458-46b8-9ed3-7e6a4ac6c5bb",
+        "source:2026-12-09-955cae06-51e4-4863-9a08-12b44a721e03",
+        "source:2026-12-09-7509ab45-e58c-4b86-8d09-9521d4c80311",
+        "source:2026-12-09-eab0417d-43f6-4bd3-96d5-01ea3a52ef29",
+        "source:2026-12-09-1a5598b0-dc87-4bdd-a660-27164146329c",
+        "source:2026-12-09-c182d469-3112-4f7e-a4b8-935788120260",
+        "source:2026-12-09-934a22b5-6864-5249-bf82-bbfb49ee3a8f",
+        "source:2026-12-09-3edfaed3-1554-48ee-ac92-f6a8da13ee06",
+        "source:2026-12-09-86982436-b28c-473d-9cc2-2b6913f1f4d5",
+        "source:2026-12-09-2c21b08f-9c5a-55f3-ad48-05e20b9d74ff",
+        "source:2026-12-09-f764041b-a107-4709-9615-d625d6814ba0",
+        "source:2026-12-09-59c3fcb4-bcd7-4bad-bb29-a1b3aa7c1a86",
+        "source:2026-12-09-710c1ead-f5ea-5531-9deb-e7b67f955485",
+        "source:2026-12-09-23cb43c4-d594-5635-804c-01e0578bce24",
+        "source:2026-12-09-2a7ebf82-f148-4489-8270-d6c7167c5ff8",
+        "source:2026-12-09-6d58b598-ead9-490b-a42b-9d498211d893",
+        "source:2026-12-09-2cd0a79f-1db2-5744-aa2a-7b940e1d1003",
+        "source:2026-12-09-1dbf47fd-fca9-40ab-af11-0cfa27f5e425",
+        "source:2026-12-09-e8f82d9c-4fd1-51a4-af4b-4091c405f600",
+        "claim:2026-12-09-voxel-design",
+        "claim:2026-12-09-voxel-freezes",
+        "claim:2026-12-09-pico-ring",
+        "claim:2026-12-09-ice-boards",
+        "claim:2026-12-09-torus-review",
+        "claim:2026-12-09-voxel-native",
+        "claim:2026-12-09-pico-one-app",
+        "claim:2026-12-09-mcp-live",
+        "claim:2026-12-09-maul-isolation",
+        "claim:2026-12-09-archive-three-actions",
+        "claim:2026-12-09-voxel-v33",
+        "claim:2026-12-09-voxel-p0",
+        "claim:2026-12-09-pico-life",
+        "claim:2026-12-09-mcp-dev",
+        "claim:2026-12-09-ice-fpga",
+        "claim:2026-12-09-mcp-live-receipt",
+        "claim:2026-12-09-maul-enrollment",
+        "claim:2026-12-09-archive-reload"
+      ]
+    }
+  ]
+}

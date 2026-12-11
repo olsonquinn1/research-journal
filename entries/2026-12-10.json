@@ -1,0 +1,690 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-12-10",
+  "date": "2026-12-10",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-12-11T13:27:54.269Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "Quinn mixed hands-on playtesting, concrete requests for free local tools, and experiment design. Voxel Wilds moved from culture and terrain exploration to measured rendering changes, while the cube project opened a new benchmark question.",
+    "source_ids": [
+      "source:2026-12-10-c2d278d9-6395-47e4-b319-d804be983e9f",
+      "source:2026-12-10-0acc8d19-5725-4c19-93ca-56591abafae9",
+      "source:2026-12-10-f6e456a3-0aa1-4685-9c01-79193065ddf6"
+    ]
+  },
+  "project_tags": [
+    "cube-works",
+    "musterworks",
+    "voxel-wilds"
+  ],
+  "sources": [
+    {
+      "id": "source:2026-12-10-8b312b6d-de87-4443-915c-185f66956a83",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "8b312b6d-de87-4443-915c-185f66956a83",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=8b312b6d-de87-4443-915c-185f66956a83",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-6f7c4dfe-e00f-4f21-9891-27cd5dbfb37b",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "6f7c4dfe-e00f-4f21-9891-27cd5dbfb37b",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=6f7c4dfe-e00f-4f21-9891-27cd5dbfb37b",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-c2d278d9-6395-47e4-b319-d804be983e9f",
+      "chat_title": "Design Free 40k List Builder",
+      "chat_id": "6b1a7d89-7b2c-83e9-9fb5-2aa4cc272537",
+      "message_id": "c2d278d9-6395-47e4-b319-d804be983e9f",
+      "url": "https://chatgpt.com/c/6b1a7d89-7b2c-83e9-9fb5-2aa4cc272537?messageId=c2d278d9-6395-47e4-b319-d804be983e9f",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-7f85cf95-6862-4e53-8155-867b6d46e2cb",
+      "chat_title": "Design Free 40k List Builder",
+      "chat_id": "6b1a7d89-7b2c-83e9-9fb5-2aa4cc272537",
+      "message_id": "7f85cf95-6862-4e53-8155-867b6d46e2cb",
+      "url": "https://chatgpt.com/c/6b1a7d89-7b2c-83e9-9fb5-2aa4cc272537?messageId=7f85cf95-6862-4e53-8155-867b6d46e2cb",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-0acc8d19-5725-4c19-93ca-56591abafae9",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "0acc8d19-5725-4c19-93ca-56591abafae9",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=0acc8d19-5725-4c19-93ca-56591abafae9",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-5d1b582f-8088-49d4-a349-4633e8567af2",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "5d1b582f-8088-49d4-a349-4633e8567af2",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=5d1b582f-8088-49d4-a349-4633e8567af2",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-f6e456a3-0aa1-4685-9c01-79193065ddf6",
+      "chat_title": "Analyzing Recursive Cube Solving",
+      "chat_id": "6b1b7f4b-7cc0-83ea-9db1-b3861b631863",
+      "message_id": "f6e456a3-0aa1-4685-9c01-79193065ddf6",
+      "url": "https://chatgpt.com/c/6b1b7f4b-7cc0-83ea-9db1-b3861b631863?messageId=f6e456a3-0aa1-4685-9c01-79193065ddf6",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-48f10ffa-a5f5-4b11-898c-49d08cc7731e",
+      "chat_title": "Analyzing Recursive Cube Solving",
+      "chat_id": "6b1b7f4b-7cc0-83ea-9db1-b3861b631863",
+      "message_id": "48f10ffa-a5f5-4b11-898c-49d08cc7731e",
+      "url": "https://chatgpt.com/c/6b1b7f4b-7cc0-83ea-9db1-b3861b631863?messageId=48f10ffa-a5f5-4b11-898c-49d08cc7731e",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-bcb9a2d1-d010-4e3b-80a5-4476a117cbcc",
+      "chat_title": "Design Free 40k List Builder",
+      "chat_id": "6b1a7d89-7b2c-83e9-9fb5-2aa4cc272537",
+      "message_id": "bcb9a2d1-d010-4e3b-80a5-4476a117cbcc",
+      "url": "https://chatgpt.com/c/6b1a7d89-7b2c-83e9-9fb5-2aa4cc272537?messageId=bcb9a2d1-d010-4e3b-80a5-4476a117cbcc",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-e49f3269-5242-49a5-ba9b-f25ae893c69c",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "e49f3269-5242-49a5-ba9b-f25ae893c69c",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=e49f3269-5242-49a5-ba9b-f25ae893c69c",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-8fb7fd01-dbb5-4792-a927-aa8034dcc01f",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "8fb7fd01-dbb5-4792-a927-aa8034dcc01f",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=8fb7fd01-dbb5-4792-a927-aa8034dcc01f",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-6892c018-4e31-4072-b871-fa1fe63d719d",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "6892c018-4e31-4072-b871-fa1fe63d719d",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=6892c018-4e31-4072-b871-fa1fe63d719d",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-c21b9647-f50f-4d8c-ac02-1b423c6752a1",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "c21b9647-f50f-4d8c-ac02-1b423c6752a1",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=c21b9647-f50f-4d8c-ac02-1b423c6752a1",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-2db2ee27-ac20-4c7d-99f0-ce0b7ac262ab",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "2db2ee27-ac20-4c7d-99f0-ce0b7ac262ab",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=2db2ee27-ac20-4c7d-99f0-ce0b7ac262ab",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-72dfb60e-31b8-4749-bcfe-e85e25724646",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "72dfb60e-31b8-4749-bcfe-e85e25724646",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=72dfb60e-31b8-4749-bcfe-e85e25724646",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-cb215a80-fd33-41d5-9bc6-fac6c1ecfcd6",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "cb215a80-fd33-41d5-9bc6-fac6c1ecfcd6",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=cb215a80-fd33-41d5-9bc6-fac6c1ecfcd6",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-662dee8a-52b3-5536-b12d-3d6bfe1446f7",
+      "chat_title": "Design Free 40k List Builder",
+      "chat_id": "6b1a7d89-7b2c-83e9-9fb5-2aa4cc272537",
+      "message_id": "662dee8a-52b3-5536-b12d-3d6bfe1446f7",
+      "url": "https://chatgpt.com/c/6b1a7d89-7b2c-83e9-9fb5-2aa4cc272537?messageId=662dee8a-52b3-5536-b12d-3d6bfe1446f7",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-5d6841a9-7c97-5d30-a8d9-65852527cdd3",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "5d6841a9-7c97-5d30-a8d9-65852527cdd3",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=5d6841a9-7c97-5d30-a8d9-65852527cdd3",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-794b88c8-1f01-5284-ba98-25538d128c62",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "794b88c8-1f01-5284-ba98-25538d128c62",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=794b88c8-1f01-5284-ba98-25538d128c62",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-957150b0-3430-5c49-9939-9e2d7ed2bd0e",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "957150b0-3430-5c49-9939-9e2d7ed2bd0e",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=957150b0-3430-5c49-9939-9e2d7ed2bd0e",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-81682fd9-cd58-5abb-bb4b-c7b19d493f12",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "81682fd9-cd58-5abb-bb4b-c7b19d493f12",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=81682fd9-cd58-5abb-bb4b-c7b19d493f12",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-cdc25f51-a71d-5bde-ba3f-aeed7a36cf48",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "cdc25f51-a71d-5bde-ba3f-aeed7a36cf48",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=cdc25f51-a71d-5bde-ba3f-aeed7a36cf48",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-3340247e-7dac-4b42-9464-d2547e291663",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "3340247e-7dac-4b42-9464-d2547e291663",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=3340247e-7dac-4b42-9464-d2547e291663",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-cb140712-a48d-576b-a41f-872f4611482d",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "cb140712-a48d-576b-a41f-872f4611482d",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=cb140712-a48d-576b-a41f-872f4611482d",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-44617954-07e3-456f-b41b-cd444c573fb9",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "44617954-07e3-456f-b41b-cd444c573fb9",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=44617954-07e3-456f-b41b-cd444c573fb9",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-8db0c043-077d-5ddf-8fd7-d84022312d36",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "8db0c043-077d-5ddf-8fd7-d84022312d36",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=8db0c043-077d-5ddf-8fd7-d84022312d36",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-58841048-1b4d-5e40-b3be-3e91bd1401f8",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "58841048-1b4d-5e40-b3be-3e91bd1401f8",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=58841048-1b4d-5e40-b3be-3e91bd1401f8",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-10-da859056-aded-5b7d-8804-2057fd9f923b",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "da859056-aded-5b7d-8804-2057fd9f923b",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=da859056-aded-5b7d-8804-2057fd9f923b",
+      "locator_limitation": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "claim:2026-12-10-village-design",
+      "text": "Quinn asked for a Village Lens guide that batches observations and helps develop recognizable, inherited building traditions. He then asked the project to apply it.",
+      "occurred_at": "2026-12-10T12:27:08.211000Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-10-8b312b6d-de87-4443-915c-185f66956a83",
+        "source:2026-12-10-6f7c4dfe-e00f-4f21-9891-27cd5dbfb37b"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Village Lens workflow and cultural patterns.",
+        "source_ids": [
+          "source:2026-12-10-8b312b6d-de87-4443-915c-185f66956a83"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-10-musterworks-scope",
+      "text": "Quinn started a free army list builder, with no feature paywalls, and asked for a spine, donor references, and a first implementation pass.",
+      "occurred_at": "2026-12-10T10:24:37.713000Z",
+      "project_tags": [
+        "musterworks"
+      ],
+      "source_ids": [
+        "source:2026-12-10-c2d278d9-6395-47e4-b319-d804be983e9f",
+        "source:2026-12-10-7f85cf95-6862-4e53-8155-867b6d46e2cb"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Initial local Musterworks prototype.",
+        "source_ids": [
+          "source:2026-12-10-7f85cf95-6862-4e53-8155-867b6d46e2cb"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-10-genesis-feedback",
+      "text": "Quinn tried the world generator and found it intuitive, then asked for controls that combine several parameters so the assistant can explore the generator more effectively.",
+      "occurred_at": "2026-12-11T01:25:37.904000Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-10-0acc8d19-5725-4c19-93ca-56591abafae9",
+        "source:2026-12-10-5d1b582f-8088-49d4-a349-4633e8567af2"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-10-cube-benchmark",
+      "text": "Quinn asked how large a scrambled cube the Workstation GPU could solve within a fixed online time when algorithm preparation is separate, and requested portable and web editions.",
+      "occurred_at": "2026-12-11T04:45:01.679000Z",
+      "project_tags": [
+        "cube-works"
+      ],
+      "source_ids": [
+        "source:2026-12-10-f6e456a3-0aa1-4685-9c01-79193065ddf6",
+        "source:2026-12-10-48f10ffa-a5f5-4b11-898c-49d08cc7731e"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Cube Works benchmark and two delivery formats.",
+        "source_ids": [
+          "source:2026-12-10-48f10ffa-a5f5-4b11-898c-49d08cc7731e"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "decisions": [
+    {
+      "id": "claim:2026-12-10-musterworks-path",
+      "text": "Quinn chose the existing Repos workspace for Musterworks instead of expanding the file allowlist for the originally proposed Desktop location.",
+      "occurred_at": "2026-12-10T11:03:36.442178Z",
+      "project_tags": [
+        "musterworks"
+      ],
+      "source_ids": [
+        "source:2026-12-10-bcb9a2d1-d010-4e3b-80a5-4476a117cbcc"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "explicitly_authorized",
+        "scope": "Use the Musterworks folder under Desktop Repos.",
+        "source_ids": [
+          "source:2026-12-10-bcb9a2d1-d010-4e3b-80a5-4476a117cbcc"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-10-genesis-next",
+      "text": "Quinn picked A, B, and C for the next Voxel Wilds pass: World Genesis tooling, coastal rendering improvements, and geological recipe experiments. He reported saving and closing the apps for benchmarking.",
+      "occurred_at": "2026-12-10T18:46:19.198000Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-10-e49f3269-5242-49a5-ba9b-f25ae893c69c",
+        "source:2026-12-10-8fb7fd01-dbb5-4792-a927-aa8034dcc01f",
+        "source:2026-12-10-6892c018-4e31-4072-b871-fa1fe63d719d"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "explicitly_authorized",
+        "scope": "Only the selected Voxel Wilds pass and requested benchmark.",
+        "source_ids": [
+          "source:2026-12-10-e49f3269-5242-49a5-ba9b-f25ae893c69c"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-10-model-import",
+      "text": "Quinn authorized importing only curated terrain and cloud model JSONs and matching validation references for the Voxel Wilds experiment, excluding raw reports, machine details, and saves.",
+      "occurred_at": "2026-12-10T21:10:46.374681Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-10-c21b9647-f50f-4d8c-ac02-1b423c6752a1",
+        "source:2026-12-10-2db2ee27-ac20-4c7d-99f0-ce0b7ac262ab"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "explicitly_authorized",
+        "scope": "About 0.8 MB of curated models and references in the named project only.",
+        "source_ids": [
+          "source:2026-12-10-c21b9647-f50f-4d8c-ac02-1b423c6752a1"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-10-portable-destination",
+      "text": "Quinn reported that the portable launcher could not find its runtime and chose his existing Desktop Voxel-Wilds directory as the destination for the latest build.",
+      "occurred_at": "2026-12-11T03:10:20.775700Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-10-72dfb60e-31b8-4749-bcfe-e85e25724646",
+        "source:2026-12-10-cb215a80-fd33-41d5-9bc6-fac6c1ecfcd6"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "explicitly_authorized",
+        "scope": "Use the existing Desktop Voxel-Wilds directory for this build.",
+        "source_ids": [
+          "source:2026-12-10-72dfb60e-31b8-4749-bcfe-e85e25724646"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "claim:2026-12-10-musterworks-first",
+      "text": "The project assistant reported Musterworks 0.1.0 running on Workstation, with local rosters, points, variants and import/export; 20 engine/server and 11 browser checks passed. Full wargear, leader attachments and complete restrictions were not implemented.",
+      "occurred_at": "2026-12-10T11:14:34.935312Z",
+      "project_tags": [
+        "musterworks"
+      ],
+      "source_ids": [
+        "source:2026-12-10-662dee8a-52b3-5536-b12d-3d6bfe1446f7"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-10-village-lens",
+      "text": "The project assistant reported the Village Lens guide and v34 traditions view, with observable learned patterns and construction histories. These were reported project results, not an independent behavioral validation.",
+      "occurred_at": "2026-12-10T18:23:59.219860Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-10-5d6841a9-7c97-5d30-a8d9-65852527cdd3",
+        "source:2026-12-10-794b88c8-1f01-5284-ba98-25538d128c62"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-10-genesis-v35",
+      "text": "The project assistant reported v35 plus 39 matching legacy terrain fingerprints and 12 exact save/reload comparisons. A controlled recurring-tide test reduced returned mesh data from 269.6 MB to 22.4 MB; this is not a game-wide frame-rate result.",
+      "occurred_at": "2026-12-10T19:53:44.505324Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-10-957150b0-3430-5c49-9939-9e2d7ed2bd0e"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-10-distance-lab",
+      "text": "The project assistant reported Workbench 0.4 then 0.5 and the Distance Observatory. Resident reconstruction dropped from 47.3 to 3.4 ms on ready anchors and repeated patches. The fitted linear selector beat the tested neural selector at equal patch count, not equal frame cost. Persistent cloud billboards did not qualify.",
+      "occurred_at": "2026-12-10T23:11:05.879720Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-10-81682fd9-cd58-5abb-bb4b-c7b19d493f12",
+        "source:2026-12-10-cdc25f51-a71d-5bde-ba3f-aeed7a36cf48",
+        "source:2026-12-10-3340247e-7dac-4b42-9464-d2547e291663"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-10-connected-render",
+      "text": "The project assistant reported Workbench 0.6/game 38 using exact depth-tested visible sky by default. Mean GPU scene time across four prepared views fell from 1.686 to 1.573 ms. Selective clouds remained experimental; compact terrain cut bytes but increased the measured upload interval.",
+      "occurred_at": "2026-12-11T00:46:10.542621Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-10-cb140712-a48d-576b-a41f-872f4611482d",
+        "source:2026-12-10-44617954-07e3-456f-b41b-cd444c573fb9"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-10-portable-relocation",
+      "text": "The project assistant reported launching 0.6.0/game 38 from the chosen Desktop directory, updating both shortcuts, and matching all 349 save/settings checksums. This establishes a reported installed-copy launch, not arbitrary clean ZIP portability.",
+      "occurred_at": "2026-12-11T03:16:08.233317Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-10-8db0c043-077d-5ddf-8fd7-d84022312d36"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "open_threads": [
+    {
+      "id": "claim:2026-12-10-genesis-composition",
+      "text": "Version-2 recipes already control reported in-engine terrain functions. Named composable functions, a parameter desk, and controlled sweeps were still proposed rather than shipped in the reviewed record.",
+      "occurred_at": "2026-12-11T01:44:08.474357Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-10-58841048-1b4d-5e40-b3be-3e91bd1401f8",
+        "source:2026-12-10-da859056-aded-5b7d-8804-2057fd9f923b"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-10-cube-window",
+      "text": "The Cube Works benchmark was requested near the end of this local day; the later build and measurements belong to the next day, so no result is claimed here.",
+      "occurred_at": "2026-12-11T04:49:31.509000Z",
+      "project_tags": [
+        "cube-works"
+      ],
+      "source_ids": [
+        "source:2026-12-10-48f10ffa-a5f5-4b11-898c-49d08cc7731e"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "Three saved research conversations with dated turns in the December 10 Eastern window, identified by the recent account list and targeted title and project reads.",
+    "limitations": [
+      "Window: December 10 05:00 UTC through December 11 05:00 UTC exclusive. Partial coverage; this is not a complete inventory of the operator's chats or work.",
+      "Access v1 / dates: Activity December 10 America/New_York; evidence retrieved December 11 UTC.",
+      "Access v1 / difficulty: Moderate, qualitative; elapsed time was not measured.",
+      "Access v1 / accessible: Recent account metadata, saved project turns and reported benchmarks, and the private journal repository.",
+      "Access v1 / friction: The recent list does not give titles for every saved chat. Long Voxel Wilds replies and the cross-midnight Cube Works thread needed exact-turn lookups.",
+      "Access v1 / impact: Machine tests and deployment receipts are project reports, not independently reproduced; unavailable chats or later replies do not establish same-day activity.",
+      "Access v1 / fallback: Resolved titles with targeted search and linked the dated turns directly. Applied the Eastern day boundary to exact timestamps, not last-update metadata.",
+      "Access v1 / proposal: Keep dated release and experiment receipts with one source turn, verifier, test scope, and a separate installed-versus-distributed status."
+    ],
+    "complete_chat_coverage_claimed": false
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-12-11T13:27:54.269Z",
+      "summary": "Initial December 10 entry for Voxel Wilds, Musterworks, and Cube Works.",
+      "changed_ids": [
+        "journal:2026-12-10",
+        "source:2026-12-10-8b312b6d-de87-4443-915c-185f66956a83",
+        "source:2026-12-10-6f7c4dfe-e00f-4f21-9891-27cd5dbfb37b",
+        "source:2026-12-10-c2d278d9-6395-47e4-b319-d804be983e9f",
+        "source:2026-12-10-7f85cf95-6862-4e53-8155-867b6d46e2cb",
+        "source:2026-12-10-0acc8d19-5725-4c19-93ca-56591abafae9",
+        "source:2026-12-10-5d1b582f-8088-49d4-a349-4633e8567af2",
+        "source:2026-12-10-f6e456a3-0aa1-4685-9c01-79193065ddf6",
+        "source:2026-12-10-48f10ffa-a5f5-4b11-898c-49d08cc7731e",
+        "source:2026-12-10-bcb9a2d1-d010-4e3b-80a5-4476a117cbcc",
+        "source:2026-12-10-e49f3269-5242-49a5-ba9b-f25ae893c69c",
+        "source:2026-12-10-8fb7fd01-dbb5-4792-a927-aa8034dcc01f",
+        "source:2026-12-10-6892c018-4e31-4072-b871-fa1fe63d719d",
+        "source:2026-12-10-c21b9647-f50f-4d8c-ac02-1b423c6752a1",
+        "source:2026-12-10-2db2ee27-ac20-4c7d-99f0-ce0b7ac262ab",
+        "source:2026-12-10-72dfb60e-31b8-4749-bcfe-e85e25724646",
+        "source:2026-12-10-cb215a80-fd33-41d5-9bc6-fac6c1ecfcd6",
+        "source:2026-12-10-662dee8a-52b3-5536-b12d-3d6bfe1446f7",
+        "source:2026-12-10-5d6841a9-7c97-5d30-a8d9-65852527cdd3",
+        "source:2026-12-10-794b88c8-1f01-5284-ba98-25538d128c62",
+        "source:2026-12-10-957150b0-3430-5c49-9939-9e2d7ed2bd0e",
+        "source:2026-12-10-81682fd9-cd58-5abb-bb4b-c7b19d493f12",
+        "source:2026-12-10-cdc25f51-a71d-5bde-ba3f-aeed7a36cf48",
+        "source:2026-12-10-3340247e-7dac-4b42-9464-d2547e291663",
+        "source:2026-12-10-cb140712-a48d-576b-a41f-872f4611482d",
+        "source:2026-12-10-44617954-07e3-456f-b41b-cd444c573fb9",
+        "source:2026-12-10-8db0c043-077d-5ddf-8fd7-d84022312d36",
+        "source:2026-12-10-58841048-1b4d-5e40-b3be-3e91bd1401f8",
+        "source:2026-12-10-da859056-aded-5b7d-8804-2057fd9f923b",
+        "claim:2026-12-10-village-design",
+        "claim:2026-12-10-musterworks-scope",
+        "claim:2026-12-10-genesis-feedback",
+        "claim:2026-12-10-cube-benchmark",
+        "claim:2026-12-10-musterworks-path",
+        "claim:2026-12-10-genesis-next",
+        "claim:2026-12-10-model-import",
+        "claim:2026-12-10-portable-destination",
+        "claim:2026-12-10-musterworks-first",
+        "claim:2026-12-10-village-lens",
+        "claim:2026-12-10-genesis-v35",
+        "claim:2026-12-10-distance-lab",
+        "claim:2026-12-10-connected-render",
+        "claim:2026-12-10-portable-relocation",
+        "claim:2026-12-10-genesis-composition",
+        "claim:2026-12-10-cube-window"
+      ]
+    }
+  ]
+}

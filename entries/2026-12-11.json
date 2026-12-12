@@ -1,0 +1,801 @@
+{
+  "schema_version": "1.0",
+  "id": "journal:2026-12-11",
+  "date": "2026-12-11",
+  "timezone": "America/New_York",
+  "synthetic": false,
+  "status": "provisional",
+  "last_updated": "2026-12-12T13:36:02.716Z",
+  "revision": 1,
+  "work_style": {
+    "label": "interpretation",
+    "description": "Quinn alternated between hands-on testing and proposing reusable systems. A cube benchmark became a musical-structure question, while terrain exploration and creature design tested where the same idea of inherited programs could apply.",
+    "source_ids": [
+      "source:2026-12-11-6cbad8cf-2fcf-4372-9a3f-e60c790366df",
+      "source:2026-12-11-4d694d80-59ef-4ba2-a0d1-c34bbe878064",
+      "source:2026-12-11-012daf85-02a0-4175-80f5-8b350ec2c308",
+      "source:2026-12-11-70c12892-7600-4309-a6d4-a90a23f6d096"
+    ]
+  },
+  "project_tags": [
+    "color-thing",
+    "cube-works",
+    "meadow-orb",
+    "miata-lab",
+    "physics-sim",
+    "q-drive",
+    "tool-monitoring",
+    "voxel-wilds"
+  ],
+  "sources": [
+    {
+      "id": "source:2026-12-11-6cbad8cf-2fcf-4372-9a3f-e60c790366df",
+      "chat_title": "Analyzing Recursive Cube Solving",
+      "chat_id": "6b1b7f4b-7cc0-83ea-9db1-b3861b631863",
+      "message_id": "6cbad8cf-2fcf-4372-9a3f-e60c790366df",
+      "url": "https://chatgpt.com/c/6b1b7f4b-7cc0-83ea-9db1-b3861b631863?messageId=6cbad8cf-2fcf-4372-9a3f-e60c790366df",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-4d694d80-59ef-4ba2-a0d1-c34bbe878064",
+      "chat_title": "Analyzing Recursive Cube Solving",
+      "chat_id": "6b1b7f4b-7cc0-83ea-9db1-b3861b631863",
+      "message_id": "4d694d80-59ef-4ba2-a0d1-c34bbe878064",
+      "url": "https://chatgpt.com/c/6b1b7f4b-7cc0-83ea-9db1-b3861b631863?messageId=4d694d80-59ef-4ba2-a0d1-c34bbe878064",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-012daf85-02a0-4175-80f5-8b350ec2c308",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "012daf85-02a0-4175-80f5-8b350ec2c308",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=012daf85-02a0-4175-80f5-8b350ec2c308",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-70c12892-7600-4309-a6d4-a90a23f6d096",
+      "chat_title": "Designing a Q Drive Creature Creator",
+      "chat_id": "6b1c90fe-f0b4-83ea-b11b-d754d6dc0a9f",
+      "message_id": "70c12892-7600-4309-a6d4-a90a23f6d096",
+      "url": "https://chatgpt.com/c/6b1c90fe-f0b4-83ea-b11b-d754d6dc0a9f?messageId=70c12892-7600-4309-a6d4-a90a23f6d096",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-d56b7c76-3143-4663-acd0-c3411115ac2d",
+      "chat_title": "Analyzing Recursive Cube Solving",
+      "chat_id": "6b1b7f4b-7cc0-83ea-9db1-b3861b631863",
+      "message_id": "d56b7c76-3143-4663-acd0-c3411115ac2d",
+      "url": "https://chatgpt.com/c/6b1b7f4b-7cc0-83ea-9db1-b3861b631863?messageId=d56b7c76-3143-4663-acd0-c3411115ac2d",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-236a837f-2dc3-4b6d-af3c-5c6a4ea9d5cb",
+      "chat_title": "Analyzing Recursive Cube Solving",
+      "chat_id": "6b1b7f4b-7cc0-83ea-9db1-b3861b631863",
+      "message_id": "236a837f-2dc3-4b6d-af3c-5c6a4ea9d5cb",
+      "url": "https://chatgpt.com/c/6b1b7f4b-7cc0-83ea-9db1-b3861b631863?messageId=236a837f-2dc3-4b6d-af3c-5c6a4ea9d5cb",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-80a7ddfd-2718-4ac3-a0e7-e1cf1034ab5c",
+      "chat_title": "Analyzing Recursive Cube Solving",
+      "chat_id": "6b1b7f4b-7cc0-83ea-9db1-b3861b631863",
+      "message_id": "80a7ddfd-2718-4ac3-a0e7-e1cf1034ab5c",
+      "url": "https://chatgpt.com/c/6b1b7f4b-7cc0-83ea-9db1-b3861b631863?messageId=80a7ddfd-2718-4ac3-a0e7-e1cf1034ab5c",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-5d1466cb-186e-4da7-9eed-2490d423f41f",
+      "chat_title": "Analyzing Recursive Cube Solving",
+      "chat_id": "6b1b7f4b-7cc0-83ea-9db1-b3861b631863",
+      "message_id": "5d1466cb-186e-4da7-9eed-2490d423f41f",
+      "url": "https://chatgpt.com/c/6b1b7f4b-7cc0-83ea-9db1-b3861b631863?messageId=5d1466cb-186e-4da7-9eed-2490d423f41f",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-7766bdff-193c-5336-bf18-10eaa84183c0",
+      "chat_title": "Analyzing Recursive Cube Solving",
+      "chat_id": "6b1b7f4b-7cc0-83ea-9db1-b3861b631863",
+      "message_id": "7766bdff-193c-5336-bf18-10eaa84183c0",
+      "url": "https://chatgpt.com/c/6b1b7f4b-7cc0-83ea-9db1-b3861b631863?messageId=7766bdff-193c-5336-bf18-10eaa84183c0",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-eb895398-51e7-41c6-b1e9-4f98f00caf91",
+      "chat_title": "Analyzing Recursive Cube Solving",
+      "chat_id": "6b1b7f4b-7cc0-83ea-9db1-b3861b631863",
+      "message_id": "eb895398-51e7-41c6-b1e9-4f98f00caf91",
+      "url": "https://chatgpt.com/c/6b1b7f4b-7cc0-83ea-9db1-b3861b631863?messageId=eb895398-51e7-41c6-b1e9-4f98f00caf91",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-069c0c47-46e1-558e-af9d-e128e8e85481",
+      "chat_title": "Analyzing Recursive Cube Solving",
+      "chat_id": "6b1b7f4b-7cc0-83ea-9db1-b3861b631863",
+      "message_id": "069c0c47-46e1-558e-af9d-e128e8e85481",
+      "url": "https://chatgpt.com/c/6b1b7f4b-7cc0-83ea-9db1-b3861b631863?messageId=069c0c47-46e1-558e-af9d-e128e8e85481",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-6c960329-0c92-47f8-9c59-154e9f29e367",
+      "chat_title": "Analyzing Recursive Cube Solving",
+      "chat_id": "6b1b7f4b-7cc0-83ea-9db1-b3861b631863",
+      "message_id": "6c960329-0c92-47f8-9c59-154e9f29e367",
+      "url": "https://chatgpt.com/c/6b1b7f4b-7cc0-83ea-9db1-b3861b631863?messageId=6c960329-0c92-47f8-9c59-154e9f29e367",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-8d20c154-96ad-412b-beab-00f7f1bc1f58",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "8d20c154-96ad-412b-beab-00f7f1bc1f58",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=8d20c154-96ad-412b-beab-00f7f1bc1f58",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-895a74c9-4cef-4081-be38-a8e28a99099e",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "895a74c9-4cef-4081-be38-a8e28a99099e",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=895a74c9-4cef-4081-be38-a8e28a99099e",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-e930b7ce-2e7d-525e-a913-3c3c4a09b4a6",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "e930b7ce-2e7d-525e-a913-3c3c4a09b4a6",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=e930b7ce-2e7d-525e-a913-3c3c4a09b4a6",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-1f22dea5-8288-42c3-8905-7327a7aeabb4",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "1f22dea5-8288-42c3-8905-7327a7aeabb4",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=1f22dea5-8288-42c3-8905-7327a7aeabb4",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-dd771522-580c-4056-8bc8-3585383ad177",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "dd771522-580c-4056-8bc8-3585383ad177",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=dd771522-580c-4056-8bc8-3585383ad177",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-bb583d07-b026-5044-a271-6bb97dd9e871",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "bb583d07-b026-5044-a271-6bb97dd9e871",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=bb583d07-b026-5044-a271-6bb97dd9e871",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-d1860f13-ea6e-4acc-93f2-69835f04af16",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "d1860f13-ea6e-4acc-93f2-69835f04af16",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=d1860f13-ea6e-4acc-93f2-69835f04af16",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-15715e2f-0419-4c77-98c1-689ebd5f2ac1",
+      "chat_title": "Voxel Wilds UX Pass",
+      "chat_id": "6b199306-fab4-83ea-9ca8-c8d3b75b43e5",
+      "message_id": "15715e2f-0419-4c77-98c1-689ebd5f2ac1",
+      "url": "https://chatgpt.com/c/6b199306-fab4-83ea-9ca8-c8d3b75b43e5?messageId=15715e2f-0419-4c77-98c1-689ebd5f2ac1",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-aae8c13c-cdac-44d6-aa1a-ef4a4540a06f",
+      "chat_title": "Create Miata Lab Title",
+      "chat_id": "6b1c7318-8a64-83e8-b0dc-093759fbdafa",
+      "message_id": "aae8c13c-cdac-44d6-aa1a-ef4a4540a06f",
+      "url": "https://chatgpt.com/c/6b1c7318-8a64-83e8-b0dc-093759fbdafa?messageId=aae8c13c-cdac-44d6-aa1a-ef4a4540a06f",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-89a9a775-586f-5a99-8d40-f51fb60ca449",
+      "chat_title": "Create Miata Lab Title",
+      "chat_id": "6b1c7318-8a64-83e8-b0dc-093759fbdafa",
+      "message_id": "89a9a775-586f-5a99-8d40-f51fb60ca449",
+      "url": "https://chatgpt.com/c/6b1c7318-8a64-83e8-b0dc-093759fbdafa?messageId=89a9a775-586f-5a99-8d40-f51fb60ca449",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-ee32c2d4-6ff4-4e6d-b07b-08f91210ea8a",
+      "chat_title": "Designing a Q Drive Creature Creator",
+      "chat_id": "6b1c90fe-f0b4-83ea-b11b-d754d6dc0a9f",
+      "message_id": "ee32c2d4-6ff4-4e6d-b07b-08f91210ea8a",
+      "url": "https://chatgpt.com/c/6b1c90fe-f0b4-83ea-b11b-d754d6dc0a9f?messageId=ee32c2d4-6ff4-4e6d-b07b-08f91210ea8a",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-757f8dd3-0817-59a5-aa44-39db03fb286b",
+      "chat_title": "Designing a Q Drive Creature Creator",
+      "chat_id": "6b1c90fe-f0b4-83ea-b11b-d754d6dc0a9f",
+      "message_id": "757f8dd3-0817-59a5-aa44-39db03fb286b",
+      "url": "https://chatgpt.com/c/6b1c90fe-f0b4-83ea-b11b-d754d6dc0a9f?messageId=757f8dd3-0817-59a5-aa44-39db03fb286b",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-752de36b-d1a5-5c68-8d34-9b69c737d62b",
+      "chat_title": "Schedule research briefing",
+      "chat_id": "6b1416b5-dd78-83e9-b17f-cae4948072bd",
+      "message_id": "752de36b-d1a5-5c68-8d34-9b69c737d62b",
+      "url": "https://chatgpt.com/c/6b1416b5-dd78-83e9-b17f-cae4948072bd?messageId=752de36b-d1a5-5c68-8d34-9b69c737d62b",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-1b73c501-a1e9-5f59-a2d7-101cf0edd613",
+      "chat_title": "Meadow Orb Progress Review",
+      "chat_id": "6b101b2e-32a0-83e9-92da-6661e556d5f8",
+      "message_id": "1b73c501-a1e9-5f59-a2d7-101cf0edd613",
+      "url": "https://chatgpt.com/c/6b101b2e-32a0-83e9-92da-6661e556d5f8?messageId=1b73c501-a1e9-5f59-a2d7-101cf0edd613",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-67822a17-53db-5ca2-b907-95a1a82c9b64",
+      "chat_title": "Schedule weekly research shortlist",
+      "chat_id": "6ac526dd-9dc0-83e9-bac3-87d2283f6758",
+      "message_id": "67822a17-53db-5ca2-b907-95a1a82c9b64",
+      "url": "https://chatgpt.com/c/6ac526dd-9dc0-83e9-bac3-87d2283f6758?messageId=67822a17-53db-5ca2-b907-95a1a82c9b64",
+      "locator_limitation": null
+    },
+    {
+      "id": "source:2026-12-11-3ce82c93-21af-5123-9b1d-83e74b48f1ee",
+      "chat_title": "Monitor pricing changes",
+      "chat_id": "6ac526b0-d84c-83ea-9e4b-a565987ffc6c",
+      "message_id": "3ce82c93-21af-5123-9b1d-83e74b48f1ee",
+      "url": "https://chatgpt.com/c/6ac526b0-d84c-83ea-9e4b-a565987ffc6c?messageId=3ce82c93-21af-5123-9b1d-83e74b48f1ee",
+      "locator_limitation": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "claim:2026-12-11-cube-to-music",
+      "text": "Quinn proposed turning the movement of the cube’s solved-sticker count into music and asked how it could connect to Music Genre Classification V2.",
+      "occurred_at": "2026-12-11T12:00:25.800000Z",
+      "project_tags": [
+        "q-drive"
+      ],
+      "source_ids": [
+        "source:2026-12-11-6cbad8cf-2fcf-4372-9a3f-e60c790366df",
+        "source:2026-12-11-d56b7c76-3143-4663-acd0-c3411115ac2d"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Explore a link between cube dynamics and music analysis.",
+        "source_ids": [
+          "source:2026-12-11-6cbad8cf-2fcf-4372-9a3f-e60c790366df"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-11-observe-sv-play",
+      "text": "Quinn played another slider-velocity map and requested separate observation of the most recent run.",
+      "occurred_at": "2026-12-11T14:17:37.671Z",
+      "project_tags": [
+        "q-drive"
+      ],
+      "source_ids": [
+        "source:2026-12-11-4d694d80-59ef-4ba2-a0d1-c34bbe878064",
+        "source:2026-12-11-80a7ddfd-2718-4ac3-a0e7-e1cf1034ab5c"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "requested",
+        "scope": "Observe the specified play rather than coach it.",
+        "source_ids": [
+          "source:2026-12-11-4d694d80-59ef-4ba2-a0d1-c34bbe878064"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-11-genetic-societies",
+      "text": "Quinn asked for inherited societies that support several play styles: tactical battles, trade, cozy village planning, or observation.",
+      "occurred_at": "2026-12-11T16:26:57.699Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-11-8d20c154-96ad-412b-beab-00f7f1bc1f58",
+        "source:2026-12-11-895a74c9-4cef-4081-be38-a8e28a99099e"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Design variant societies and run the requested pass.",
+        "source_ids": [
+          "source:2026-12-11-8d20c154-96ad-412b-beab-00f7f1bc1f58"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-11-phone-flight-speed",
+      "text": "Quinn asked how to increase flight speed on mobile. The later release reported dedicated phone-width controls; a physical-phone retest was not established by these turns.",
+      "occurred_at": "2026-12-11T22:41:13.912Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-11-dd771522-580c-4056-8bc8-3585383ad177"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-11-miata-request",
+      "text": "Quinn asked for a 1994 NA Miata lab with an explodable model and simulation of internal mechanical systems.",
+      "occurred_at": "2026-12-11T22:03:46.800Z",
+      "project_tags": [
+        "miata-lab"
+      ],
+      "source_ids": [
+        "source:2026-12-11-aae8c13c-cdac-44d6-aa1a-ef4a4540a06f"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Build an educational Miata mechanical lab.",
+        "source_ids": [
+          "source:2026-12-11-aae8c13c-cdac-44d6-aa1a-ef4a4540a06f"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-11-creature-creator",
+      "text": "Quinn asked how Q-Drive could power a Spore-like creator and supplied a design draft. The discussion proposed bounded inherited programs for body development and behavior. The implementation request arrived the following local day.",
+      "occurred_at": "2026-12-12T00:10:52.608000Z",
+      "project_tags": [
+        "q-drive"
+      ],
+      "source_ids": [
+        "source:2026-12-11-70c12892-7600-4309-a6d4-a90a23f6d096",
+        "source:2026-12-11-ee32c2d4-6ff4-4e6d-b07b-08f91210ea8a",
+        "source:2026-12-11-757f8dd3-0817-59a5-aa44-39db03fb286b"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "decisions": [
+    {
+      "id": "claim:2026-12-11-use-symbolic-beatmaps",
+      "text": "Quinn shifted the proposed first pass toward publicly published symbolic beatmaps rather than training on saved Spotify excerpts. Public availability alone does not establish reuse rights.",
+      "occurred_at": "2026-12-11T12:49:20.537Z",
+      "project_tags": [
+        "q-drive"
+      ],
+      "source_ids": [
+        "source:2026-12-11-236a837f-2dc3-4b6d-af3c-5c6a4ea9d5cb"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-11-chart-adapter",
+      "text": "Quinn requested a verified metadata adapter for the osu!lazer library in the existing Music Genre Classification V2 project.",
+      "occurred_at": "2026-12-11T13:07:09.314Z",
+      "project_tags": [
+        "q-drive"
+      ],
+      "source_ids": [
+        "source:2026-12-11-5d1466cb-186e-4da7-9eed-2490d423f41f"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Build and verify the adapter in the named project.",
+        "source_ids": [
+          "source:2026-12-11-5d1466cb-186e-4da7-9eed-2490d423f41f"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-11-adaptive-frontier",
+      "text": "Quinn proposed a large procedural landscape whose unexplored regions gain more variation with distance, with later candidates shaped by where the player visited and how long they spent there.",
+      "occurred_at": "2026-12-11T16:41:06.287Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-11-012daf85-02a0-4175-80f5-8b350ec2c308",
+        "source:2026-12-11-1f22dea5-8288-42c3-8905-7327a7aeabb4"
+      ],
+      "evidence_class": "user_statement",
+      "verification_note": null,
+      "stage": "proposal",
+      "authority": {
+        "status": "requested",
+        "scope": "Develop the exploration-driven terrain pass.",
+        "source_ids": [
+          "source:2026-12-11-012daf85-02a0-4175-80f5-8b350ec2c308"
+        ]
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "claim:2026-12-11-cube-works",
+      "text": "The project assistant reported Cube Works installed and a private hosted lab available. On the 256×256 case, CPU warm generation was a median 292 ms excluding preparation; generating and independently replaying about 540,000 moves took 10.86 s. Neither figure is a GPU solve time.",
+      "occurred_at": "2026-12-11T06:16:35.311216Z",
+      "project_tags": [
+        "cube-works"
+      ],
+      "source_ids": [
+        "source:2026-12-11-7766bdff-193c-5336-bf18-10eaa84183c0",
+        "source:2026-12-11-eb895398-51e7-41c6-b1e9-4f98f00caf91"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-11-beatmap-window-export",
+      "text": "The project assistant reported 56,162 ten-second windows from 3,358 eligible native four-key charts. Continuing holds carry across edges without duplicating presses. All 25 paired Normal/SV windows matched note patterns but differed in control fingerprints.",
+      "occurred_at": "2026-12-11T15:26:06.986Z",
+      "project_tags": [
+        "q-drive"
+      ],
+      "source_ids": [
+        "source:2026-12-11-069c0c47-46e1-558e-af9d-e128e8e85481"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-11-q-drive-atlas",
+      "text": "The project assistant reported Q-Drive 0.3.0 running locally with 40 structural lenses and 56,162 analyzed windows. The initial clusters did not converge within the trial limit. No audio was ingested and no generative model was trained.",
+      "occurred_at": "2026-12-12T01:11:22.563Z",
+      "project_tags": [
+        "q-drive"
+      ],
+      "source_ids": [
+        "source:2026-12-11-6c960329-0c92-47f8-9c59-154e9f29e367"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-11-society-foundry",
+      "text": "The project assistant reported Society Foundry live, with inherited rules and different simulation styles. Hosted availability does not establish portable installation.",
+      "occurred_at": "2026-12-11T17:28:28.671Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-11-e930b7ce-2e7d-525e-a913-3c3c4a09b4a6"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-11-voxel-portable",
+      "text": "The project assistant reported web v41 and Workbench 0.8.0 installed in the existing Desktop folder, with saves and benchmark results preserved. The finite world supports candidate selection and terrain commits between launches; live endless generation is not implemented.",
+      "occurred_at": "2026-12-12T01:44:57.287Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-11-bb583d07-b026-5044-a271-6bb97dd9e871",
+        "source:2026-12-11-d1860f13-ea6e-4acc-93f2-69835f04af16"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-11-frontier-controls",
+      "text": "The project assistant reported three equal-time histories choosing two worlds; removing attention made choices identical, and removing frontier freedom blocked regional changes. The result is scoped to this finite implementation and tested seeds, not proof of live generation.",
+      "occurred_at": "2026-12-12T01:44:57.287Z",
+      "project_tags": [
+        "voxel-wilds"
+      ],
+      "source_ids": [
+        "source:2026-12-11-bb583d07-b026-5044-a271-6bb97dd9e871",
+        "source:2026-12-11-15715e2f-0419-4c77-98c1-689ebd5f2ac1"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "execution",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-11-miata-first",
+      "text": "The project assistant shared the Miata Mechanical Lab and reported 164 selectable groups across 12 assemblies, with four-stroke, transmission, differential, steering and suspension demonstrations. Geometry and loads were explicitly approximate, not vehicle measurements.",
+      "occurred_at": "2026-12-11T22:24:55.686Z",
+      "project_tags": [
+        "miata-lab"
+      ],
+      "source_ids": [
+        "source:2026-12-11-89a9a775-586f-5a99-8d40-f51fb60ca449"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "deployment",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-11-color-thing-reading",
+      "text": "A scheduled briefing proposed measuring delayed trail reads at two gates so phase-like oscillation is not mistaken for repeated traffic reversal. It is an experiment proposal, not a same-day live run.",
+      "occurred_at": "2026-12-11T15:39:30.686Z",
+      "project_tags": [
+        "color-thing"
+      ],
+      "source_ids": [
+        "source:2026-12-11-752de36b-d1a5-5c68-8d34-9b69c737d62b"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-11-meadow-review",
+      "text": "The weekly review reported that core Meadow Orb records reached Reflex Traffic 009.1, while the dashboard and spine lagged. Its December 5 tests and previous phone play were historical evidence, not new December 11 tests.",
+      "occurred_at": "2026-12-11T14:06:51.268Z",
+      "project_tags": [
+        "meadow-orb"
+      ],
+      "source_ids": [
+        "source:2026-12-11-1b73c501-a1e9-5f59-a2d7-101cf0edd613"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-11-physics-reading",
+      "text": "The scheduled PhysicsSim shortlist indexed three preprints. Their findings were author-reported, not reproduced by Quinn on this day.",
+      "occurred_at": "2026-12-11T13:51:57.491Z",
+      "project_tags": [
+        "physics-sim"
+      ],
+      "source_ids": [
+        "source:2026-12-11-67822a17-53db-5ca2-b907-95a1a82c9b64"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    },
+    {
+      "id": "claim:2026-12-11-pricing-watch",
+      "text": "The scheduled pricing watch posted a Voice feature change. This is background monitoring, not work performed by Quinn.",
+      "occurred_at": "2026-12-11T17:32:03.920Z",
+      "project_tags": [
+        "tool-monitoring"
+      ],
+      "source_ids": [
+        "source:2026-12-11-3ce82c93-21af-5123-9b1d-83e74b48f1ee"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "open_threads": [
+    {
+      "id": "claim:2026-12-11-q-drive-training",
+      "text": "Evolutionary generation had not started. Licensing and training eligibility of individual charts remained unresolved; the structure report did not establish a validated genre classification.",
+      "occurred_at": "2026-12-12T01:11:22.563Z",
+      "project_tags": [
+        "q-drive"
+      ],
+      "source_ids": [
+        "source:2026-12-11-6c960329-0c92-47f8-9c59-154e9f29e367",
+        "source:2026-12-11-236a837f-2dc3-4b6d-af3c-5c6a4ea9d5cb"
+      ],
+      "evidence_class": "operator_reported_outcome",
+      "verification_note": null,
+      "stage": "observation",
+      "authority": {
+        "status": "not_applicable",
+        "scope": "Historical record only; no new authority.",
+        "source_ids": []
+      },
+      "related_ids": [],
+      "timestamp_limitation": null
+    }
+  ],
+  "coverage": {
+    "discovery_method": "operator_supplied_only",
+    "scope": "8 saved conversations with dated turns in the December 11 Eastern window. Project activity and scheduled background updates are recorded separately.",
+    "limitations": [
+      "Window: December 11 05:00 UTC through December 12 05:00 UTC exclusive. Coverage is partial; updated-time search is not a complete day inventory.",
+      "Access v1 / dates: Activity December 11 America/New_York; evidence retrieved December 12 UTC.",
+      "Access v1 / difficulty: Moderate, qualitative; elapsed time not measured.",
+      "Access v1 / accessible: Private journal, targeted chat title/message search, and bounded native thread contexts.",
+      "Access v1 / friction: The recent thread list returned no visible entries on its first page. Some long replies were partially returned, and project threads crossed UTC midnight.",
+      "Access v1 / impact: Build, benchmark, play, and coverage claims are limited to dated source turns; machine outcomes were not independently repeated and unseen chats may be missing.",
+      "Access v1 / fallback: Used exact titles, bounded cursor/context reads, and exact message hits; assigned dates by Eastern time rather than thread update stamps.",
+      "Access v1 / proposal: Consider a read-only day index of titles and exact message timestamps, without exporting chat bodies or broadening permissions."
+    ],
+    "complete_chat_coverage_claimed": false
+  },
+  "revisions": [
+    {
+      "number": 1,
+      "updated_at": "2026-12-12T13:36:02.716Z",
+      "summary": "Initial December 11 research entry with dated links and bounded coverage.",
+      "changed_ids": [
+        "journal:2026-12-11",
+        "source:2026-12-11-6cbad8cf-2fcf-4372-9a3f-e60c790366df",
+        "source:2026-12-11-4d694d80-59ef-4ba2-a0d1-c34bbe878064",
+        "source:2026-12-11-012daf85-02a0-4175-80f5-8b350ec2c308",
+        "source:2026-12-11-70c12892-7600-4309-a6d4-a90a23f6d096",
+        "source:2026-12-11-d56b7c76-3143-4663-acd0-c3411115ac2d",
+        "source:2026-12-11-236a837f-2dc3-4b6d-af3c-5c6a4ea9d5cb",
+        "source:2026-12-11-80a7ddfd-2718-4ac3-a0e7-e1cf1034ab5c",
+        "source:2026-12-11-5d1466cb-186e-4da7-9eed-2490d423f41f",
+        "source:2026-12-11-7766bdff-193c-5336-bf18-10eaa84183c0",
+        "source:2026-12-11-eb895398-51e7-41c6-b1e9-4f98f00caf91",
+        "source:2026-12-11-069c0c47-46e1-558e-af9d-e128e8e85481",
+        "source:2026-12-11-6c960329-0c92-47f8-9c59-154e9f29e367",
+        "source:2026-12-11-8d20c154-96ad-412b-beab-00f7f1bc1f58",
+        "source:2026-12-11-895a74c9-4cef-4081-be38-a8e28a99099e",
+        "source:2026-12-11-e930b7ce-2e7d-525e-a913-3c3c4a09b4a6",
+        "source:2026-12-11-1f22dea5-8288-42c3-8905-7327a7aeabb4",
+        "source:2026-12-11-dd771522-580c-4056-8bc8-3585383ad177",
+        "source:2026-12-11-bb583d07-b026-5044-a271-6bb97dd9e871",
+        "source:2026-12-11-d1860f13-ea6e-4acc-93f2-69835f04af16",
+        "source:2026-12-11-15715e2f-0419-4c77-98c1-689ebd5f2ac1",
+        "source:2026-12-11-aae8c13c-cdac-44d6-aa1a-ef4a4540a06f",
+        "source:2026-12-11-89a9a775-586f-5a99-8d40-f51fb60ca449",
+        "source:2026-12-11-ee32c2d4-6ff4-4e6d-b07b-08f91210ea8a",
+        "source:2026-12-11-757f8dd3-0817-59a5-aa44-39db03fb286b",
+        "source:2026-12-11-752de36b-d1a5-5c68-8d34-9b69c737d62b",
+        "source:2026-12-11-1b73c501-a1e9-5f59-a2d7-101cf0edd613",
+        "source:2026-12-11-67822a17-53db-5ca2-b907-95a1a82c9b64",
+        "source:2026-12-11-3ce82c93-21af-5123-9b1d-83e74b48f1ee",
+        "claim:2026-12-11-cube-to-music",
+        "claim:2026-12-11-observe-sv-play",
+        "claim:2026-12-11-genetic-societies",
+        "claim:2026-12-11-phone-flight-speed",
+        "claim:2026-12-11-miata-request",
+        "claim:2026-12-11-creature-creator",
+        "claim:2026-12-11-use-symbolic-beatmaps",
+        "claim:2026-12-11-chart-adapter",
+        "claim:2026-12-11-adaptive-frontier",
+        "claim:2026-12-11-cube-works",
+        "claim:2026-12-11-beatmap-window-export",
+        "claim:2026-12-11-q-drive-atlas",
+        "claim:2026-12-11-society-foundry",
+        "claim:2026-12-11-voxel-portable",
+        "claim:2026-12-11-frontier-controls",
+        "claim:2026-12-11-miata-first",
+        "claim:2026-12-11-color-thing-reading",
+        "claim:2026-12-11-meadow-review",
+        "claim:2026-12-11-physics-reading",
+        "claim:2026-12-11-pricing-watch",
+        "claim:2026-12-11-q-drive-training"
+      ]
+    }
+  ]
+}

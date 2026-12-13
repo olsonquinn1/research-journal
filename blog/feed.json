@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "posts": [
+    {
+      "id": "what-holds-the-packing",
+      "date": "2026-12-12",
+      "title": "The brightest force chain wasn’t the whole story",
+      "topic": "PhysicsSim",
+      "summary": "A load path shows where the force is going. Pulling one grain shows what was keeping the packing together.",
+      "body": [
+        "The piston lab starts with a packed set of grains under load. One view traces a strong route through the contacts. Another asks what happens when one grain is removed and the packing is allowed to settle again.",
+        "Those views answer different questions. A grain can carry modest force in the intact packing and still keep its neighbors in a geometry that supports the load. I’d use the force overlay to choose where to look and the removal test to check what matters.",
+        "The result belongs to this simulated specimen. It is not a general prediction about granular materials or a hardware measurement."
+      ]
+    },
+    {
+      "id": "one-rule-two-trails",
+      "date": "2026-12-12",
+      "title": "What counts as a trail?",
+      "topic": "Color Thing",
+      "summary": "Two trails can look alike while recording completely different events.",
+      "body": [
+        "A trail can record where an agent tried to move, or where it actually moved. The difference sounds like bookkeeping until other agents start responding to the trail.",
+        "The showcase lets you switch between these interpretations. The useful next comparison is to hold the starting state fixed and change only what gets recorded, then see whether traffic still follows the same paths.",
+        "The browser replay is an illustration of the distinction, not proof that the larger simulation reverses its traffic."
+      ]
+    },
+    {
+      "id": "show-the-experiment-first",
+      "date": "2026-12-12",
+      "title": "Show the experiment first",
+      "topic": "Fieldwork",
+      "summary": "An opening note for a public notebook about agents, simulations, and the questions they leave behind.",
+      "body": [
+        "Fieldwork is built around things you can inspect: an agent changing its plan, a trail left by a move, a load finding a path through a packing, and a curve winding around a torus.",
+        "This journal sits beside those demos. Each note starts with one question and makes room for what the experiment didn’t establish. The interesting part isn’t always the result. Sometimes it’s noticing that the demo tests something different from what we thought."
+      ]
+    }
+  ]
+}

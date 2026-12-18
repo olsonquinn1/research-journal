@@ -2,6 +2,18 @@
   "version": 1,
   "posts": [
     {
+      "id": "does-a-familiar-rhythm-help",
+      "date": "2026-12-18",
+      "title": "Does a familiar rhythm help a flock?",
+      "topic": "Q-Drive",
+      "summary": "A 24-seed simulation swapped the rhythms that cue flock movement. The familiar rhythm showed no clear population advantage.",
+      "body": [
+        "A flock can move differently to a new rhythm without having learned anything about the old one. Temporal Ecology tests for a home advantage: compare flocks that keep their familiar rhythm with paired flocks that switch, on the same starting landscape.",
+        "The published experiment checked two rhythm pairs across 24 seeds. It ran the comparison both in the existing worlds and with fresh founders carrying the inherited clocks. For average living flock size, all four reported uncertainty intervals included zero. That means this test didn’t establish a home advantage, not that rhythm can never matter.",
+        "The simulated shepherds had disappeared from all 96 training worlds by the time of the swap. The fresh-founder test brings them back, but it does not tell us what happens when both populations coexist through training. A useful next test would keep that interaction alive and check whether flocks learn to move before a cue rather than simply reacting after it."
+      ]
+    },
+    {
       "id": "what-holds-the-packing",
       "date": "2026-12-12",
       "title": "The brightest force chain wasn’t the whole story",
